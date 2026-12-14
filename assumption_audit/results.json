@@ -1,0 +1,98 @@
+{
+  "observations_sha256": "6809e49edd59b5bc4eb046d5853dd120dc8510c98144b3644817f0edad9aafb8",
+  "scores_sha256": "8fd7f57e2804325441e31d42a2706482d8fe8e4c348f761d8e2fd499f6a92639",
+  "columns": [
+    "shared_x",
+    "port_x",
+    "bound_kx",
+    "anonymous_kx",
+    "hidden_x"
+  ],
+  "all": {
+    "windows": 108,
+    "incompatible": [
+      48,
+      31,
+      20,
+      18,
+      0
+    ],
+    "sum_minimum_net_exceptions": [
+      179,
+      72,
+      37,
+      30,
+      0
+    ]
+  },
+  "distinct_observations": {
+    "windows": 104,
+    "incompatible": [
+      44,
+      31,
+      20,
+      18,
+      0
+    ],
+    "sum_minimum_net_exceptions": [
+      151,
+      72,
+      37,
+      30,
+      0
+    ]
+  },
+  "by_window_length": {
+    "4": {
+      "windows": 36,
+      "incompatible": [
+        16,
+        9,
+        2,
+        2,
+        0
+      ],
+      "sum_minimum_net_exceptions": [
+        41,
+        14,
+        3,
+        2,
+        0
+      ]
+    },
+    "8": {
+      "windows": 36,
+      "incompatible": [
+        16,
+        11,
+        8,
+        7,
+        0
+      ],
+      "sum_minimum_net_exceptions": [
+        61,
+        28,
+        15,
+        12,
+        0
+      ]
+    },
+    "12": {
+      "windows": 36,
+      "incompatible": [
+        16,
+        11,
+        10,
+        9,
+        0
+      ],
+      "sum_minimum_net_exceptions": [
+        77,
+        30,
+        19,
+        16,
+        0
+      ]
+    }
+  }
+}

@@ -29,3 +29,5 @@
 所以，要证明外部来源，需要能区分两条作用路径的额外证据。要找出从未动作的入口，还得另有办法观察入口本身。
 
 [主线实验与复现命令](experiments/README.md) · [复现指南](docs/README.md) · [延伸研究归档：实现成本、噪声与校准漂移](experiments/archive/README.md)
+
+[新试验：去掉入口数量、共享规律和端口身份假设后，还能排除什么？](assumption_audit/README.md)
