@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "terminal_thresholds_checked": 4088,
+  "end_event_thresholds_checked": 8060,
+  "joint_distance_cases_by_state_cap": {
+    "0": 152,
+    "1": 152,
+    "2": 6
+  },
+  "input_only_distance_cases": 954,
+  "unaligned_counterexample": {
+    "period": 4,
+    "start_phase": 3,
+    "taps": [
+      0
+    ],
+    "state_cap": 1,
+    "actual_distance": 0,
+    "aligned_distance": 1
+  },
+  "native_worlds_replayed": 3,
+  "native_comparison": {
+    "reference_state_bits": 6,
+    "frames": 40,
+    "receipt_suppression": {
+      "input_errors": 0,
+      "receipt_errors": 5
+    },
+    "tap_replacement": {
+      "input_errors": 10,
+      "receipt_errors": 0
+    },
+    "common_radius_three_receipt_errors": [
+      3,
+      2
+    ]
+  },
+  "certificates_sha256": "276d61ac0e896fe156d5682f53d5c3752f0131e6b5c62b900079305bb7e6cc23"
+}

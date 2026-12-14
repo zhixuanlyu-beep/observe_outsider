@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "certificates_checked": 4,
+  "native_worlds_replayed": 4,
+  "exhaustive_input_output_histories": 8192,
+  "exhaustive_phase_pairs": 10668,
+  "tap_budgets_checked": 882,
+  "finite_phase_histories": 808,
+  "certificates_sha256": "f0f5f4d00d19e02a999dd49779b65b2caceb9a548705cf89ffefc19ad871b86c"
+}

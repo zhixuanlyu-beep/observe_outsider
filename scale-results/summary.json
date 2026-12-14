@@ -1,0 +1,470 @@
+{
+  "world_runs": 216,
+  "unique_observations": 184,
+  "limits": {
+    "ordinary_limit": 4,
+    "external_limit": 2,
+    "limit_interactions": null
+  },
+  "windows": [
+    {
+      "group": "acceptance",
+      "interface": "passive",
+      "frames": 4,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 4
+      },
+      "with_ordinary_witness": 4,
+      "with_external_witness": 4,
+      "physical_world_cells": [
+        252,
+        268
+      ],
+      "ordinary_budget_covered_through": [
+        321
+      ]
+    },
+    {
+      "group": "acceptance",
+      "interface": "passive",
+      "frames": 8,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 3,
+        "ordinary-excluded-at-external": 1
+      },
+      "with_ordinary_witness": 4,
+      "with_external_witness": 4,
+      "physical_world_cells": [
+        508,
+        540
+      ],
+      "ordinary_budget_covered_through": [
+        673
+      ]
+    },
+    {
+      "group": "acceptance",
+      "interface": "passive",
+      "frames": 12,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 3,
+        "ordinary-excluded-at-external": 1
+      },
+      "with_ordinary_witness": 4,
+      "with_external_witness": 4,
+      "physical_world_cells": [
+        764,
+        812
+      ],
+      "ordinary_budget_covered_through": [
+        1025
+      ]
+    },
+    {
+      "group": "acceptance",
+      "interface": "x",
+      "frames": 4,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 1,
+        "ordinary-excluded-at-external": 3
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        312,
+        328
+      ],
+      "ordinary_budget_covered_through": [
+        369
+      ]
+    },
+    {
+      "group": "acceptance",
+      "interface": "x",
+      "frames": 8,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 1,
+        "ordinary-excluded-at-external": 3
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        628,
+        660
+      ],
+      "ordinary_budget_covered_through": [
+        769
+      ]
+    },
+    {
+      "group": "acceptance",
+      "interface": "x",
+      "frames": 12,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 1,
+        "ordinary-excluded-at-external": 3
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        944,
+        992
+      ],
+      "ordinary_budget_covered_through": [
+        1169
+      ]
+    },
+    {
+      "group": "boundary",
+      "interface": "passive",
+      "frames": 4,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 3,
+        "undecided": 1
+      },
+      "with_ordinary_witness": 4,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        228,
+        422
+      ],
+      "ordinary_budget_covered_through": [
+        321
+      ]
+    },
+    {
+      "group": "boundary",
+      "interface": "passive",
+      "frames": 8,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 3,
+        "undecided": 1
+      },
+      "with_ordinary_witness": 3,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        468,
+        886
+      ],
+      "ordinary_budget_covered_through": [
+        673
+      ]
+    },
+    {
+      "group": "boundary",
+      "interface": "passive",
+      "frames": 12,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 3,
+        "undecided": 1
+      },
+      "with_ordinary_witness": 3,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        708,
+        1350
+      ],
+      "ordinary_budget_covered_through": [
+        1025
+      ]
+    },
+    {
+      "group": "boundary",
+      "interface": "x",
+      "frames": 4,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 2,
+        "ordinary-excluded-at-external": 1,
+        "undecided": 1
+      },
+      "with_ordinary_witness": 3,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        288,
+        482
+      ],
+      "ordinary_budget_covered_through": [
+        369
+      ]
+    },
+    {
+      "group": "boundary",
+      "interface": "x",
+      "frames": 8,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 2,
+        "ordinary-excluded-at-external": 1,
+        "undecided": 1
+      },
+      "with_ordinary_witness": 2,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        588,
+        1006
+      ],
+      "ordinary_budget_covered_through": [
+        769
+      ]
+    },
+    {
+      "group": "boundary",
+      "interface": "x",
+      "frames": 12,
+      "worlds": 4,
+      "result_counts": {
+        "ordinary-within-external": 2,
+        "ordinary-excluded-at-external": 1,
+        "undecided": 1
+      },
+      "with_ordinary_witness": 2,
+      "with_external_witness": 3,
+      "physical_world_cells": [
+        888,
+        1530
+      ],
+      "ordinary_budget_covered_through": [
+        1169
+      ]
+    },
+    {
+      "group": "main",
+      "interface": "passive",
+      "frames": 4,
+      "worlds": 24,
+      "result_counts": {
+        "ordinary-within-external": 19,
+        "undecided": 2,
+        "ordinary-excluded-at-external": 3
+      },
+      "with_ordinary_witness": 24,
+      "with_external_witness": 22,
+      "physical_world_cells": [
+        228,
+        556
+      ],
+      "ordinary_budget_covered_through": [
+        321
+      ]
+    },
+    {
+      "group": "main",
+      "interface": "passive",
+      "frames": 8,
+      "worlds": 24,
+      "result_counts": {
+        "ordinary-within-external": 17,
+        "undecided": 3,
+        "ordinary-excluded-at-external": 4
+      },
+      "with_ordinary_witness": 21,
+      "with_external_witness": 22,
+      "physical_world_cells": [
+        468,
+        1156
+      ],
+      "ordinary_budget_covered_through": [
+        673
+      ]
+    },
+    {
+      "group": "main",
+      "interface": "passive",
+      "frames": 12,
+      "worlds": 24,
+      "result_counts": {
+        "ordinary-within-external": 15,
+        "undecided": 3,
+        "ordinary-excluded-at-external": 6
+      },
+      "with_ordinary_witness": 19,
+      "with_external_witness": 22,
+      "physical_world_cells": [
+        708,
+        1756
+      ],
+      "ordinary_budget_covered_through": [
+        1025
+      ]
+    },
+    {
+      "group": "main",
+      "interface": "x",
+      "frames": 4,
+      "worlds": 24,
+      "result_counts": {
+        "undecided": 15,
+        "ordinary-excluded-at-external": 8,
+        "ordinary-within-external": 1
+      },
+      "with_ordinary_witness": 12,
+      "with_external_witness": 11,
+      "physical_world_cells": [
+        288,
+        616
+      ],
+      "ordinary_budget_covered_through": [
+        369
+      ]
+    },
+    {
+      "group": "main",
+      "interface": "x",
+      "frames": 8,
+      "worlds": 24,
+      "result_counts": {
+        "undecided": 19,
+        "ordinary-excluded-at-external": 4,
+        "ordinary-within-external": 1
+      },
+      "with_ordinary_witness": 12,
+      "with_external_witness": 11,
+      "physical_world_cells": [
+        588,
+        1276
+      ],
+      "ordinary_budget_covered_through": [
+        769
+      ]
+    },
+    {
+      "group": "main",
+      "interface": "x",
+      "frames": 12,
+      "worlds": 24,
+      "result_counts": {
+        "undecided": 21,
+        "ordinary-excluded-at-external": 2,
+        "ordinary-within-external": 1
+      },
+      "with_ordinary_witness": 12,
+      "with_external_witness": 11,
+      "physical_world_cells": [
+        888,
+        1936
+      ],
+      "ordinary_budget_covered_through": [
+        1169
+      ]
+    },
+    {
+      "group": "stress",
+      "interface": "passive",
+      "frames": 4,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 2,
+        "ordinary-within-external": 2
+      },
+      "with_ordinary_witness": 4,
+      "with_external_witness": 2,
+      "physical_world_cells": [
+        318,
+        346
+      ],
+      "ordinary_budget_covered_through": [
+        321
+      ]
+    },
+    {
+      "group": "stress",
+      "interface": "passive",
+      "frames": 8,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 4
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 0,
+      "physical_world_cells": [
+        670,
+        730
+      ],
+      "ordinary_budget_covered_through": [
+        673
+      ]
+    },
+    {
+      "group": "stress",
+      "interface": "passive",
+      "frames": 12,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 4
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 0,
+      "physical_world_cells": [
+        1022,
+        1114
+      ],
+      "ordinary_budget_covered_through": [
+        1025
+      ]
+    },
+    {
+      "group": "stress",
+      "interface": "x",
+      "frames": 4,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 4
+      },
+      "with_ordinary_witness": 3,
+      "with_external_witness": 0,
+      "physical_world_cells": [
+        378,
+        406
+      ],
+      "ordinary_budget_covered_through": [
+        369
+      ]
+    },
+    {
+      "group": "stress",
+      "interface": "x",
+      "frames": 8,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 4
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 0,
+      "physical_world_cells": [
+        790,
+        850
+      ],
+      "ordinary_budget_covered_through": [
+        769
+      ]
+    },
+    {
+      "group": "stress",
+      "interface": "x",
+      "frames": 12,
+      "worlds": 4,
+      "result_counts": {
+        "undecided": 4
+      },
+      "with_ordinary_witness": 1,
+      "with_external_witness": 0,
+      "physical_world_cells": [
+        1202,
+        1294
+      ],
+      "ordinary_budget_covered_through": [
+        1169
+      ]
+    }
+  ]
+}

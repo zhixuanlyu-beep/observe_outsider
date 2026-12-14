@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "native_replays": 78,
+  "readings_sha256": "c7fb313bd074145802ce409e35024423f0a6169445b078af122fc5562a0bba74",
+  "live_in_model": 70,
+  "out_of_model_alias": [
+    "live-1-0-7",
+    "live-two-switches"
+  ],
+  "fixed": {
+    "model": "receipt = action[clamped phase] XOR calibration[time]",
+    "distance": "minimum Hamming distance between distinct action-support worlds",
+    "D=3,s=1,r=1": {
+      "5": {
+        "optimum_distance": 0,
+        "optimal_plans": 243,
+        "total_plans": 243,
+        "optimal_example": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "all phase-labelled plans enumerated"
+      },
+      "6": {
+        "optimum_distance": 1,
+        "optimal_plans": 24,
+        "total_plans": 729,
+        "optimal_example": [
+          0,
+          1,
+          0,
+          2,
+          1,
+          2
+        ],
+        "method": "all phase-labelled plans enumerated"
+      }
+    },
+    "D=4,s=1,r=1": {
+      "7": {
+        "optimum_distance": 0,
+        "optimal_plans": 16384,
+        "total_plans": 16384,
+        "optimal_example": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "method": "all plans enumerated modulo phase relabelling",
+        "optimal_orbits": 715,
+        "orbits_checked": 715
+      },
+      "8": {
+        "optimum_distance": 1,
+        "optimal_plans": 648,
+        "total_plans": 65536,
+        "optimal_example": [
+          0,
+          1,
+          0,
+          2,
+          1,
+          3,
+          2,
+          3
+        ],
+        "method": "all plans enumerated modulo phase relabelling",
+        "optimal_orbits": 27,
+        "orbits_checked": 2795
+      }
+    }
+  },
+  "adaptive": [
+    {
+      "size": 3,
+      "sparsity": 1,
+      "worlds": 48,
+      "worst": 6,
+      "bound": 6,
+      "minimax": 6
+    },
+    {
+      "size": 4,
+      "sparsity": 1,
+      "worlds": 70,
+      "worst": 7,
+      "bound": 7,
+      "minimax": 7
+    },
+    {
+      "size": 5,
+      "sparsity": 1,
+      "worlds": 96,
+      "worst": 8,
+      "bound": 8,
+      "minimax": 8
+    },
+    {
+      "size": 5,
+      "sparsity": 2,
+      "worlds": 256,
+      "worst": 8,
+      "bound": 8,
+      "minimax": 8
+    },
+    {
+      "size": 6,
+      "sparsity": 1,
+      "worlds": 126,
+      "worst": 9,
+      "bound": 9,
+      "minimax": 9
+    },
+    {
+      "size": 6,
+      "sparsity": 2,
+      "worlds": 396,
+      "worst": 9,
+      "bound": 9,
+      "minimax": 9
+    },
+    {
+      "size": 8,
+      "sparsity": 1,
+      "worlds": 198,
+      "worst": 11,
+      "bound": 11
+    },
+    {
+      "size": 8,
+      "sparsity": 2,
+      "worlds": 814,
+      "worst": 11,
+      "bound": 11
+    },
+    {
+      "size": 8,
+      "sparsity": 3,
+      "worlds": 2232,
+      "worst": 12,
+      "bound": 12
+    },
+    {
+      "size": 16,
+      "sparsity": 1,
+      "worlds": 646,
+      "worst": 19,
+      "bound": 19
+    },
+    {
+      "size": 16,
+      "sparsity": 2,
+      "worlds": 5206,
+      "worst": 19,
+      "bound": 19
+    }
+  ],
+  "noise": [
+    {
+      "size": 3,
+      "switches": 1,
+      "flips": 1,
+      "erasures": 1,
+      "worlds": 28920
+    },
+    {
+      "size": 4,
+      "switches": 2,
+      "flips": 0,
+      "erasures": 1,
+      "worlds": 20570
+    },
+    {
+      "size": 4,
+      "switches": 0,
+      "flips": 1,
+      "erasures": 0,
+      "worlds": 130
+    }
+  ]
+}

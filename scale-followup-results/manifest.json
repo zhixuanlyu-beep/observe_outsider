@@ -1,0 +1,10 @@
+{
+  "format": "observe-outsider-scale-followup-v1",
+  "matrix_sha256": "b9a59ca64ad4d754169ea3b1e499d09373f4180993d56f06d83869d46528c90b",
+  "baseline_manifest_sha256": "968ddb20c73e8e2f05a19dce541308f23051de6cd066bced5aa8668fc156e7f7",
+  "baseline_prefixes_sha256": "64240da2e986b6cd7262461969abd71b57e74e92967886a85dae657d68966097",
+  "limit_interactions": null,
+  "observer_archive": "observer.jsonl.gz",
+  "prefixes": "prefixes.json",
+  "x_conflicts": "x-conflicts.json"
+}

@@ -1,0 +1,8561 @@
+[
+  {
+    "case": "main/n1/seed-20261296/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "bd3061dc51ca7ead5ba1b1b80db88dedb0df76e775087e740bbe92d496706e65",
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/0/kkk//1:k:0",
+      "initial": [],
+      "cells": 250,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 228,
+      "U_E": 250,
+      "L_O": 228,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 227,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 228,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 228,
+      "U_E": 250,
+      "L_O": 228,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 227,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 228,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 228,
+      "U_E": 250,
+      "L_O": 228,
+      "ordinary_budget_covered_through": 263,
+      "ordinary_budget_excluded_through": 227,
+      "first_unsearched_ordinary_cost_floor": 264,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 228,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 264,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/bd3061dc51ca7ead5ba1b1b80db88dedb0df76e775087e740bbe92d496706e65/250",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n1/seed-20261296/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "646e906f7efc974806e8e1518249e6a03a5e35f8ce78cf8b271114f1bdb64e55",
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/0/kkk//1:k:0",
+      "initial": [],
+      "cells": 506,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 468,
+      "U_E": 506,
+      "L_O": 468,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 467,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 468,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 468,
+      "U_E": 506,
+      "L_O": 468,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 467,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 468,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 468,
+      "U_E": 506,
+      "L_O": 468,
+      "ordinary_budget_covered_through": 551,
+      "ordinary_budget_excluded_through": 467,
+      "first_unsearched_ordinary_cost_floor": 552,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 468,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 552,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/646e906f7efc974806e8e1518249e6a03a5e35f8ce78cf8b271114f1bdb64e55/506",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n1/seed-20261296/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "82e0d2eed0c1d09644d88ef873f98fc0da74d2f22c111d5d5ffc6ae46c7dd342",
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/0/kkk//1:k:0",
+      "initial": [],
+      "cells": 762,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 708,
+      "U_E": 762,
+      "L_O": 708,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 707,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 708,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 708,
+      "U_E": 762,
+      "L_O": 708,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 707,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 708,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 708,
+      "U_E": 762,
+      "L_O": 708,
+      "ordinary_budget_covered_through": 839,
+      "ordinary_budget_excluded_through": 707,
+      "first_unsearched_ordinary_cost_floor": 840,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/0k0/0",
+        "initial": [
+          0
+        ],
+        "cells": 708,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            "k",
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 840,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/82e0d2eed0c1d09644d88ef873f98fc0da74d2f22c111d5d5ffc6ae46c7dd342/762",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n1/seed-20261333/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "156b9380774f46844dc975b1a4020138f745bb6a8044de383e64109f53683cbf",
+    "history": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/1/k00/k/2:not_k:0",
+      "initial": [
+        1
+      ],
+      "cells": 308,
+      "layer": 1,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 282,
+      "U_E": 308,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/1/k01/k22",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            "k",
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 282,
+      "U_E": 308,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/1/k01/k22",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            "k",
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 282,
+      "U_E": 308,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 308,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 309,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/1/k01/k22",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            "k",
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 309,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/156b9380774f46844dc975b1a4020138f745bb6a8044de383e64109f53683cbf/308",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n1/seed-20261333/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "ddf5dc160120bc31f03b4054e192881b5fb5080f112c376344ff2edd7966fff0",
+    "history": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/1/k00/k/2:not_k:4",
+      "initial": [
+        1
+      ],
+      "cells": 710,
+      "layer": 1,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": null,
+      "U_E": 710,
+      "L_O": 674,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 673,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": 704,
+      "U_E": 710,
+      "L_O": 704,
+      "ordinary_budget_covered_through": 710,
+      "ordinary_budget_excluded_through": 703,
+      "first_unsearched_ordinary_cost_floor": 711,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/1/012/0k341",
+        "layer": 5,
+        "initial": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cells": 704,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 4,
+              "initial": 0
+            },
+            {
+              "source": 1,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 704,
+      "U_E": 710,
+      "L_O": 704,
+      "ordinary_budget_covered_through": 710,
+      "ordinary_budget_excluded_through": 703,
+      "first_unsearched_ordinary_cost_floor": 711,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/1/012/0k341",
+        "layer": 5,
+        "initial": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cells": 704,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 4,
+              "initial": 0
+            },
+            {
+              "source": 1,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 711,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "completed",
+        "winner": {
+          "id": "10/1/012/0k341",
+          "layer": 5,
+          "initial": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "cells": 704,
+          "world": {
+            "law": [
+              1,
+              0
+            ],
+            "clock_phase": 1,
+            "ports": [
+              0,
+              1,
+              2
+            ],
+            "components": [
+              {
+                "source": 0,
+                "initial": 0
+              },
+              {
+                "source": "k",
+                "initial": 0
+              },
+              {
+                "source": 3,
+                "initial": 0
+              },
+              {
+                "source": 4,
+                "initial": 0
+              },
+              {
+                "source": 1,
+                "initial": 1
+              }
+            ],
+            "external": null
+          }
+        }
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/ddf5dc160120bc31f03b4054e192881b5fb5080f112c376344ff2edd7966fff0/710",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n1/seed-20261333/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "4433c628528c23870f9b6bd13ea6ae500291ad110bf7a5197b6bf0779bfe1a52",
+    "history": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/1/k00/k/2:not_k:4",
+      "initial": [
+        1
+      ],
+      "cells": 1070,
+      "layer": 1,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": null,
+      "U_E": 1070,
+      "L_O": 1026,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 1025,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": 1070,
+      "L_O": 1072,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 1071,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1072,
+        "denominator": 1070
+      },
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": 1070,
+      "L_O": 1071,
+      "ordinary_budget_covered_through": 1070,
+      "ordinary_budget_excluded_through": 1070,
+      "first_unsearched_ordinary_cost_floor": 1071,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1071,
+        "denominator": 1070
+      },
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 1071,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/4433c628528c23870f9b6bd13ea6ae500291ad110bf7a5197b6bf0779bfe1a52/1070",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n2/seed-20261381/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "3a04223db13b838283178f9473f60d8d23e3ecccc5f6efd3b471f2230cc67109",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/0/kkk//2:not_k:0",
+      "initial": [],
+      "cells": 282,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 228,
+      "U_E": 282,
+      "L_O": 228,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 227,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/00k/0",
+        "initial": [
+          1
+        ],
+        "cells": 228,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            "k"
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 228,
+      "U_E": 282,
+      "L_O": 228,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 227,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/00k/0",
+        "initial": [
+          1
+        ],
+        "cells": 228,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            "k"
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 228,
+      "U_E": 282,
+      "L_O": 228,
+      "ordinary_budget_covered_through": 282,
+      "ordinary_budget_excluded_through": 227,
+      "first_unsearched_ordinary_cost_floor": 283,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/00k/0",
+        "initial": [
+          1
+        ],
+        "cells": 228,
+        "layer": 1,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            "k"
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 283,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/3a04223db13b838283178f9473f60d8d23e3ecccc5f6efd3b471f2230cc67109/282",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n2/seed-20261381/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "d9903b3f22a9e4572cae259d5479c738465e7d3033e7ad6fb441b106c159729f",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/0/kkk//2:not_k:4",
+      "initial": [],
+      "cells": 652,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": 646,
+      "U_E": 652,
+      "L_O": 646,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 645,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cells": 646,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 646,
+      "U_E": 652,
+      "L_O": 646,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 645,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cells": 646,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 646,
+      "U_E": 652,
+      "L_O": 646,
+      "ordinary_budget_covered_through": 652,
+      "ordinary_budget_excluded_through": 645,
+      "first_unsearched_ordinary_cost_floor": 653,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cells": 646,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 653,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/d9903b3f22a9e4572cae259d5479c738465e7d3033e7ad6fb441b106c159729f/652",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n2/seed-20261381/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "be8ac70be6313628488d638be89056d4e0878c35785675959868d66b3f37cf09",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/0/kkk//2:not_k:4",
+      "initial": [],
+      "cells": 980,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": 982,
+      "U_E": 980,
+      "L_O": 982,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 981,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 982,
+        "denominator": 980
+      },
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cells": 982,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 982,
+      "U_E": 980,
+      "L_O": 982,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 981,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 982,
+        "denominator": 980
+      },
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cells": 982,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 982,
+      "U_E": 980,
+      "L_O": 981,
+      "ordinary_budget_covered_through": 980,
+      "ordinary_budget_excluded_through": 980,
+      "first_unsearched_ordinary_cost_floor": 981,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 981,
+        "denominator": 980
+      },
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cells": 982,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 3,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 981,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/be8ac70be6313628488d638be89056d4e0878c35785675959868d66b3f37cf09/980",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n2/seed-20261418/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "6e3be57c6b4a8162c52edbf889960041985779a8741e87a40b3c93f86272bf25",
+    "history": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "10/0/011/k0/0:open:2",
+      "initial": [
+        1,
+        1
+      ],
+      "cells": 320,
+      "layer": 2,
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          1,
+          1
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        }
+      }
+    },
+    "original": {
+      "U_O": 282,
+      "U_E": 320,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 282,
+      "U_E": 320,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 282,
+      "U_E": 320,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 320,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 321,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 321,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "completed",
+        "winner": {
+          "id": "01/0/122/k00/m0:0.2",
+          "layer": 3,
+          "initial": [
+            1,
+            1,
+            0
+          ],
+          "cells": 318,
+          "world": {
+            "law": [
+              0,
+              1
+            ],
+            "clock_phase": 0,
+            "ports": [
+              1,
+              2,
+              2
+            ],
+            "components": [
+              {
+                "source": {
+                  "merge": "xor",
+                  "left": 0,
+                  "right": 2
+                },
+                "initial": 1
+              },
+              {
+                "source": 0,
+                "initial": 1
+              },
+              {
+                "source": 0,
+                "initial": 0
+              }
+            ],
+            "external": null
+          }
+        }
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/6e3be57c6b4a8162c52edbf889960041985779a8741e87a40b3c93f86272bf25/320",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n2/seed-20261418/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "5b61999fe288d3bef77625affe8abf691adf37de8e3756818d014aefd1154847",
+    "history": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "10/0/011/k0/0:open:2",
+      "initial": [
+        1,
+        1
+      ],
+      "cells": 656,
+      "layer": 2,
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          1,
+          1
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        }
+      }
+    },
+    "original": {
+      "U_O": 586,
+      "U_E": 656,
+      "L_O": 586,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 585,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 586,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 586,
+      "U_E": 656,
+      "L_O": 586,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 585,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 586,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 586,
+      "U_E": 656,
+      "L_O": 586,
+      "ordinary_budget_covered_through": 656,
+      "ordinary_budget_excluded_through": 585,
+      "first_unsearched_ordinary_cost_floor": 657,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 586,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 657,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/5b61999fe288d3bef77625affe8abf691adf37de8e3756818d014aefd1154847/656",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n2/seed-20261418/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "cd5ae1a929269decffff31ed3a1a11cd026b011298fa0394ea590e85cefd1d00",
+    "history": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "10/0/011/k0/0:open:2",
+      "initial": [
+        1,
+        1
+      ],
+      "cells": 992,
+      "layer": 2,
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          1,
+          1
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        }
+      }
+    },
+    "original": {
+      "U_O": 890,
+      "U_E": 992,
+      "L_O": 890,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 889,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 890,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 890,
+      "U_E": 992,
+      "L_O": 890,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 889,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 890,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 890,
+      "U_E": 992,
+      "L_O": 890,
+      "ordinary_budget_covered_through": 992,
+      "ordinary_budget_excluded_through": 889,
+      "first_unsearched_ordinary_cost_floor": 993,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "10/0/011/22k",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 890,
+        "layer": 3,
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 2,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 993,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/cd5ae1a929269decffff31ed3a1a11cd026b011298fa0394ea590e85cefd1d00/992",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n3/seed-20261466/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "d5fbcbd28bf4e60abb9707e5d51540c5a17f357648065302c4e916aa0ea46378",
+    "history": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": null,
+    "original": {
+      "U_O": 282,
+      "U_E": null,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/011/020",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 282,
+      "U_E": null,
+      "L_O": 282,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 281,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/011/020",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 282,
+      "U_E": null,
+      "L_O": 264,
+      "ordinary_budget_covered_through": 263,
+      "ordinary_budget_excluded_through": 263,
+      "first_unsearched_ordinary_cost_floor": 264,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/011/020",
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "cells": 282,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 264,
+    "checkpoints": [],
+    "search": null,
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n3/seed-20261466/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "2b3c3c836c9dc2a1c95c273948d3678056cf82b96d1d1fd416dc1050af2235cf",
+    "history": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": null,
+    "original": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 674,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 673,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 704,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 703,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 552,
+      "ordinary_budget_covered_through": 551,
+      "ordinary_budget_excluded_through": 551,
+      "first_unsearched_ordinary_cost_floor": 552,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 552,
+    "checkpoints": [],
+    "search": null,
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n3/seed-20261466/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "bc410e74a45f7c4692e1c56582db43b9322562ecdcb3a4ee2e34aca0a485c5f7",
+    "history": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": null,
+    "original": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 1026,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 1025,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 1072,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 1071,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 840,
+      "ordinary_budget_covered_through": 839,
+      "ordinary_budget_excluded_through": 839,
+      "first_unsearched_ordinary_cost_floor": 840,
+      "result": "undecided",
+      "gap_lower_ratio": null,
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 840,
+    "checkpoints": [],
+    "search": null,
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n3/seed-20261503/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "357b8e154cb67335df7d0cbceb3e8c494876f5d46b76c9609b8ab24b8e8249dc",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/1/kkk//1:k:0",
+      "initial": [],
+      "cells": 250,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 254,
+      "U_E": 250,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 250
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 254,
+      "U_E": 250,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 250
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 254,
+      "U_E": 250,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 263,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 264,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 250
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 264,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/357b8e154cb67335df7d0cbceb3e8c494876f5d46b76c9609b8ab24b8e8249dc/250",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n3/seed-20261503/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "9e42bb23eda1fd3a6b5d35e342df79b636001b0414a72236cccc912004084c9d",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/1/kkk//1:k:0",
+      "initial": [],
+      "cells": 506,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 526,
+      "U_E": 506,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 506
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 526,
+      "U_E": 506,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 506
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 526,
+      "U_E": 506,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 551,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 552,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 506
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 552,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/9e42bb23eda1fd3a6b5d35e342df79b636001b0414a72236cccc912004084c9d/506",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n3/seed-20261503/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "8d8affaa6f8126aaa3403c6ad2caf5eef4316a9453e1df6f220bf368191009e1",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/1/kkk//1:k:8",
+      "initial": [],
+      "cells": 884,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 8
+        }
+      }
+    },
+    "original": {
+      "U_O": null,
+      "U_E": 884,
+      "L_O": 1026,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 1025,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1026,
+        "denominator": 884
+      },
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": 884,
+      "L_O": 1072,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 1071,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1072,
+        "denominator": 884
+      },
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": 884,
+      "L_O": 885,
+      "ordinary_budget_covered_through": 884,
+      "ordinary_budget_excluded_through": 884,
+      "first_unsearched_ordinary_cost_floor": 885,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 885,
+        "denominator": 884
+      },
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 885,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/8d8affaa6f8126aaa3403c6ad2caf5eef4316a9453e1df6f220bf368191009e1/884",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n4/seed-20261551/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "357b8e154cb67335df7d0cbceb3e8c494876f5d46b76c9609b8ab24b8e8249dc",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/1/kkk//1:k:0",
+      "initial": [],
+      "cells": 250,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 254,
+      "U_E": 250,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 250
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 254,
+      "U_E": 250,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 250
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 254,
+      "U_E": 250,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 263,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 264,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 250
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 264,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/357b8e154cb67335df7d0cbceb3e8c494876f5d46b76c9609b8ab24b8e8249dc/250",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n4/seed-20261551/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "9e42bb23eda1fd3a6b5d35e342df79b636001b0414a72236cccc912004084c9d",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/1/kkk//1:k:0",
+      "initial": [],
+      "cells": 506,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 526,
+      "U_E": 506,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 506
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 526,
+      "U_E": 506,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 506
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 526,
+      "U_E": 506,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 551,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 552,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 506
+      },
+      "witness": {
+        "id": "01/1/010/0k",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            0
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 552,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/9e42bb23eda1fd3a6b5d35e342df79b636001b0414a72236cccc912004084c9d/506",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n4/seed-20261551/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "8d8affaa6f8126aaa3403c6ad2caf5eef4316a9453e1df6f220bf368191009e1",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "11/1/kkk//1:k:8",
+      "initial": [],
+      "cells": 884,
+      "layer": 0,
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 8
+        }
+      }
+    },
+    "original": {
+      "U_O": null,
+      "U_E": 884,
+      "L_O": 1026,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 1025,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1026,
+        "denominator": 884
+      },
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": 884,
+      "L_O": 1072,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 1071,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1072,
+        "denominator": 884
+      },
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": 884,
+      "L_O": 885,
+      "ordinary_budget_covered_through": 884,
+      "ordinary_budget_excluded_through": 884,
+      "first_unsearched_ordinary_cost_floor": 885,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 885,
+        "denominator": 884
+      },
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 885,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/8d8affaa6f8126aaa3403c6ad2caf5eef4316a9453e1df6f220bf368191009e1/884",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n4/seed-20261588/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "0c505a43b250d7ddce13055d0c132423e772a81a4f3e61eb8723e75e94eb42e2",
+    "history": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/00k/0/2:open:0",
+      "initial": [
+        0
+      ],
+      "cells": 278,
+      "layer": 1,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          0,
+          "k"
+        ],
+        "components": [
+          {
+            "source": 0,
+            "initial": 0
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "open",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 254,
+      "U_E": 278,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0k",
+        "initial": [
+          0,
+          1
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 254,
+      "U_E": 278,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0k",
+        "initial": [
+          0,
+          1
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 254,
+      "U_E": 278,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 278,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 279,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0k",
+        "initial": [
+          0,
+          1
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 279,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/0c505a43b250d7ddce13055d0c132423e772a81a4f3e61eb8723e75e94eb42e2/278",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n4/seed-20261588/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "9b63eca9bdb90be015abc2e5b7125f51875cea9e6abb522efd6de6ad1af87881",
+    "history": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/0/kkk//2:not_k:4",
+      "initial": [],
+      "cells": 652,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": 646,
+      "U_E": 652,
+      "L_O": 646,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 645,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cells": 646,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 646,
+      "U_E": 652,
+      "L_O": 646,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 645,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cells": 646,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 646,
+      "U_E": 652,
+      "L_O": 646,
+      "ordinary_budget_covered_through": 652,
+      "ordinary_budget_excluded_through": 645,
+      "first_unsearched_ordinary_cost_floor": 653,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cells": 646,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 653,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/9b63eca9bdb90be015abc2e5b7125f51875cea9e6abb522efd6de6ad1af87881/652",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n4/seed-20261588/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "573349148c9a028e55228b8921e956ba07c628298527e5a7d0586a6c48866375",
+    "history": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/0/kkk//2:not_k:4",
+      "initial": [],
+      "cells": 980,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": 982,
+      "U_E": 980,
+      "L_O": 982,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 981,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 982,
+        "denominator": 980
+      },
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cells": 982,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 982,
+      "U_E": 980,
+      "L_O": 982,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 981,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 982,
+        "denominator": 980
+      },
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cells": 982,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 982,
+      "U_E": 980,
+      "L_O": 981,
+      "ordinary_budget_covered_through": 980,
+      "ordinary_budget_excluded_through": 980,
+      "first_unsearched_ordinary_cost_floor": 981,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 981,
+        "denominator": 980
+      },
+      "witness": {
+        "id": "01/0/001/0230",
+        "initial": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cells": 982,
+        "layer": 4,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": 2,
+              "initial": 1
+            },
+            {
+              "source": 3,
+              "initial": 0
+            },
+            {
+              "source": 0,
+              "initial": 1
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 981,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/573349148c9a028e55228b8921e956ba07c628298527e5a7d0586a6c48866375/980",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n5/seed-20261636/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "f213fe280b2ad4bfd90fe2e1e70447bbbd2ae114db7e0b4b6ecfc7839ee30053",
+    "history": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/1/00k/0/2:open:0",
+      "initial": [
+        0
+      ],
+      "cells": 278,
+      "layer": 1,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 1,
+        "ports": [
+          0,
+          0,
+          "k"
+        ],
+        "components": [
+          {
+            "source": 0,
+            "initial": 0
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "open",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 254,
+      "U_E": 278,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/1/001/0k",
+        "initial": [
+          0,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 254,
+      "U_E": 278,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/1/001/0k",
+        "initial": [
+          0,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 254,
+      "U_E": 278,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 278,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 279,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/1/001/0k",
+        "initial": [
+          0,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 0
+            },
+            {
+              "source": "k",
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 279,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/f213fe280b2ad4bfd90fe2e1e70447bbbd2ae114db7e0b4b6ecfc7839ee30053/278",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n5/seed-20261636/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "a936de70a4085dbb7bbe187d7768bca84869fa4aeba25effcdbea9b1c3f4faf0",
+    "history": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/1/kkk//2:not_k:4",
+      "initial": [],
+      "cells": 652,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": null,
+      "U_E": 652,
+      "L_O": 674,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 673,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 674,
+        "denominator": 652
+      },
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": 652,
+      "L_O": 704,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 703,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 704,
+        "denominator": 652
+      },
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": 652,
+      "L_O": 653,
+      "ordinary_budget_covered_through": 652,
+      "ordinary_budget_excluded_through": 652,
+      "first_unsearched_ordinary_cost_floor": 653,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 653,
+        "denominator": 652
+      },
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 653,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/a936de70a4085dbb7bbe187d7768bca84869fa4aeba25effcdbea9b1c3f4faf0/652",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n5/seed-20261636/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "158e2bf3bdeb6e1adbf4742f5e33cd23df0a3f6048526bbc8d9c1509353fb4b6",
+    "history": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/1/kkk//2:not_k:4",
+      "initial": [],
+      "cells": 980,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      }
+    },
+    "original": {
+      "U_O": null,
+      "U_E": 980,
+      "L_O": 1026,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 1025,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1026,
+        "denominator": 980
+      },
+      "witness": null
+    },
+    "single_predecessor": {
+      "U_O": null,
+      "U_E": 980,
+      "L_O": 1072,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 1071,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 1072,
+        "denominator": 980
+      },
+      "witness": null
+    },
+    "with_xor": {
+      "U_O": null,
+      "U_E": 980,
+      "L_O": 981,
+      "ordinary_budget_covered_through": 980,
+      "ordinary_budget_excluded_through": 980,
+      "first_unsearched_ordinary_cost_floor": 981,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 981,
+        "denominator": 980
+      },
+      "witness": null
+    },
+    "xor_first_unsearched_cost_floor": 981,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/158e2bf3bdeb6e1adbf4742f5e33cd23df0a3f6048526bbc8d9c1509353fb4b6/980",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n5/seed-20261673/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "979cfbcf3f7d7ae5e7b6aeefdef9c0149a453b88662c42505e520f34ec221159",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/01k/k0/2:k:0",
+      "initial": [
+        1,
+        1
+      ],
+      "cells": 302,
+      "layer": 2,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          1,
+          "k"
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 280,
+      "U_E": 302,
+      "L_O": 280,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 279,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 280,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 280,
+      "U_E": 302,
+      "L_O": 280,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 279,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 280,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 280,
+      "U_E": 302,
+      "L_O": 280,
+      "ordinary_budget_covered_through": 302,
+      "ordinary_budget_excluded_through": 279,
+      "first_unsearched_ordinary_cost_floor": 303,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 280,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 303,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/979cfbcf3f7d7ae5e7b6aeefdef9c0149a453b88662c42505e520f34ec221159/302",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n5/seed-20261673/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "7cb8adb3c3e02738911a4de61eb413e0f786c66c43a3643ac20e4055879b2bd9",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/01k/k0/2:k:0",
+      "initial": [
+        1,
+        1
+      ],
+      "cells": 622,
+      "layer": 2,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          1,
+          "k"
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 584,
+      "U_E": 622,
+      "L_O": 584,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 583,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 584,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 584,
+      "U_E": 622,
+      "L_O": 584,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 583,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 584,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 584,
+      "U_E": 622,
+      "L_O": 584,
+      "ordinary_budget_covered_through": 622,
+      "ordinary_budget_excluded_through": 583,
+      "first_unsearched_ordinary_cost_floor": 623,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 584,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 623,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/7cb8adb3c3e02738911a4de61eb413e0f786c66c43a3643ac20e4055879b2bd9/622",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n5/seed-20261673/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "8fd9aa00ec265682a1d06d141b8f723259d8d3b95c33891fb519d88fdfd9eb99",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/01k/k0/2:k:0",
+      "initial": [
+        1,
+        1
+      ],
+      "cells": 942,
+      "layer": 2,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          1,
+          "k"
+        ],
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 888,
+      "U_E": 942,
+      "L_O": 888,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 887,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 888,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 888,
+      "U_E": 942,
+      "L_O": 888,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 887,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 888,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 888,
+      "U_E": 942,
+      "L_O": 888,
+      "ordinary_budget_covered_through": 942,
+      "ordinary_budget_excluded_through": 887,
+      "first_unsearched_ordinary_cost_floor": 943,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/012/k02",
+        "initial": [
+          1,
+          1,
+          0
+        ],
+        "cells": 888,
+        "layer": 3,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            1,
+            2
+          ],
+          "components": [
+            {
+              "source": "k",
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 2,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 943,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/8fd9aa00ec265682a1d06d141b8f723259d8d3b95c33891fb519d88fdfd9eb99/942",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n8/seed-20261891/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "31f48a63b76fb15d66c437b0cc039730a98ebed58052eacb97ac2a0624f69492",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/001/0k/2:k:0",
+      "initial": [
+        1,
+        0
+      ],
+      "cells": 302,
+      "layer": 2,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          0,
+          1
+        ],
+        "components": [
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 0
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 254,
+      "U_E": 302,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 254,
+      "U_E": 302,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 254,
+      "U_E": 302,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 302,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 303,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 303,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/31f48a63b76fb15d66c437b0cc039730a98ebed58052eacb97ac2a0624f69492/302",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n8/seed-20261891/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "fd473445fdd82a0d981b1d298e820d4035c44ea1c1eaae35be648eceedb038a5",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/001/0k/2:k:0",
+      "initial": [
+        1,
+        0
+      ],
+      "cells": 622,
+      "layer": 2,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          0,
+          1
+        ],
+        "components": [
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 0
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 526,
+      "U_E": 622,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 526,
+      "U_E": 622,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 526,
+      "U_E": 622,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 622,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 623,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 623,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/fd473445fdd82a0d981b1d298e820d4035c44ea1c1eaae35be648eceedb038a5/622",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n8/seed-20261891/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "a45c1cf1b93334323b17a1189a764856ea1ef3ccdac13b2c620f3cb35e50355a",
+    "history": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "01/0/001/0k/2:k:0",
+      "initial": [
+        1,
+        0
+      ],
+      "cells": 942,
+      "layer": 2,
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "ports": [
+          0,
+          0,
+          1
+        ],
+        "components": [
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 0
+          }
+        ],
+        "external": {
+          "port": 2,
+          "gate": "k",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 798,
+      "U_E": 942,
+      "L_O": 798,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 797,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 798,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 798,
+      "U_E": 942,
+      "L_O": 798,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 797,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 798,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 798,
+      "U_E": 942,
+      "L_O": 798,
+      "ordinary_budget_covered_through": 942,
+      "ordinary_budget_excluded_through": 797,
+      "first_unsearched_ordinary_cost_floor": 943,
+      "result": "ordinary-within-external",
+      "gap_lower_ratio": null,
+      "witness": {
+        "id": "01/0/001/00",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 798,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 0,
+          "ports": [
+            0,
+            0,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 0,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 943,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "completed",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/a45c1cf1b93334323b17a1189a764856ea1ef3ccdac13b2c620f3cb35e50355a/942",
+    "original_exclusion_outcome": null
+  },
+  {
+    "case": "main/n8/seed-20261928/external",
+    "interface": "passive",
+    "frames": 4,
+    "observation": "3cac71a8bc91680882df307bf7e59b4e55334797fd4cd86d5bbe4f6c3cf34e69",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/1/kkk//0:open:0",
+      "initial": [],
+      "cells": 252,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 254,
+      "U_E": 252,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 321,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 322,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 252
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 254,
+      "U_E": 252,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 335,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 336,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 252
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 254,
+      "U_E": 252,
+      "L_O": 254,
+      "ordinary_budget_covered_through": 263,
+      "ordinary_budget_excluded_through": 253,
+      "first_unsearched_ordinary_cost_floor": 264,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 254,
+        "denominator": 252
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 254,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 264,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 336,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 264,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 290,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 316,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 344,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/3cac71a8bc91680882df307bf7e59b4e55334797fd4cd86d5bbe4f6c3cf34e69/252",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n8/seed-20261928/external",
+    "interface": "passive",
+    "frames": 8,
+    "observation": "7f9e2bd1d9fd239ecc746257a4e5c58f2c0551f7c2b19f5b05e85512c4a05821",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/1/kkk//0:open:0",
+      "initial": [],
+      "cells": 508,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 526,
+      "U_E": 508,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 673,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 674,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 508
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 526,
+      "U_E": 508,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 703,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 704,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 508
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 526,
+      "U_E": 508,
+      "L_O": 526,
+      "ordinary_budget_covered_through": 551,
+      "ordinary_budget_excluded_through": 525,
+      "first_unsearched_ordinary_cost_floor": 552,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 526,
+        "denominator": 508
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 526,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 552,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 704,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 552,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 610,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 668,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 728,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/7f9e2bd1d9fd239ecc746257a4e5c58f2c0551f7c2b19f5b05e85512c4a05821/508",
+    "original_exclusion_outcome": "stronger-grammar"
+  },
+  {
+    "case": "main/n8/seed-20261928/external",
+    "interface": "passive",
+    "frames": 12,
+    "observation": "2ae539c81561633407e01dd8880b9c3d3f2d78643c8cb4dd879defa17975229f",
+    "history": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "baseline_external_witness": {
+      "id": "00/1/kkk//0:open:0",
+      "initial": [],
+      "cells": 764,
+      "layer": 0,
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "components": [],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      }
+    },
+    "original": {
+      "U_O": 798,
+      "U_E": 764,
+      "L_O": 798,
+      "ordinary_budget_covered_through": 1025,
+      "ordinary_budget_excluded_through": 797,
+      "first_unsearched_ordinary_cost_floor": 1026,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 798,
+        "denominator": 764
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 798,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "single_predecessor": {
+      "U_O": 798,
+      "U_E": 764,
+      "L_O": 798,
+      "ordinary_budget_covered_through": 1071,
+      "ordinary_budget_excluded_through": 797,
+      "first_unsearched_ordinary_cost_floor": 1072,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 798,
+        "denominator": 764
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 798,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "with_xor": {
+      "U_O": 798,
+      "U_E": 764,
+      "L_O": 798,
+      "ordinary_budget_covered_through": 839,
+      "ordinary_budget_excluded_through": 797,
+      "first_unsearched_ordinary_cost_floor": 840,
+      "result": "ordinary-excluded-at-external",
+      "gap_lower_ratio": {
+        "numerator": 798,
+        "denominator": 764
+      },
+      "witness": {
+        "id": "01/1/011/01",
+        "initial": [
+          1,
+          0
+        ],
+        "cells": 798,
+        "layer": 2,
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "clock_phase": 1,
+          "ports": [
+            0,
+            1,
+            1
+          ],
+          "components": [
+            {
+              "source": 0,
+              "initial": 1
+            },
+            {
+              "source": 1,
+              "initial": 0
+            }
+          ],
+          "external": null
+        }
+      }
+    },
+    "xor_first_unsearched_cost_floor": 840,
+    "checkpoints": [
+      {
+        "kind": "ordinary",
+        "layer": 5,
+        "floor": 1072,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 1,
+        "floor": 840,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 2,
+        "floor": 930,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 3,
+        "floor": 1020,
+        "status": "skipped",
+        "winner": null
+      },
+      {
+        "kind": "xor",
+        "layer": 4,
+        "floor": 1112,
+        "status": "skipped",
+        "winner": null
+      }
+    ],
+    "search": "main/2ae539c81561633407e01dd8880b9c3d3f2d78643c8cb4dd879defa17975229f/764",
+    "original_exclusion_outcome": "stronger-grammar"
+  }
+]

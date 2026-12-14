@@ -1,0 +1,234 @@
+{
+  "format": "observe-outsider-scale-followup-v1",
+  "status": "passed",
+  "matrix_sha256": "b9a59ca64ad4d754169ea3b1e499d09373f4180993d56f06d83869d46528c90b",
+  "main_certificates_checked": 36,
+  "comparable_main_certificates_checked": 33,
+  "native_searches_replayed": 58,
+  "native_ordinary_witnesses_checked": 50,
+  "small_layer_oracle": {
+    "labelled_worlds": {
+      "ordinary": [
+        8,
+        256,
+        7776
+      ],
+      "xor": [
+        0,
+        256,
+        31104
+      ]
+    },
+    "prefixes": 48,
+    "checkpoints": 145,
+    "boundaries": [
+      {
+        "id": "control/tiny/passive/ordinary/0/equal",
+        "budget": 202,
+        "minimum": 202,
+        "status": "completed",
+        "excluded_through": 201
+      },
+      {
+        "id": "control/tiny/passive/ordinary/0/below",
+        "budget": 201,
+        "minimum": 202,
+        "status": "skipped",
+        "excluded_through": 201
+      },
+      {
+        "id": "control/tiny/passive/ordinary/1/equal",
+        "budget": 228,
+        "minimum": 228,
+        "status": "completed",
+        "excluded_through": 227
+      },
+      {
+        "id": "control/tiny/passive/ordinary/1/below",
+        "budget": 227,
+        "minimum": 228,
+        "status": "skipped",
+        "excluded_through": 227
+      },
+      {
+        "id": "control/tiny/passive/ordinary/2/equal",
+        "budget": 254,
+        "minimum": 254,
+        "status": "completed",
+        "excluded_through": 253
+      },
+      {
+        "id": "control/tiny/passive/ordinary/2/below",
+        "budget": 253,
+        "minimum": 254,
+        "status": "skipped",
+        "excluded_through": 253
+      },
+      {
+        "id": "control/tiny/passive/xor/1/equal",
+        "budget": 264,
+        "minimum": 264,
+        "status": "completed",
+        "excluded_through": 263
+      },
+      {
+        "id": "control/tiny/passive/xor/1/below",
+        "budget": 263,
+        "minimum": 264,
+        "status": "skipped",
+        "excluded_through": 263
+      },
+      {
+        "id": "control/tiny/passive/xor/2/equal",
+        "budget": 290,
+        "minimum": 290,
+        "status": "completed",
+        "excluded_through": 289
+      },
+      {
+        "id": "control/tiny/passive/xor/2/below",
+        "budget": 289,
+        "minimum": 290,
+        "status": "skipped",
+        "excluded_through": 289
+      },
+      {
+        "id": "control/tiny/x/ordinary/1/equal",
+        "budget": 290,
+        "minimum": 290,
+        "status": "completed",
+        "excluded_through": 289
+      },
+      {
+        "id": "control/tiny/x/ordinary/1/below",
+        "budget": 289,
+        "minimum": 290,
+        "status": "completed",
+        "excluded_through": 289
+      }
+    ]
+  },
+  "controls": {
+    "stress": [
+      {
+        "case": "stress/clock-feedback-3/fifo",
+        "frames": 4,
+        "grammar": "ordinary",
+        "witness": "01/0/k01/2310",
+        "witness_cells": 310,
+        "world_cells": 318
+      },
+      {
+        "case": "stress/clock-feedback-3/fifo",
+        "frames": 8,
+        "grammar": "ordinary",
+        "witness": "01/0/k01/2310",
+        "witness_cells": 646,
+        "world_cells": 670
+      },
+      {
+        "case": "stress/clock-feedback-3/fifo",
+        "frames": 12,
+        "grammar": "ordinary",
+        "witness": "01/0/k01/2310",
+        "witness_cells": 982,
+        "world_cells": 1022
+      },
+      {
+        "case": "stress/clock-feedback-4/fifo",
+        "frames": 4,
+        "grammar": "xor",
+        "witness": "01/0/k01/k1/m0:0.k",
+        "witness_cells": 290,
+        "world_cells": 346
+      },
+      {
+        "case": "stress/clock-feedback-4/fifo",
+        "frames": 8,
+        "grammar": "xor",
+        "witness": "01/0/k01/k230/m0:0.k",
+        "witness_cells": 730,
+        "world_cells": 730
+      },
+      {
+        "case": "stress/clock-feedback-4/fifo",
+        "frames": 12,
+        "grammar": "xor",
+        "witness": "01/0/k01/k230/m0:0.k",
+        "witness_cells": 1114,
+        "world_cells": 1114
+      },
+      {
+        "case": "stress/period-7-shared/fifo",
+        "frames": 4,
+        "grammar": "ordinary",
+        "witness": "01/0/k0k/11",
+        "witness_cells": 256,
+        "world_cells": 318
+      },
+      {
+        "case": "stress/period-7-shared/fifo",
+        "frames": 8,
+        "grammar": "xor",
+        "witness": "01/0/k01/k20/m0:1.2",
+        "witness_cells": 670,
+        "world_cells": 670
+      },
+      {
+        "case": "stress/period-7-shared/fifo",
+        "frames": 12,
+        "grammar": "xor",
+        "witness": "01/0/k01/k20/m0:1.2",
+        "witness_cells": 1022,
+        "world_cells": 1022
+      },
+      {
+        "case": "stress/period-15-shared/fifo",
+        "frames": 4,
+        "grammar": "ordinary",
+        "witness": "10/0/012/031k",
+        "witness_cells": 308,
+        "world_cells": 346
+      },
+      {
+        "case": "stress/period-15-shared/fifo",
+        "frames": 8,
+        "grammar": "xor",
+        "witness": "01/0/k01/k230/m0:1.2",
+        "witness_cells": 730,
+        "world_cells": 730
+      },
+      {
+        "case": "stress/period-15-shared/fifo",
+        "frames": 12,
+        "grammar": "xor",
+        "witness": "01/0/k01/k230/m0:1.2",
+        "witness_cells": 1114,
+        "world_cells": 1114
+      }
+    ],
+    "suffix": [
+      {
+        "pair": "different-suffix",
+        "common_frames": 4,
+        "result_sha256": "04d93ec73ab7a1e9e6a01e7d97f1cb4c9969a04e132959412c102d9f68b6e08f"
+      }
+    ]
+  },
+  "x_conflicts": {
+    "certificates": 48,
+    "ordinary_controls_without_conflict": 60,
+    "x_prefixes_checked": 108,
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  "interruption": {
+    "interaction_budget": 159,
+    "completed_layers": 1,
+    "interrupted_layers": 1,
+    "partial_coverage_through": 263,
+    "full_coverage_through": 300,
+    "partial_excluded_through": 263,
+    "full_excluded_through": 300
+  },
+  "prefixes_sha256": "784885a9bf7cccf70845bf76e903be1ab82b5310cd18f4cfd1ee302d46e1eb35"
+}

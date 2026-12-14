@@ -1,0 +1,4236 @@
+[
+  {
+    "case": {
+      "id": "full-empty",
+      "schedule": "fifo",
+      "m": 2,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "action": [],
+      "flips": [
+        31
+      ],
+      "erasures": [
+        63
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      null,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [],
+    "switches": 1,
+    "initial_cells": 5400
+  },
+  {
+    "case": {
+      "id": "full-action",
+      "schedule": "fifo",
+      "m": 2,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "action": [
+        3
+      ],
+      "flips": [
+        47
+      ],
+      "erasures": [
+        63
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      null,
+      1,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "switches": 1,
+    "initial_cells": 5400
+  },
+  {
+    "case": {
+      "id": "short-empty",
+      "schedule": "fifo",
+      "m": 2,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "action": [],
+      "flips": [
+        31
+      ],
+      "erasures": [
+        63
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      null,
+      1,
+      1,
+      1
+    ],
+    "decoded": null,
+    "switches": 1,
+    "initial_cells": 5130
+  },
+  {
+    "case": {
+      "id": "short-action",
+      "schedule": "fifo",
+      "m": 2,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "action": [
+        3
+      ],
+      "flips": [
+        47
+      ],
+      "erasures": [
+        63
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      null,
+      1,
+      1,
+      1
+    ],
+    "decoded": null,
+    "switches": 1,
+    "initial_cells": 5130
+  },
+  {
+    "case": {
+      "id": "grouped-empty",
+      "schedule": "fifo",
+      "m": 2,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "action": [],
+      "flips": [],
+      "erasures": []
+    },
+    "plan": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": null,
+    "switches": 0,
+    "initial_cells": 2160
+  },
+  {
+    "case": {
+      "id": "grouped-action",
+      "schedule": "fifo",
+      "m": 2,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "action": [
+        0
+      ],
+      "flips": [],
+      "erasures": []
+    },
+    "plan": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": null,
+    "switches": 1,
+    "initial_cells": 2160
+  },
+  {
+    "case": {
+      "id": "adaptive",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [],
+      "cap": 1,
+      "sparsity": 1,
+      "switch_cap": 1,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "periods": [
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              2
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              3
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              4
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              5
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              6
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              7
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              0
+            ],
+            "pairs": []
+          }
+        ],
+        [
+          {
+            "phases": [
+              1
+            ],
+            "pairs": []
+          }
+        ]
+      ],
+      "biases": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "action": [
+        0
+      ],
+      "flips": [],
+      "erasures": []
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "switches": 1,
+    "initial_cells": 5918
+  },
+  {
+    "case": {
+      "id": "live--1-0-1",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-0-2",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-0-3",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-0-4",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-0-5",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-0-6",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-0-7",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-1",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-2",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-3",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      3
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-4",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      3
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-5",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-6",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live--1-1-7",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-1",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-2",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-3",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-4",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-5",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-6",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-0-7",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-1",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-2",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-3",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-4",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-5",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      1
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-6",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-0-1-7",
+      "schedule": "fifo",
+      "action": [
+        0
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      0
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      0
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-1",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-2",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-3",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-4",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-5",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-6",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-0-7",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-1",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-2",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-3",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-4",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-5",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-6",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-1-1-7",
+      "schedule": "fifo",
+      "action": [
+        1
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-1",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-2",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-3",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-4",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-5",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-6",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-0-7",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-1",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-2",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-3",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-4",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-5",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-6",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-2-1-7",
+      "schedule": "fifo",
+      "action": [
+        2
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      2
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-1",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-2",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-3",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-4",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      3
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-5",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-6",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-0-7",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-1",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-2",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-3",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      3
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-4",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      3
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-5",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0,
+      2
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-6",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-3-1-7",
+      "schedule": "fifo",
+      "action": [
+        3
+      ],
+      "biases": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "decoded": [
+      3
+    ],
+    "initial_cells": 2012
+  },
+  {
+    "case": {
+      "id": "live-two-switches",
+      "schedule": "fifo",
+      "action": [],
+      "biases": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "plan": [
+      0,
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "receipts": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "decoded": [
+      1
+    ],
+    "initial_cells": 2012
+  }
+]

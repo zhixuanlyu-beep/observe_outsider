@@ -1,0 +1,12 @@
+{
+  "format": "observe-outsider-scale-v1",
+  "matrix_sha256": "b9a59ca64ad4d754169ea3b1e499d09373f4180993d56f06d83869d46528c90b",
+  "limits": {
+    "ordinary_limit": 4,
+    "external_limit": 2,
+    "limit_interactions": null
+  },
+  "world_archive": "worlds.jsonl.gz",
+  "observer_archive": "observer.jsonl.gz",
+  "prefixes": "prefixes.json"
+}

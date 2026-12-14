@@ -1,0 +1,578 @@
+[
+  {
+    "case": {
+      "id": "zero-error",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 0,
+      "corruption_slots": [],
+      "fixed": false,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1134,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 48,
+        "sampler_control": 104,
+        "sample_votes": 224,
+        "clamp": 16,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "raw_error_tape": 24,
+        "raw_error_channel": 80,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 96,
+        "public_readout": 16,
+        "fanout_and_discard": 131
+      }
+    },
+    "clamp_samples": 8,
+    "elapsed_slots": 8,
+    "observed_errors": 0,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "one-error/adaptive",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 1,
+      "corruption_slots": [
+        7
+      ],
+      "fixed": false,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 3422,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 96,
+        "sampler_control": 312,
+        "sample_votes": 1152,
+        "clamp": 48,
+        "receipt_law": 240,
+        "external_entry": 240,
+        "raw_error_tape": 72,
+        "raw_error_channel": 240,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 288,
+        "public_readout": 16,
+        "fanout_and_discard": 483
+      }
+    },
+    "clamp_samples": 17,
+    "elapsed_slots": 24,
+    "observed_errors": 1,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "one-error/fixed",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 1,
+      "corruption_slots": [
+        7
+      ],
+      "fixed": true,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 3088,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 6,
+        "sampler_initial": 96,
+        "sampler_control": 0,
+        "sample_votes": 1152,
+        "clamp": 48,
+        "receipt_law": 240,
+        "external_entry": 240,
+        "raw_error_tape": 72,
+        "raw_error_channel": 240,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 288,
+        "public_readout": 16,
+        "fanout_and_discard": 458
+      }
+    },
+    "clamp_samples": 24,
+    "elapsed_slots": 24,
+    "observed_errors": 1,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "two-errors/adaptive",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 2,
+      "corruption_slots": [
+        7,
+        15
+      ],
+      "fixed": false,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 6478,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 144,
+        "sampler_control": 520,
+        "sample_votes": 2720,
+        "clamp": 80,
+        "receipt_law": 400,
+        "external_entry": 400,
+        "raw_error_tape": 120,
+        "raw_error_channel": 400,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 480,
+        "public_readout": 16,
+        "fanout_and_discard": 963
+      }
+    },
+    "clamp_samples": 26,
+    "elapsed_slots": 40,
+    "observed_errors": 2,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "two-errors/fixed",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 2,
+      "corruption_slots": [
+        7,
+        15
+      ],
+      "fixed": true,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 5920,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 6,
+        "sampler_initial": 144,
+        "sampler_control": 0,
+        "sample_votes": 2720,
+        "clamp": 80,
+        "receipt_law": 400,
+        "external_entry": 400,
+        "raw_error_tape": 120,
+        "raw_error_channel": 400,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 480,
+        "public_readout": 16,
+        "fanout_and_discard": 922
+      }
+    },
+    "clamp_samples": 40,
+    "elapsed_slots": 40,
+    "observed_errors": 2,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "two-errors/early",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [],
+      "error_cap": 2,
+      "corruption_slots": [
+        0,
+        3
+      ],
+      "fixed": false,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 6478,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 144,
+        "sampler_control": 520,
+        "sample_votes": 2720,
+        "clamp": 80,
+        "receipt_law": 400,
+        "external_entry": 400,
+        "raw_error_tape": 120,
+        "raw_error_channel": 400,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 480,
+        "public_readout": 16,
+        "fanout_and_discard": 963
+      }
+    },
+    "clamp_samples": 26,
+    "elapsed_slots": 28,
+    "observed_errors": 2,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "two-errors/unused-budget",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 2,
+      "corruption_slots": [
+        1
+      ],
+      "fixed": false,
+      "erasure_cap": 0,
+      "erasure_slots": []
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 6478,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 144,
+        "sampler_control": 520,
+        "sample_votes": 2720,
+        "clamp": 80,
+        "receipt_law": 400,
+        "external_entry": 400,
+        "raw_error_tape": 120,
+        "raw_error_channel": 400,
+        "raw_erasure_tape": 0,
+        "sample_validity": 0,
+        "parity": 160,
+        "audit_readout": 480,
+        "public_readout": 16,
+        "fanout_and_discard": 963
+      }
+    },
+    "clamp_samples": 25,
+    "elapsed_slots": 26,
+    "observed_errors": 1,
+    "observed_erasures": 0
+  },
+  {
+    "case": {
+      "id": "mixed-errors/adaptive",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 1,
+      "corruption_slots": [
+        7
+      ],
+      "fixed": false,
+      "erasure_cap": 2,
+      "erasure_slots": [
+        15,
+        23
+      ]
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 6094,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 96,
+        "sampler_control": 520,
+        "sample_votes": 1920,
+        "clamp": 80,
+        "receipt_law": 400,
+        "external_entry": 400,
+        "raw_error_tape": 120,
+        "raw_error_channel": 400,
+        "raw_erasure_tape": 120,
+        "sample_validity": 520,
+        "parity": 160,
+        "audit_readout": 480,
+        "public_readout": 16,
+        "fanout_and_discard": 787
+      }
+    },
+    "clamp_samples": 19,
+    "elapsed_slots": 40,
+    "observed_errors": 1,
+    "observed_erasures": 2
+  },
+  {
+    "case": {
+      "id": "mixed-errors/fixed",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 1,
+      "corruption_slots": [
+        7
+      ],
+      "fixed": true,
+      "erasure_cap": 2,
+      "erasure_slots": [
+        15,
+        23
+      ]
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 5536,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 6,
+        "sampler_initial": 96,
+        "sampler_control": 0,
+        "sample_votes": 1920,
+        "clamp": 80,
+        "receipt_law": 400,
+        "external_entry": 400,
+        "raw_error_tape": 120,
+        "raw_error_channel": 400,
+        "raw_erasure_tape": 120,
+        "sample_validity": 520,
+        "parity": 160,
+        "audit_readout": 480,
+        "public_readout": 16,
+        "fanout_and_discard": 746
+      }
+    },
+    "clamp_samples": 40,
+    "elapsed_slots": 40,
+    "observed_errors": 1,
+    "observed_erasures": 2
+  },
+  {
+    "case": {
+      "id": "erasures-only",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "error_cap": 0,
+      "corruption_slots": [],
+      "fixed": false,
+      "erasure_cap": 2,
+      "erasure_slots": [
+        7,
+        15
+      ]
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 3166,
+      "by_use": {
+        "calibration_tape": 24,
+        "natural_input_tape": 24,
+        "action_tape": 24,
+        "constants": 3,
+        "sampler_initial": 48,
+        "sampler_control": 312,
+        "sample_votes": 672,
+        "clamp": 48,
+        "receipt_law": 240,
+        "external_entry": 240,
+        "raw_error_tape": 72,
+        "raw_error_channel": 240,
+        "raw_erasure_tape": 72,
+        "sample_validity": 312,
+        "parity": 160,
+        "audit_readout": 288,
+        "public_readout": 16,
+        "fanout_and_discard": 371
+      }
+    },
+    "clamp_samples": 10,
+    "elapsed_slots": 24,
+    "observed_errors": 0,
+    "observed_erasures": 2
+  }
+]

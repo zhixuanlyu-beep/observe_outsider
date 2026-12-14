@@ -1,0 +1,4042 @@
+{
+  "format": "observe-outsider-verification-v1",
+  "status": "passed",
+  "cases": 504,
+  "primitive_interactions": 9402741,
+  "peak_live_cells": 14680,
+  "failures": [],
+  "rows": [
+    {
+      "case": "matrix-00-k0-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15849
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16515
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16902
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15879
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17266
+    },
+    {
+      "case": "matrix-00-k0-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16090
+    },
+    {
+      "case": "matrix-00-k0-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18337,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18337,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18337,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19177,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17116
+    },
+    {
+      "case": "matrix-00-k0-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19177,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17347
+    },
+    {
+      "case": "matrix-00-k0-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19177,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17317
+    },
+    {
+      "case": "matrix-00-k0-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20043,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17407
+    },
+    {
+      "case": "matrix-00-k0-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20043,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18528
+    },
+    {
+      "case": "matrix-00-k0-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20043,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18537
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15708
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16515
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16760
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15741
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17266
+    },
+    {
+      "case": "matrix-00-k0-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17944
+    },
+    {
+      "case": "matrix-00-k0-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18345,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18345,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18345,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19193,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16994
+    },
+    {
+      "case": "matrix-00-k0-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19193,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17363
+    },
+    {
+      "case": "matrix-00-k0-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19193,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17279
+    },
+    {
+      "case": "matrix-00-k0-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20067,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17259
+    },
+    {
+      "case": "matrix-00-k0-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20067,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18552
+    },
+    {
+      "case": "matrix-00-k0-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20067,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17589
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17932,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15843
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16515
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18343,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16150
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15926
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17266
+    },
+    {
+      "case": "matrix-00-k0-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18781,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17857
+    },
+    {
+      "case": "matrix-00-k0-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18353,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18353,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18353,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k0-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19209,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16876
+    },
+    {
+      "case": "matrix-00-k0-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19209,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17379
+    },
+    {
+      "case": "matrix-00-k0-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19209,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16745
+    },
+    {
+      "case": "matrix-00-k0-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20091,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17180
+    },
+    {
+      "case": "matrix-00-k0-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20091,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18576
+    },
+    {
+      "case": "matrix-00-k0-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20091,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17266
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16200
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16482
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17442
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16355
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17209
+    },
+    {
+      "case": "matrix-00-k1-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17440
+    },
+    {
+      "case": "matrix-00-k1-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18314,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18314,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18314,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19130,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17750
+    },
+    {
+      "case": "matrix-00-k1-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19130,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17314
+    },
+    {
+      "case": "matrix-00-k1-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19130,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17799
+    },
+    {
+      "case": "matrix-00-k1-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19972,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18249
+    },
+    {
+      "case": "matrix-00-k1-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19972,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18471
+    },
+    {
+      "case": "matrix-00-k1-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19972,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 19228
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16555
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16482
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17802
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16886
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17209
+    },
+    {
+      "case": "matrix-00-k1-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18165
+    },
+    {
+      "case": "matrix-00-k1-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18322,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18322,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18322,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19146,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17696
+    },
+    {
+      "case": "matrix-00-k1-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19146,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17330
+    },
+    {
+      "case": "matrix-00-k1-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19146,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17724
+    },
+    {
+      "case": "matrix-00-k1-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19996,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18182
+    },
+    {
+      "case": "matrix-00-k1-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19996,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18495
+    },
+    {
+      "case": "matrix-00-k1-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19996,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 19489
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17909,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16230
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16482
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18296,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16488
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16372
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17209
+    },
+    {
+      "case": "matrix-00-k1-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18710,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17850
+    },
+    {
+      "case": "matrix-00-k1-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18330,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18330,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18330,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-00-k1-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19162,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17711
+    },
+    {
+      "case": "matrix-00-k1-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19162,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17346
+    },
+    {
+      "case": "matrix-00-k1-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19162,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17012
+    },
+    {
+      "case": "matrix-00-k1-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20020,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18239
+    },
+    {
+      "case": "matrix-00-k1-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20020,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18519
+    },
+    {
+      "case": "matrix-00-k1-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20020,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17971
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15741
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16443
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15891
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15756
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17180
+    },
+    {
+      "case": "matrix-01-k0-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16824
+    },
+    {
+      "case": "matrix-01-k0-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18284,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18284,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18284,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19104,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17060
+    },
+    {
+      "case": "matrix-01-k0-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19104,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17274
+    },
+    {
+      "case": "matrix-01-k0-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19104,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17815
+    },
+    {
+      "case": "matrix-01-k0-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19950,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17313
+    },
+    {
+      "case": "matrix-01-k0-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19950,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18435
+    },
+    {
+      "case": "matrix-01-k0-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19950,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18712
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15640
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16443
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16763
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15646
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17180
+    },
+    {
+      "case": "matrix-01-k0-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17545
+    },
+    {
+      "case": "matrix-01-k0-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18292,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18292,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18292,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19120,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16922
+    },
+    {
+      "case": "matrix-01-k0-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19120,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17290
+    },
+    {
+      "case": "matrix-01-k0-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19120,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17772
+    },
+    {
+      "case": "matrix-01-k0-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19974,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17147
+    },
+    {
+      "case": "matrix-01-k0-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19974,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18459
+    },
+    {
+      "case": "matrix-01-k0-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19974,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17735
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17874,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15800
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16443
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18271,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17153
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15866
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17180
+    },
+    {
+      "case": "matrix-01-k0-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18695,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16647
+    },
+    {
+      "case": "matrix-01-k0-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18300,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18300,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18300,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k0-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19136,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16908
+    },
+    {
+      "case": "matrix-01-k0-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19136,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17306
+    },
+    {
+      "case": "matrix-01-k0-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19136,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17535
+    },
+    {
+      "case": "matrix-01-k0-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19998,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17206
+    },
+    {
+      "case": "matrix-01-k0-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19998,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18483
+    },
+    {
+      "case": "matrix-01-k0-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19998,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18086
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16251
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16440
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16916
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16397
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17157
+    },
+    {
+      "case": "matrix-01-k1-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18074
+    },
+    {
+      "case": "matrix-01-k1-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18303,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18303,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18303,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19119,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17746
+    },
+    {
+      "case": "matrix-01-k1-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19119,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17307
+    },
+    {
+      "case": "matrix-01-k1-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19119,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17453
+    },
+    {
+      "case": "matrix-01-k1-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19961,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18242
+    },
+    {
+      "case": "matrix-01-k1-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19961,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18464
+    },
+    {
+      "case": "matrix-01-k1-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19961,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17854
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16712
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16440
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17029
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17051
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17157
+    },
+    {
+      "case": "matrix-01-k1-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17745
+    },
+    {
+      "case": "matrix-01-k1-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18295,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18295,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18295,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19103,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17783
+    },
+    {
+      "case": "matrix-01-k1-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19103,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17291
+    },
+    {
+      "case": "matrix-01-k1-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19103,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18326
+    },
+    {
+      "case": "matrix-01-k1-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19937,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18291
+    },
+    {
+      "case": "matrix-01-k1-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19937,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18440
+    },
+    {
+      "case": "matrix-01-k1-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19937,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18892
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17877,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16211
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16443
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18254,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16851
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16328
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17160
+    },
+    {
+      "case": "matrix-01-k1-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18658,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17242
+    },
+    {
+      "case": "matrix-01-k1-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18303,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18303,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18303,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-01-k1-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19119,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17571
+    },
+    {
+      "case": "matrix-01-k1-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19119,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17307
+    },
+    {
+      "case": "matrix-01-k1-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19119,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17970
+    },
+    {
+      "case": "matrix-01-k1-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19961,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17972
+    },
+    {
+      "case": "matrix-01-k1-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19961,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18464
+    },
+    {
+      "case": "matrix-01-k1-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19961,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 19187
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15780
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16471
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16207
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15811
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17212
+    },
+    {
+      "case": "matrix-10-k0-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17398
+    },
+    {
+      "case": "matrix-10-k0-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18325,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18325,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18325,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19165,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17113
+    },
+    {
+      "case": "matrix-10-k0-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19165,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17335
+    },
+    {
+      "case": "matrix-10-k0-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19165,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18219
+    },
+    {
+      "case": "matrix-10-k0-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20031,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17406
+    },
+    {
+      "case": "matrix-10-k0-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20031,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18516
+    },
+    {
+      "case": "matrix-10-k0-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20031,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18346
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15897
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16471
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16585
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16000
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17212
+    },
+    {
+      "case": "matrix-10-k0-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18129
+    },
+    {
+      "case": "matrix-10-k0-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18317,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18317,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18317,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19149,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17195
+    },
+    {
+      "case": "matrix-10-k0-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19149,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17319
+    },
+    {
+      "case": "matrix-10-k0-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19149,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17743
+    },
+    {
+      "case": "matrix-10-k0-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20007,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17512
+    },
+    {
+      "case": "matrix-10-k0-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20007,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18492
+    },
+    {
+      "case": "matrix-10-k0-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20007,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18635
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17898,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15835
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16471
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18299,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15865
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15883
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17212
+    },
+    {
+      "case": "matrix-10-k0-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18727,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15823
+    },
+    {
+      "case": "matrix-10-k0-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18325,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18325,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18325,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k0-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19165,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16669
+    },
+    {
+      "case": "matrix-10-k0-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19165,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17335
+    },
+    {
+      "case": "matrix-10-k0-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19165,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16680
+    },
+    {
+      "case": "matrix-10-k0-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 20031,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16891
+    },
+    {
+      "case": "matrix-10-k0-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 20031,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18516
+    },
+    {
+      "case": "matrix-10-k0-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 20031,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 19346
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16171
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16406
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16313
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16236
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17119
+    },
+    {
+      "case": "matrix-10-k1-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17329
+    },
+    {
+      "case": "matrix-10-k1-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18258,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18258,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18258,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19054,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17699
+    },
+    {
+      "case": "matrix-10-k1-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19054,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17238
+    },
+    {
+      "case": "matrix-10-k1-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19054,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18725
+    },
+    {
+      "case": "matrix-10-k1-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19876,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18143
+    },
+    {
+      "case": "matrix-10-k1-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19876,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18375
+    },
+    {
+      "case": "matrix-10-k1-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19876,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18562
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16482
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16406
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17341
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16731
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17119
+    },
+    {
+      "case": "matrix-10-k1-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17370
+    },
+    {
+      "case": "matrix-10-k1-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18266,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18266,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18266,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19070,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17608
+    },
+    {
+      "case": "matrix-10-k1-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19070,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17254
+    },
+    {
+      "case": "matrix-10-k1-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19070,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18221
+    },
+    {
+      "case": "matrix-10-k1-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19900,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18031
+    },
+    {
+      "case": "matrix-10-k1-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19900,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18399
+    },
+    {
+      "case": "matrix-10-k1-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19900,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18882
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17847,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16217
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16406
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18220,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16880
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16279
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17119
+    },
+    {
+      "case": "matrix-10-k1-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18620,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17595
+    },
+    {
+      "case": "matrix-10-k1-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18274,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18274,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18274,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-10-k1-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19086,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17730
+    },
+    {
+      "case": "matrix-10-k1-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19086,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17270
+    },
+    {
+      "case": "matrix-10-k1-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19086,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18075
+    },
+    {
+      "case": "matrix-10-k1-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19924,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18223
+    },
+    {
+      "case": "matrix-10-k1-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19924,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18423
+    },
+    {
+      "case": "matrix-10-k1-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19924,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18812
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15672
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16399
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15538
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15690
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17126
+    },
+    {
+      "case": "matrix-11-k0-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16507
+    },
+    {
+      "case": "matrix-11-k0-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18272,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18272,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18272,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19092,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17057
+    },
+    {
+      "case": "matrix-11-k0-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19092,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17262
+    },
+    {
+      "case": "matrix-11-k0-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19092,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18352
+    },
+    {
+      "case": "matrix-11-k0-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19938,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17306
+    },
+    {
+      "case": "matrix-11-k0-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19938,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18423
+    },
+    {
+      "case": "matrix-11-k0-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19938,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 19035
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15827
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16399
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16448
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15786
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17126
+    },
+    {
+      "case": "matrix-11-k0-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17858
+    },
+    {
+      "case": "matrix-11-k0-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18264,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18264,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18264,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19076,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17125
+    },
+    {
+      "case": "matrix-11-k0-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19076,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17246
+    },
+    {
+      "case": "matrix-11-k0-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19076,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17508
+    },
+    {
+      "case": "matrix-11-k0-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19914,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17388
+    },
+    {
+      "case": "matrix-11-k0-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19914,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18399
+    },
+    {
+      "case": "matrix-11-k0-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19914,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 19110
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17840,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15792
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16399
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18227,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15717
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15761
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17126
+    },
+    {
+      "case": "matrix-11-k0-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18641,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16765
+    },
+    {
+      "case": "matrix-11-k0-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18272,
+      "peak_live_cells": 12488,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18272,
+      "peak_live_cells": 12448,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18272,
+      "peak_live_cells": 12474,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k0-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19092,
+      "peak_live_cells": 13584,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16686
+    },
+    {
+      "case": "matrix-11-k0-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19092,
+      "peak_live_cells": 13544,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17262
+    },
+    {
+      "case": "matrix-11-k0-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19092,
+      "peak_live_cells": 13570,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17389
+    },
+    {
+      "case": "matrix-11-k0-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19938,
+      "peak_live_cells": 14680,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16936
+    },
+    {
+      "case": "matrix-11-k0-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19938,
+      "peak_live_cells": 14640,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18423
+    },
+    {
+      "case": "matrix-11-k0-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19938,
+      "peak_live_cells": 14662,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 18196
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/8/fifo",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16222
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/8/lifo",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16364
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/8/seeded17",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16929
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/12/fifo",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16297
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/12/lifo",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17068
+    },
+    {
+      "case": "matrix-11-k1-p0-linked/12/seeded17",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17341
+    },
+    {
+      "case": "matrix-11-k1-p0-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18247,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p0-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18247,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p0-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18247,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p0-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19043,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17695
+    },
+    {
+      "case": "matrix-11-k1-p0-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19043,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17231
+    },
+    {
+      "case": "matrix-11-k1-p0-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19043,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18407
+    },
+    {
+      "case": "matrix-11-k1-p0-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19865,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18138
+    },
+    {
+      "case": "matrix-11-k1-p0-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19865,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18368
+    },
+    {
+      "case": "matrix-11-k1-p0-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19865,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18537
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/8/fifo",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16642
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/8/lifo",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16364
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/8/seeded17",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16805
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/12/fifo",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16831
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/12/lifo",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17068
+    },
+    {
+      "case": "matrix-11-k1-p1-linked/12/seeded17",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17965
+    },
+    {
+      "case": "matrix-11-k1-p1-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18239,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p1-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18239,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p1-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18239,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p1-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19027,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17732
+    },
+    {
+      "case": "matrix-11-k1-p1-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19027,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17215
+    },
+    {
+      "case": "matrix-11-k1-p1-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19027,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17523
+    },
+    {
+      "case": "matrix-11-k1-p1-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19841,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18181
+    },
+    {
+      "case": "matrix-11-k1-p1-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19841,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18344
+    },
+    {
+      "case": "matrix-11-k1-p1-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19841,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18560
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/4/fifo",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/4/lifo",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/4/seeded17",
+      "status": "insufficient",
+      "steps": 17815,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/8/fifo",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16198
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/8/lifo",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16367
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/8/seeded17",
+      "status": "located",
+      "steps": 18178,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17197
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/12/fifo",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 16200
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/12/lifo",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17071
+    },
+    {
+      "case": "matrix-11-k1-p2-linked/12/seeded17",
+      "status": "located",
+      "steps": 18568,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17473
+    },
+    {
+      "case": "matrix-11-k1-p2-count/4/fifo",
+      "status": "insufficient",
+      "steps": 18247,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p2-count/4/lifo",
+      "status": "insufficient",
+      "steps": 18247,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p2-count/4/seeded17",
+      "status": "insufficient",
+      "steps": 18247,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "matrix-11-k1-p2-count/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19043,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17587
+    },
+    {
+      "case": "matrix-11-k1-p2-count/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19043,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17231
+    },
+    {
+      "case": "matrix-11-k1-p2-count/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19043,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17836
+    },
+    {
+      "case": "matrix-11-k1-p2-count/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19865,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 17982
+    },
+    {
+      "case": "matrix-11-k1-p2-count/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19865,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18368
+    },
+    {
+      "case": "matrix-11-k1-p2-count/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19865,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 8,
+      "first_confirmation_interaction": 18686
+    },
+    {
+      "case": "no-external/4/fifo",
+      "status": "insufficient",
+      "steps": 17719,
+      "peak_live_cells": 11728,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/4/lifo",
+      "status": "insufficient",
+      "steps": 17719,
+      "peak_live_cells": 11686,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/4/seeded17",
+      "status": "insufficient",
+      "steps": 17719,
+      "peak_live_cells": 11710,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/8/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 17952,
+      "peak_live_cells": 12064,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/8/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 17952,
+      "peak_live_cells": 12022,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/8/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 17952,
+      "peak_live_cells": 12048,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/12/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 18212,
+      "peak_live_cells": 12400,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/12/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 18212,
+      "peak_live_cells": 12358,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "no-external/12/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 18212,
+      "peak_live_cells": 12384,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/4/fifo",
+      "status": "insufficient",
+      "steps": 17888,
+      "peak_live_cells": 11944,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/4/lifo",
+      "status": "insufficient",
+      "steps": 17888,
+      "peak_live_cells": 11904,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/4/seeded17",
+      "status": "insufficient",
+      "steps": 17888,
+      "peak_live_cells": 11930,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/8/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 18289,
+      "peak_live_cells": 12496,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/8/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 18289,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/8/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 18289,
+      "peak_live_cells": 12482,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/12/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 18717,
+      "peak_live_cells": 13048,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/12/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 18717,
+      "peak_live_cells": 13008,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "silent-external/12/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 18717,
+      "peak_live_cells": 13034,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/4/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 17899,
+      "peak_live_cells": 11880,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/4/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 17899,
+      "peak_live_cells": 11840,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/4/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 17899,
+      "peak_live_cells": 11866,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/8/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 18301,
+      "peak_live_cells": 12376,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/8/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 18301,
+      "peak_live_cells": 12336,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/8/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 18301,
+      "peak_live_cells": 12362,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "late-context/12/fifo",
+      "status": "located",
+      "steps": 18645,
+      "peak_live_cells": 12864,
+      "first_confirmation_frame": 12,
+      "first_confirmation_interaction": 18185
+    },
+    {
+      "case": "late-context/12/lifo",
+      "status": "located",
+      "steps": 18645,
+      "peak_live_cells": 12824,
+      "first_confirmation_frame": 12,
+      "first_confirmation_interaction": 10922
+    },
+    {
+      "case": "late-context/12/seeded17",
+      "status": "located",
+      "steps": 18645,
+      "peak_live_cells": 12850,
+      "first_confirmation_frame": 12,
+      "first_confirmation_interaction": 17788
+    },
+    {
+      "case": "dense-direct/4/fifo",
+      "status": "located",
+      "steps": 17905,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13091
+    },
+    {
+      "case": "dense-direct/4/lifo",
+      "status": "located",
+      "steps": 17905,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 11819
+    },
+    {
+      "case": "dense-direct/4/seeded17",
+      "status": "located",
+      "steps": 17905,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14779
+    },
+    {
+      "case": "dense-direct/8/fifo",
+      "status": "located",
+      "steps": 18317,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13873
+    },
+    {
+      "case": "dense-direct/8/lifo",
+      "status": "located",
+      "steps": 18317,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 12473
+    },
+    {
+      "case": "dense-direct/8/seeded17",
+      "status": "located",
+      "steps": 18317,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14346
+    },
+    {
+      "case": "dense-direct/12/fifo",
+      "status": "located",
+      "steps": 18729,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13834
+    },
+    {
+      "case": "dense-direct/12/lifo",
+      "status": "located",
+      "steps": 18729,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 12885
+    },
+    {
+      "case": "dense-direct/12/seeded17",
+      "status": "located",
+      "steps": 18729,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 16208
+    },
+    {
+      "case": "dense-endogenous-copy/4/fifo",
+      "status": "located",
+      "steps": 18053,
+      "peak_live_cells": 12088,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13239
+    },
+    {
+      "case": "dense-endogenous-copy/4/lifo",
+      "status": "located",
+      "steps": 18053,
+      "peak_live_cells": 12048,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 11967
+    },
+    {
+      "case": "dense-endogenous-copy/4/seeded17",
+      "status": "located",
+      "steps": 18053,
+      "peak_live_cells": 12074,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13538
+    },
+    {
+      "case": "dense-endogenous-copy/8/fifo",
+      "status": "located",
+      "steps": 18613,
+      "peak_live_cells": 12784,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14169
+    },
+    {
+      "case": "dense-endogenous-copy/8/lifo",
+      "status": "located",
+      "steps": 18613,
+      "peak_live_cells": 12744,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 12769
+    },
+    {
+      "case": "dense-endogenous-copy/8/seeded17",
+      "status": "located",
+      "steps": 18613,
+      "peak_live_cells": 12770,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 15770
+    },
+    {
+      "case": "dense-endogenous-copy/12/fifo",
+      "status": "located",
+      "steps": 19173,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14173
+    },
+    {
+      "case": "dense-endogenous-copy/12/lifo",
+      "status": "located",
+      "steps": 19173,
+      "peak_live_cells": 13440,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13329
+    },
+    {
+      "case": "dense-endogenous-copy/12/seeded17",
+      "status": "located",
+      "steps": 19173,
+      "peak_live_cells": 13466,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 16414
+    },
+    {
+      "case": "dense-anonymous/4/fifo",
+      "status": "ambiguous-source",
+      "steps": 18306,
+      "peak_live_cells": 12456,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14701
+    },
+    {
+      "case": "dense-anonymous/4/lifo",
+      "status": "ambiguous-source",
+      "steps": 18306,
+      "peak_live_cells": 12416,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 12467
+    },
+    {
+      "case": "dense-anonymous/4/seeded17",
+      "status": "ambiguous-source",
+      "steps": 18306,
+      "peak_live_cells": 12442,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14628
+    },
+    {
+      "case": "dense-anonymous/8/fifo",
+      "status": "ambiguous-source",
+      "steps": 19130,
+      "peak_live_cells": 13520,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 15840
+    },
+    {
+      "case": "dense-anonymous/8/lifo",
+      "status": "ambiguous-source",
+      "steps": 19130,
+      "peak_live_cells": 13480,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 13287
+    },
+    {
+      "case": "dense-anonymous/8/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19130,
+      "peak_live_cells": 13506,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 16144
+    },
+    {
+      "case": "dense-anonymous/12/fifo",
+      "status": "ambiguous-source",
+      "steps": 19954,
+      "peak_live_cells": 14584,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 16467
+    },
+    {
+      "case": "dense-anonymous/12/lifo",
+      "status": "ambiguous-source",
+      "steps": 19954,
+      "peak_live_cells": 14544,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 14111
+    },
+    {
+      "case": "dense-anonymous/12/seeded17",
+      "status": "ambiguous-source",
+      "steps": 19954,
+      "peak_live_cells": 14566,
+      "first_confirmation_frame": 4,
+      "first_confirmation_interaction": 16900
+    },
+    {
+      "case": "memory-clear/4/fifo",
+      "status": "insufficient",
+      "steps": 17934,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "memory-clear/4/lifo",
+      "status": "insufficient",
+      "steps": 17934,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "memory-clear/4/seeded17",
+      "status": "insufficient",
+      "steps": 17934,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "memory-clear/8/fifo",
+      "status": "located",
+      "steps": 18325,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15563
+    },
+    {
+      "case": "memory-clear/8/lifo",
+      "status": "located",
+      "steps": 18325,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 10760
+    },
+    {
+      "case": "memory-clear/8/seeded17",
+      "status": "located",
+      "steps": 18325,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 15307
+    },
+    {
+      "case": "memory-clear/12/fifo",
+      "status": "located",
+      "steps": 18737,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 16271
+    },
+    {
+      "case": "memory-clear/12/lifo",
+      "status": "located",
+      "steps": 18737,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 11172
+    },
+    {
+      "case": "memory-clear/12/seeded17",
+      "status": "located",
+      "steps": 18737,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": 7,
+      "first_confirmation_interaction": 17280
+    },
+    {
+      "case": "prediction-conflict/4/fifo",
+      "status": "insufficient",
+      "steps": 17939,
+      "peak_live_cells": 11912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/4/lifo",
+      "status": "insufficient",
+      "steps": 17939,
+      "peak_live_cells": 11872,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/4/seeded17",
+      "status": "insufficient",
+      "steps": 17939,
+      "peak_live_cells": 11898,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/8/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 18343,
+      "peak_live_cells": 12432,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/8/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 18343,
+      "peak_live_cells": 12392,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/8/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 18343,
+      "peak_live_cells": 12418,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/12/fifo",
+      "status": "no-anomaly-witness",
+      "steps": 18763,
+      "peak_live_cells": 12952,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/12/lifo",
+      "status": "no-anomaly-witness",
+      "steps": 18763,
+      "peak_live_cells": 12912,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    },
+    {
+      "case": "prediction-conflict/12/seeded17",
+      "status": "no-anomaly-witness",
+      "steps": 18763,
+      "peak_live_cells": 12938,
+      "first_confirmation_frame": null,
+      "first_confirmation_interaction": null
+    }
+  ]
+}

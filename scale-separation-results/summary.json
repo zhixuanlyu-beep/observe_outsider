@@ -1,0 +1,25 @@
+{
+  "world_runs": 75,
+  "prefix_certificates": 15,
+  "first_pulse_scales_at_20_percent": [
+    4,
+    5,
+    6
+  ],
+  "adjacent_first_pulse_scales_at_20_percent": [
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "repeated_pulse_scales_at_20_percent": [
+    4,
+    5,
+    6
+  ],
+  "direct_ceiling_below_18_percent": true
+}

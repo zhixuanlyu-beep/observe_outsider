@@ -1,0 +1,2118 @@
+{
+  "schema_version": 1,
+  "model": {
+    "law_values": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "law_bit_mapping": "bit k is reply under condition k",
+    "triggers": [
+      0,
+      1
+    ],
+    "ports": [
+      0,
+      1,
+      2
+    ],
+    "no_port": -1,
+    "passive_bindings": [
+      "bound",
+      "anonymous"
+    ],
+    "fairness_requirements": [
+      0,
+      1
+    ]
+  },
+  "family_sizes": {
+    "all": 128,
+    "no_external": 32,
+    "exactly_one_external": 96,
+    "active_external": 24,
+    "silent_external": 72,
+    "endogenous": 48,
+    "no_anomaly": 32
+  },
+  "deadlines": {
+    "passive_bound_two_conditions": {
+      "conditions": [
+        0,
+        1
+      ],
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "location": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "attribution": {
+          "shortest_witness_frames": null,
+          "worst_deadline_frames": null,
+          "identified_worlds": 0,
+          "total_worlds": 128
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 2,
+          "worst_deadline_frames": null,
+          "identified_worlds": 32,
+          "total_worlds": 128
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        }
+      }
+    },
+    "passive_bound_four_frames": {
+      "conditions": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "location": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "attribution": {
+          "shortest_witness_frames": null,
+          "worst_deadline_frames": null,
+          "identified_worlds": 0,
+          "total_worlds": 128
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 2,
+          "worst_deadline_frames": null,
+          "identified_worlds": 32,
+          "total_worlds": 128
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        }
+      }
+    },
+    "anonymous_four_frames": {
+      "conditions": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "family": "all",
+      "source_binding": "anonymous",
+      "provenance_recorded": false,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "location": {
+          "shortest_witness_frames": 2,
+          "worst_deadline_frames": null,
+          "identified_worlds": 32,
+          "total_worlds": 128
+        },
+        "attribution": {
+          "shortest_witness_frames": null,
+          "worst_deadline_frames": null,
+          "identified_worlds": 0,
+          "total_worlds": 128
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 2,
+          "worst_deadline_frames": null,
+          "identified_worlds": 32,
+          "total_worlds": 128
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        }
+      }
+    },
+    "provenance_all_two_conditions": {
+      "conditions": [
+        0,
+        1
+      ],
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "location": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "attribution": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": null,
+          "identified_worlds": 24,
+          "total_worlds": 128
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        }
+      }
+    },
+    "provenance_all_four_frames": {
+      "conditions": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "location": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "attribution": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": null,
+          "identified_worlds": 24,
+          "total_worlds": 128
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 128,
+          "total_worlds": 128
+        }
+      }
+    },
+    "active_external_provenance_two_conditions": {
+      "conditions": [
+        0,
+        1
+      ],
+      "family": "active_external",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 0,
+          "worst_deadline_frames": 0,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "location": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "attribution": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 0,
+          "worst_deadline_frames": 0,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 1,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        }
+      }
+    },
+    "active_external_provenance_four_frames": {
+      "conditions": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "family": "active_external",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "questions": {
+        "detection": {
+          "shortest_witness_frames": 0,
+          "worst_deadline_frames": 0,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "location": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "attribution": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 2,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "causal_attribution": {
+          "shortest_witness_frames": 0,
+          "worst_deadline_frames": 0,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        },
+        "trigger": {
+          "shortest_witness_frames": 1,
+          "worst_deadline_frames": 1,
+          "identified_worlds": 24,
+          "total_worlds": 24
+        }
+      }
+    }
+  },
+  "ambiguity": {
+    "bound_detection": {
+      "question": "detection",
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "fair_eventual",
+      "answer_relevant_pairs": 3072,
+      "permanent_pairs": 0,
+      "fair_eventual_pairs": 1536,
+      "uniform_pairs": 1536,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "fair_eventual",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 1,
+        "ambiguous_components": 1,
+        "fair_components": [],
+        "fair_cycle_exists": false,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          1
+        ],
+        "missing_fairness_conditions": [
+          0
+        ],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": -1
+        },
+        "left_answer": false,
+        "right_answer": true
+      }
+    },
+    "bound_location": {
+      "question": "location",
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "fair_eventual",
+      "answer_relevant_pairs": 6144,
+      "permanent_pairs": 0,
+      "fair_eventual_pairs": 2304,
+      "uniform_pairs": 3840,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "fair_eventual",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 1,
+        "ambiguous_components": 1,
+        "fair_components": [],
+        "fair_cycle_exists": false,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          1
+        ],
+        "missing_fairness_conditions": [
+          0
+        ],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": -1
+        },
+        "left_answer": -1,
+        "right_answer": 0
+      }
+    },
+    "anonymous_location": {
+      "question": "location",
+      "family": "all",
+      "source_binding": "anonymous",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "permanent_ambiguity",
+      "answer_relevant_pairs": 6144,
+      "permanent_pairs": 384,
+      "fair_eventual_pairs": 2304,
+      "uniform_pairs": 3456,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "permanent_ambiguity",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 2,
+        "ambiguous_components": 1,
+        "fair_components": [
+          {
+            "states": [
+              "(World(law=0, trigger=0, behavior_port=0, external_target=-1), World(law=0, trigger=0, behavior_port=1, external_target=-1))"
+            ],
+            "edge_labels": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "fair_cycle_exists": true,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          0,
+          1
+        ],
+        "missing_fairness_conditions": [],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 1,
+          "external_target": -1
+        },
+        "left_answer": 0,
+        "right_answer": 1
+      }
+    },
+    "passive_attribution": {
+      "question": "attribution",
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "permanent_ambiguity",
+      "answer_relevant_pairs": 6144,
+      "permanent_pairs": 240,
+      "fair_eventual_pairs": 2208,
+      "uniform_pairs": 3696,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "permanent_ambiguity",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 2,
+        "ambiguous_components": 1,
+        "fair_components": [
+          {
+            "states": [
+              "(World(law=0, trigger=0, behavior_port=-1, external_target=-1), World(law=0, trigger=0, behavior_port=-1, external_target=0))"
+            ],
+            "edge_labels": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "fair_cycle_exists": true,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          0,
+          1
+        ],
+        "missing_fairness_conditions": [],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": 0
+        },
+        "left_answer": -1,
+        "right_answer": 0
+      }
+    },
+    "silent_external_provenance_attribution": {
+      "question": "attribution",
+      "family": "silent_external",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "permanent_ambiguity",
+      "answer_relevant_pairs": 1728,
+      "permanent_pairs": 72,
+      "fair_eventual_pairs": 672,
+      "uniform_pairs": 984,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "permanent_ambiguity",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 2,
+        "ambiguous_components": 1,
+        "fair_components": [
+          {
+            "states": [
+              "(World(law=0, trigger=0, behavior_port=-1, external_target=0), World(law=0, trigger=0, behavior_port=-1, external_target=1))"
+            ],
+            "edge_labels": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "fair_cycle_exists": true,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          0,
+          1
+        ],
+        "missing_fairness_conditions": [],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": 0
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": 1
+        },
+        "left_answer": 0,
+        "right_answer": 1
+      }
+    },
+    "passive_causal_attribution": {
+      "question": "causal_attribution",
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "permanent_ambiguity",
+      "answer_relevant_pairs": 2496,
+      "permanent_pairs": 72,
+      "fair_eventual_pairs": 816,
+      "uniform_pairs": 1608,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "permanent_ambiguity",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 2,
+        "ambiguous_components": 1,
+        "fair_components": [
+          {
+            "states": [
+              "(World(law=0, trigger=0, behavior_port=0, external_target=-1), World(law=0, trigger=0, behavior_port=0, external_target=0))"
+            ],
+            "edge_labels": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "fair_cycle_exists": true,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          0,
+          1
+        ],
+        "missing_fairness_conditions": [],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "left_answer": false,
+        "right_answer": true
+      }
+    },
+    "provenance_causal_attribution": {
+      "question": "causal_attribution",
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "fair_eventual",
+      "answer_relevant_pairs": 2496,
+      "permanent_pairs": 0,
+      "fair_eventual_pairs": 816,
+      "uniform_pairs": 1680,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "fair_eventual",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 1,
+        "ambiguous_components": 1,
+        "fair_components": [],
+        "fair_cycle_exists": false,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          1
+        ],
+        "missing_fairness_conditions": [
+          0
+        ],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": -1,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "left_answer": false,
+        "right_answer": true
+      }
+    },
+    "external_vs_no_external_causal": {
+      "question": "causal_attribution",
+      "family": "all",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "permanent_ambiguity",
+      "answer_relevant_pairs": 2496,
+      "permanent_pairs": 72,
+      "fair_eventual_pairs": 816,
+      "uniform_pairs": 1608,
+      "worst_distinguishing_deadline_frames": null,
+      "witness": {
+        "classification": "permanent_ambiguity",
+        "longest_ambiguous_prefix": null,
+        "worst_distinguishing_deadline_frames": null,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 2,
+        "ambiguous_components": 1,
+        "fair_components": [
+          {
+            "states": [
+              "(World(law=0, trigger=0, behavior_port=0, external_target=-1), World(law=0, trigger=0, behavior_port=0, external_target=0))"
+            ],
+            "edge_labels": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "fair_cycle_exists": true,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [
+          0,
+          1
+        ],
+        "missing_fairness_conditions": [],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": -1
+        },
+        "right": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "left_answer": false,
+        "right_answer": true
+      }
+    },
+    "active_external_trigger": {
+      "question": "trigger",
+      "family": "active_external",
+      "source_binding": "bound",
+      "provenance_recorded": false,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "uniform_bound",
+      "answer_relevant_pairs": 144,
+      "permanent_pairs": 0,
+      "fair_eventual_pairs": 0,
+      "uniform_pairs": 144,
+      "worst_distinguishing_deadline_frames": 1,
+      "witness": {
+        "classification": "uniform_bound",
+        "longest_ambiguous_prefix": 0,
+        "worst_distinguishing_deadline_frames": 1,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 0,
+        "ambiguous_components": 0,
+        "fair_components": [],
+        "fair_cycle_exists": false,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [],
+        "missing_fairness_conditions": [
+          0,
+          1
+        ],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "right": {
+          "law": 0,
+          "trigger": 1,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "left_answer": 0,
+        "right_answer": 1
+      }
+    },
+    "active_external_provenance_trigger": {
+      "question": "trigger",
+      "family": "active_external",
+      "source_binding": "bound",
+      "provenance_recorded": true,
+      "fairness_requirements": [
+        0,
+        1
+      ],
+      "classification": "uniform_bound",
+      "answer_relevant_pairs": 144,
+      "permanent_pairs": 0,
+      "fair_eventual_pairs": 0,
+      "uniform_pairs": 144,
+      "worst_distinguishing_deadline_frames": 1,
+      "witness": {
+        "classification": "uniform_bound",
+        "longest_ambiguous_prefix": 0,
+        "worst_distinguishing_deadline_frames": 1,
+        "reachable_ambiguous_states": 1,
+        "reachable_ambiguous_edges": 0,
+        "ambiguous_components": 0,
+        "fair_components": [],
+        "fair_cycle_exists": false,
+        "fairness_requirements": [
+          "0",
+          "1"
+        ],
+        "common_condition_edges": [],
+        "missing_fairness_conditions": [
+          0,
+          1
+        ],
+        "left": {
+          "law": 0,
+          "trigger": 0,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "right": {
+          "law": 0,
+          "trigger": 1,
+          "behavior_port": 0,
+          "external_target": 0
+        },
+        "left_answer": 0,
+        "right_answer": 1
+      }
+    }
+  },
+  "counterexamples": {
+    "no_external_control": {
+      "world": {
+        "law": 0,
+        "trigger": 1,
+        "behavior_port": -1,
+        "external_target": -1
+      },
+      "history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": false,
+            "possible_values": [
+              false
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": -1,
+            "possible_values": [
+              -1
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": true,
+            "value": false,
+            "possible_values": [
+              false
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": null,
+            "possible_values": [
+              null
+            ]
+          }
+        },
+        "candidates": {
+          "count": 8,
+          "laws": {
+            "0": 8
+          },
+          "triggers": {
+            "0": 4,
+            "1": 4
+          },
+          "behavior_ports": {
+            "-1": 8
+          },
+          "external_targets": {
+            "-1": 2,
+            "0": 2,
+            "1": 2,
+            "2": 2
+          }
+        }
+      }
+    },
+    "silent_external_control": {
+      "world": {
+        "law": 0,
+        "trigger": 0,
+        "behavior_port": -1,
+        "external_target": 2
+      },
+      "history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "explanation": "The sole aperture exists but produces no local reply."
+    },
+    "late_trigger": {
+      "world": {
+        "law": 0,
+        "trigger": 1,
+        "behavior_port": 0,
+        "external_target": -1
+      },
+      "history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "first_two_frames": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "location": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              null,
+              1
+            ]
+          }
+        },
+        "candidates": {
+          "count": 40,
+          "laws": {
+            "0": 20,
+            "2": 20
+          },
+          "triggers": {
+            "0": 8,
+            "1": 32
+          },
+          "behavior_ports": {
+            "-1": 16,
+            "0": 8,
+            "1": 8,
+            "2": 8
+          },
+          "external_targets": {
+            "-1": 10,
+            "0": 10,
+            "1": 10,
+            "2": 10
+          }
+        }
+      },
+      "all_three_frames": {
+        "consistent": true,
+        "frame_count": 3,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 1,
+            "possible_values": [
+              1
+            ]
+          }
+        },
+        "candidates": {
+          "count": 4,
+          "laws": {
+            "0": 4
+          },
+          "triggers": {
+            "1": 4
+          },
+          "behavior_ports": {
+            "0": 4
+          },
+          "external_targets": {
+            "-1": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        }
+      },
+      "first_confirmation_frames": 3
+    },
+    "anonymous_sources": {
+      "left_world": {
+        "law": 0,
+        "trigger": 0,
+        "behavior_port": 0,
+        "external_target": -1
+      },
+      "right_world": {
+        "law": 0,
+        "trigger": 0,
+        "behavior_port": 1,
+        "external_target": -1
+      },
+      "left_bound_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "right_bound_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "bound_identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          }
+        },
+        "candidates": {
+          "count": 4,
+          "laws": {
+            "0": 4
+          },
+          "triggers": {
+            "0": 4
+          },
+          "behavior_ports": {
+            "0": 4
+          },
+          "external_targets": {
+            "-1": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        }
+      },
+      "anonymous_history": {
+        "source_binding": "anonymous",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": 1
+          },
+          {
+            "condition": 1,
+            "payload": 0
+          }
+        ]
+      },
+      "anonymous_histories_equal": true,
+      "anonymous_identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "anonymous",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              0,
+              1,
+              2
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          }
+        },
+        "candidates": {
+          "count": 12,
+          "laws": {
+            "0": 12
+          },
+          "triggers": {
+            "0": 12
+          },
+          "behavior_ports": {
+            "0": 4,
+            "1": 4,
+            "2": 4
+          },
+          "external_targets": {
+            "-1": 3,
+            "0": 3,
+            "1": 3,
+            "2": 3
+          }
+        }
+      }
+    },
+    "memory_erasure": {
+      "full_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "full_identification": {
+        "consistent": true,
+        "frame_count": 3,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 1,
+            "possible_values": [
+              1
+            ]
+          }
+        },
+        "candidates": {
+          "count": 4,
+          "laws": {
+            "0": 4
+          },
+          "triggers": {
+            "1": 4
+          },
+          "behavior_ports": {
+            "0": 4
+          },
+          "external_targets": {
+            "-1": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        }
+      },
+      "last_frame_only": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "last_frame_identification": {
+        "consistent": true,
+        "frame_count": 1,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "location": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              null,
+              1
+            ]
+          }
+        },
+        "candidates": {
+          "count": 40,
+          "laws": {
+            "0": 20,
+            "2": 20
+          },
+          "triggers": {
+            "0": 8,
+            "1": 32
+          },
+          "behavior_ports": {
+            "-1": 16,
+            "0": 8,
+            "1": 8,
+            "2": 8
+          },
+          "external_targets": {
+            "-1": 10,
+            "0": 10,
+            "1": 10,
+            "2": 10
+          }
+        }
+      },
+      "note": "The final normal frame cannot reconstruct an earlier anomaly."
+    },
+    "same_final_frame_different_history": {
+      "left_world": {
+        "law": 0,
+        "trigger": 1,
+        "behavior_port": 0,
+        "external_target": -1
+      },
+      "right_world": {
+        "law": 0,
+        "trigger": 1,
+        "behavior_port": -1,
+        "external_target": -1
+      },
+      "left_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "right_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "same_final_frame": true,
+      "left_detection": {
+        "known": true,
+        "value": true,
+        "possible_values": [
+          true
+        ]
+      },
+      "right_detection": {
+        "known": true,
+        "value": false,
+        "possible_values": [
+          false
+        ]
+      }
+    },
+    "same_final_three_frames_different_history": {
+      "left_world": {
+        "law": 0,
+        "trigger": 1,
+        "behavior_port": 0,
+        "external_target": -1
+      },
+      "right_world": {
+        "law": 0,
+        "trigger": 1,
+        "behavior_port": -1,
+        "external_target": -1
+      },
+      "left_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "right_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 0,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "same_final_three_frames": true,
+      "left_detection": {
+        "known": true,
+        "value": true,
+        "possible_values": [
+          true
+        ]
+      },
+      "right_detection": {
+        "known": true,
+        "value": false,
+        "possible_values": [
+          false
+        ]
+      }
+    },
+    "endogenous_replication": {
+      "externally_caused": {
+        "law": 0,
+        "trigger": 0,
+        "behavior_port": 0,
+        "external_target": 0
+      },
+      "endogenous_clone": {
+        "law": 0,
+        "trigger": 0,
+        "behavior_port": 0,
+        "external_target": 1
+      },
+      "passive_histories_equal": true,
+      "passive_history": {
+        "source_binding": "bound",
+        "source_events": null,
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "passive_identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              -1,
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              false,
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          }
+        },
+        "candidates": {
+          "count": 4,
+          "laws": {
+            "0": 4
+          },
+          "triggers": {
+            "0": 4
+          },
+          "behavior_ports": {
+            "0": 4
+          },
+          "external_targets": {
+            "-1": 1,
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        }
+      },
+      "exactly_one_passive_identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": false,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              0,
+              1,
+              2
+            ]
+          },
+          "causal_attribution": {
+            "known": false,
+            "value": null,
+            "possible_values": [
+              true,
+              false
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          }
+        },
+        "candidates": {
+          "count": 3,
+          "laws": {
+            "0": 3
+          },
+          "triggers": {
+            "0": 3
+          },
+          "behavior_ports": {
+            "0": 3
+          },
+          "external_targets": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          }
+        }
+      },
+      "externally_caused_provenance": {
+        "source_binding": "bound",
+        "source_events": [
+          0,
+          null
+        ],
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "clone_provenance": {
+        "source_binding": "bound",
+        "source_events": [
+          null,
+          null
+        ],
+        "frames": [
+          {
+            "condition": 0,
+            "payload": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "condition": 1,
+            "payload": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "provenance_histories_equal": false,
+      "source_identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": true,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "causal_attribution": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          }
+        },
+        "candidates": {
+          "count": 1,
+          "laws": {
+            "0": 1
+          },
+          "triggers": {
+            "0": 1
+          },
+          "behavior_ports": {
+            "0": 1
+          },
+          "external_targets": {
+            "0": 1
+          }
+        }
+      },
+      "exactly_one_source_identification": {
+        "consistent": true,
+        "frame_count": 2,
+        "source_binding": "bound",
+        "provenance_recorded": true,
+        "questions": {
+          "detection": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "location": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "attribution": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          },
+          "causal_attribution": {
+            "known": true,
+            "value": true,
+            "possible_values": [
+              true
+            ]
+          },
+          "trigger": {
+            "known": true,
+            "value": 0,
+            "possible_values": [
+              0
+            ]
+          }
+        },
+        "candidates": {
+          "count": 1,
+          "laws": {
+            "0": 1
+          },
+          "triggers": {
+            "0": 1
+          },
+          "behavior_ports": {
+            "0": 1
+          },
+          "external_targets": {
+            "0": 1
+          }
+        }
+      },
+      "attribution_differs": true,
+      "causal_attribution_differs": true
+    }
+  }
+}

@@ -1,0 +1,3778 @@
+[
+  {
+    "case": {
+      "id": "passive/absent",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [],
+      "clamped": [],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 218,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 32,
+        "fanout_and_discard": 15
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "passive/action",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 330,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 32,
+        "fanout_and_discard": 23
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "miss-phase/absent",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 218,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 32,
+        "fanout_and_discard": 15
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "miss-phase/action",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 330,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 32,
+        "fanout_and_discard": 23
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/-1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 390,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 43
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/0",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        1
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/2",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        2
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/3",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/4",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        4
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/5",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        5
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/6",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        6
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/0/7",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        0
+      ],
+      "actions": [
+        7
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/-1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 390,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 43
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/0",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        1
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/2",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        2
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/3",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/4",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        4
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/5",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        5
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/6",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        6
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/1/7",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        7
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/-1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 390,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 43
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/0",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        1
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/2",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        2
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/3",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/4",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        4
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/5",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        5
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/6",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        6
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/2/7",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        7
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/-1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 390,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 43
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/0",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/1",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        1
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/2",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        2
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/3",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/4",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        4
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/5",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        5
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/6",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        6
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "single/3/7",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        1
+      ],
+      "actions": [
+        7
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 502,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 16,
+        "fanout_and_discard": 51
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/0/0",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/0/1",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/0/2",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/0/3",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        0,
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/0/4",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        4,
+        13
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/0/5",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        1,
+        9
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/1/0",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/1/1",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/1/2",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/1/3",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        0,
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/1/4",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        4,
+        13
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "double/1/5",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        1,
+        9
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "small-fibre/left",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1,
+        2
+      ],
+      "baseline": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        0
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 330,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 32,
+        "fanout_and_discard": 23
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "small-fibre/right",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1,
+        2
+      ],
+      "baseline": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "actions": [
+        4
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 330,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 32,
+        "fanout_and_discard": 23
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "endogenous-mimic",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        1,
+        9
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 2,
+      "repetition": 1,
+      "mechanism": "endogenous",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1451,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 0,
+        "endogenous_entry": 160,
+        "parity": 690,
+        "readout": 36,
+        "fanout_and_discard": 178
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "protected",
+      "schedule": "fifo",
+      "m": 3,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        0,
+        1
+      ],
+      "actions": [
+        3
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 3,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 542,
+      "by_use": {
+        "calibration_tape": 24,
+        "controller_tape": 24,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 24,
+        "clamp_command": 24,
+        "input_cut": 19,
+        "receipt_law": 80,
+        "external_entry": 80,
+        "endogenous_entry": 0,
+        "parity": 160,
+        "readout": 48,
+        "fanout_and_discard": 59
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "quadratic/absent",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [],
+      "baseline": [],
+      "actions": [],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "ordinary",
+      "monomials": [
+        3,
+        12
+      ],
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 895,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 0,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 0,
+        "endogenous_entry": 0,
+        "parity": 430,
+        "readout": 20,
+        "fanout_and_discard": 106
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "quadratic/action",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [],
+      "baseline": [],
+      "actions": [
+        11
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": [
+        3,
+        12
+      ],
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1119,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 430,
+        "readout": 20,
+        "fanout_and_discard": 122
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "quadratic-limit/left",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [],
+      "baseline": [],
+      "actions": [
+        3,
+        7
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": [],
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 658,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 64,
+        "fanout_and_discard": 47
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "quadratic-limit/right",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [],
+      "baseline": [],
+      "actions": [
+        11,
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "raw",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": [
+        3
+      ],
+      "source": "tape"
+    },
+    "reading": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sizes": {
+      "initial_cells": 658,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 0,
+        "readout": 64,
+        "fanout_and_discard": 47
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "controller/counter",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "counter"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 2043,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 0,
+        "controller_initial": 12,
+        "controller_logic": 810,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 430,
+        "readout": 20,
+        "fanout_and_discard": 272
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "controller/tape",
+      "schedule": "fifo",
+      "m": 4,
+      "contexts": [
+        1
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "actions": [
+        15
+      ],
+      "clamped": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readout": "parity",
+      "sparsity": 1,
+      "repetition": 1,
+      "mechanism": "external",
+      "monomials": null,
+      "source": "tape"
+    },
+    "reading": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "sizes": {
+      "initial_cells": 1119,
+      "by_use": {
+        "calibration_tape": 48,
+        "controller_tape": 48,
+        "controller_initial": 0,
+        "controller_logic": 0,
+        "natural_input_tape": 48,
+        "clamp_command": 48,
+        "input_cut": 35,
+        "receipt_law": 160,
+        "external_entry": 160,
+        "endogenous_entry": 0,
+        "parity": 430,
+        "readout": 20,
+        "fanout_and_discard": 122
+      }
+    }
+  }
+]

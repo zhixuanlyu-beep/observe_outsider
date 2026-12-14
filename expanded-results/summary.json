@@ -1,0 +1,21 @@
+{
+  "cases": 516,
+  "schedules": {
+    "fifo": 172,
+    "lifo": 172,
+    "seeded17": 172
+  },
+  "verdicts": {
+    "insufficient": 168,
+    "located": 240,
+    "no-anomaly-witness": 108
+  },
+  "first_confirmation_frames": {
+    "7": 132,
+    "8": 132
+  },
+  "interactions": 9506412,
+  "peak_live_cells": 13630,
+  "incomplete": [],
+  "pairs": 252
+}

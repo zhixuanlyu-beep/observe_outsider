@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "budget_instances": 1440,
+  "instances_priced_by_finite_ranks": 192,
+  "finite_budget_instances": 1440,
+  "finite_instances_priced_by_ranks": 192,
+  "subset_sum_cases": 200,
+  "sparse_period": {
+    "period": 2600000103936,
+    "candidate_count": 26,
+    "budget": 38,
+    "settled": {
+      "frames": null,
+      "plan": {
+        "taps": [
+          0,
+          200000010713,
+          500000020801,
+          800000030264,
+          1100000047293,
+          1400000055506,
+          1600000067915,
+          1700000071285,
+          2200000092554,
+          2500000103936
+        ],
+        "spent": 38,
+        "state_bits": 1600000060393,
+        "base_state_bits": 1600000060393,
+        "constant_bonus": 0
+      }
+    },
+    "finite": {
+      "frames": 866666701312,
+      "plan": {
+        "taps": [
+          100000003571,
+          200000010713,
+          400000019328,
+          500000020801,
+          800000030264
+        ],
+        "spent": 38,
+        "state_bits": 300000007991,
+        "base_state_bits": 300000007991,
+        "constant_bonus": 0
+      }
+    }
+  },
+  "short_window_reversal": {
+    "period": 5,
+    "receipts": [
+      0,
+      1
+    ],
+    "budget": 1,
+    "no_tap_window_state_bits": 2,
+    "cases": [
+      {
+        "tap": 1,
+        "period_window_state_bits": 1,
+        "settled_state_bits": 4
+      },
+      {
+        "tap": 3,
+        "period_window_state_bits": 2,
+        "settled_state_bits": 3
+      }
+    ],
+    "finite_plan": {
+      "taps": [
+        1
+      ],
+      "spent": 1,
+      "state_bits": 1,
+      "base_state_bits": 1,
+      "constant_bonus": 0
+    },
+    "settled_plan": {
+      "taps": [
+        3
+      ],
+      "spent": 1,
+      "state_bits": 3,
+      "base_state_bits": 3,
+      "constant_bonus": 0
+    }
+  },
+  "native_worlds_replayed": 6,
+  "certificates_sha256": "3d5aca41ab60d3435e3e31429d511e1385b8b2154d013a716984a35e56aa6398"
+}

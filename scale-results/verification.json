@@ -1,0 +1,108 @@
+{
+  "format": "observe-outsider-scale-v1",
+  "status": "passed",
+  "matrix_sha256": "b9a59ca64ad4d754169ea3b1e499d09373f4180993d56f06d83869d46528c90b",
+  "world_runs": 216,
+  "observation_runs": 184,
+  "world_primitive_interactions": 169461,
+  "labelled_cases_enumerated": {
+    "ordinary": [
+      8,
+      256,
+      7776
+    ],
+    "external": [
+      288,
+      9216,
+      279936
+    ]
+  },
+  "acceptance_pairs": [
+    {
+      "pair": "equivalent-prefix",
+      "matching_passive_windows": [
+        4,
+        8,
+        12
+      ],
+      "independent_reruns": [
+        {
+          "frames": 4,
+          "native_result_sha256": "690a345fac7f52055041b68fec6608a93f042df02e9ba99db289efe1d77b50ba"
+        },
+        {
+          "frames": 8,
+          "native_result_sha256": "83ea91b02d3a72572de650fcba1d7f36c377ff22382426fb58f281a18d392892"
+        },
+        {
+          "frames": 12,
+          "native_result_sha256": "dc89883cd5180984089625b232a072371a342da006cec2980e874ae705c91cee"
+        }
+      ]
+    },
+    {
+      "pair": "prefix-independence",
+      "matching_passive_windows": [
+        4
+      ],
+      "independent_reruns": [
+        {
+          "frames": 4,
+          "native_result_sha256": "690a345fac7f52055041b68fec6608a93f042df02e9ba99db289efe1d77b50ba"
+        }
+      ]
+    }
+  ],
+  "boundary_cases": {
+    "constant_law": [
+      "main/n1/seed-20261296/ordinary",
+      "main/n3/seed-20261503/ordinary",
+      "main/n4/seed-20261551/ordinary",
+      "main/n4/seed-20261588/ordinary",
+      "main/n5/seed-20261636/ordinary",
+      "main/n8/seed-20261891/ordinary",
+      "main/n8/seed-20261928/ordinary",
+      "boundary/constant-zero/fifo",
+      "boundary/constant-one/fifo"
+    ],
+    "multiport_interference": [
+      "main/n1/seed-20261333/ordinary",
+      "main/n2/seed-20261381/ordinary",
+      "main/n2/seed-20261418/ordinary",
+      "main/n3/seed-20261466/ordinary",
+      "boundary/beyond-enumeration/fifo",
+      "stress/clock-feedback-4/fifo",
+      "stress/period-7-shared/fifo",
+      "stress/period-15-shared/fifo"
+    ],
+    "beyond_four_components": [
+      "main/n5/seed-20261636/ordinary",
+      "main/n5/seed-20261673/ordinary",
+      "main/n8/seed-20261891/ordinary",
+      "main/n8/seed-20261928/ordinary",
+      "boundary/beyond-enumeration/fifo"
+    ],
+    "ordinary_two_input_merge": [
+      "stress/clock-feedback-3/fifo",
+      "stress/clock-feedback-4/fifo",
+      "stress/period-7-shared/fifo",
+      "stress/period-15-shared/fifo"
+    ]
+  },
+  "known_world_cost_comparisons": 114,
+  "interruption": {
+    "observation": "d9db60d2eae0abd10074744faa80b89308f5183ace5d5efdd8eb9616f56a0114",
+    "interaction_budget": 48,
+    "search_interactions": 1,
+    "bounds": {
+      "U_O": null,
+      "U_E": null,
+      "L_O": 187,
+      "ordinary_budget_covered_through": 186,
+      "ordinary_budget_excluded_through": 186,
+      "first_unsearched_ordinary_cost_floor": 187,
+      "result": "undecided",
+      "gap_lower_ratio": null
+    }
+  }
+}

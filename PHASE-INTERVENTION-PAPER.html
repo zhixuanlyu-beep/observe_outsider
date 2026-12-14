@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identifying sparse post-law action through a trusted clocked input cut</title>
+<style>
+:root { color-scheme: light; --ink: #192027; --muted: #314655; --rule: #d5dee6; --wash: #eef3f7; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 18px/1.52 Georgia, serif; }
+main { max-width: 800px; margin: 0 auto; padding: 58px 36px 70px; }
+h1, h2, h3 { font-family: system-ui, sans-serif; line-height: 1.16; color: #16283c; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); letter-spacing: -.035em; margin: 0 0 42px; }
+h2 { font-size: 1.38rem; margin: 2.1rem 0 .65rem; }
+h3 { font-size: 1.1rem; margin: 1.6rem 0 .52rem; }
+p { margin: 0 0 .9rem; }
+a { color: #1c5281; text-decoration-thickness: .07em; text-underline-offset: .16em; }
+code { font: .83em/1.4 Consolas, monospace; color: #16283c; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; background: var(--wash); border: 1px solid var(--rule); padding: 13px 15px; }
+table { width: 100%; border-collapse: collapse; margin: 1.15rem 0; font: .91rem/1.4 system-ui, sans-serif; }
+th, td { border-bottom: 1px solid var(--rule); padding: .55rem; }
+th { background: var(--wash); color: var(--muted); }
+@media (max-width: 550px) { main { padding: 30px 18px; } body { font-size: 16px; } th, td { padding: .36rem; } }
+@media print { body { font-size: 10.5pt; } main { padding: 0; max-width: none; } h2, h3 { break-after: avoid; } tr { break-inside: avoid; } }
+</style>
+</head>
+<body><main>
+<h1>Identifying sparse post-law action through a trusted clocked input cut</h1>
+<h2>Abstract</h2>
+<p>An unknown autonomous action can be canceled by an ordinary input change on every passive frame. We study what becomes identifiable when a trusted intervention can replace the input immediately upstream of a shared local law. For a clock with <code>q=2^m</code> phases and an unknown stable calibration depending on <code>ℓ</code> independent public phase bits, every action of support at most <code>s</code> is identifiable exactly when <code>2s&lt;2^(m−ℓ)</code>. The same threshold holds for stable polynomial calibration of degree at most <code>ℓ</code>. Below threshold, parity masks read out the action in at most <code>1+sm</code> bits. For <code>s=1</code>, the exact costs are <code>q</code> clamped slots and <code>m+1</code> returned bits. With up to <code>e</code> raw flips and <code>d</code> raw erasures, adaptive sampling reduces the exact worst-case stable-calibration clamp count from <code>q(2e+d+1)</code> to <code>q(e+1)+e+d</code>, with the same elapsed-slot deadline. If calibration changes freely each period, we derive a restricted cut criterion for fixed schedules and give designs attaining <code>q(2e+d+1)</code> clamps and <code>ceil(D(2e+d+1)/B)</code> whole periods for every per-fibre cap <code>2≤B≤D</code>, with <code>D=2^(m−ℓ)</code> and <code>2e+d≥1</code>. Native interaction-combinator replays check the protocols and counterexamples.</p>
+<h2>1. Model and two resources</h2>
+<p>The phase address is <code>v∈GF(2)^m</code>, in a known order repeating every <code>q</code> slots. The public context is <code>k=Lv</code>, where <code>L</code> has rank <code>ℓ</code>. A target emits <code>r=f(x,k)⊕a_v</code>. The binary action <code>a</code> repeats with the period, is unchanged by the input intervention, and has Hamming weight at most <code>s</code>. The ordinary comparator has no post-law action. The observer can replace the target input with zero immediately before <code>f</code> at chosen slots. The neutral value exposes the unknown contextual calibration <code>b(k)=f(0,k)</code>, so a clamped receipt is <code>b(Lv)⊕a_v</code>. This is a surgical cut in the sense of replacing an input equation while leaving the other mechanisms fixed. <a href="https://doi.org/10.1214/09-SS057">Pearl, <em>Causal Inference in Statistics</em></a></p>
+<p>There is no bound on the complexity of the ordinary input source. We assume stable phase alignment and receipt binding, a trusted clamp and a readout of receipts only. Calibration is an arbitrary fixed binary function of the public context. The instrument can form parity checks of receipts inside the observation boundary and return only those bits. We charge separately for distinct clamped phase slots and returned binary readout bits. In particular, leaving a clamp on for a whole period counts as <code>q</code> clamped phase slots. The native ledger counts the acquisition tapes, the clamp, the local and post-law logic, parity logic, duplication and readout as separate initial-cell categories.</p>
+<h2>2. Sharp identifiability and intervention coverage</h2>
+<p>Let <code>N</code> be the subspace of length-<code>q</code> binary words constant on each fibre of <code>L</code>. The fibres contain <code>D=2^(m−ℓ)</code> phases. After a full neutral clamp, the possible raw words for a support <code>a</code> form the coset <code>a+N</code>.</p>
+<p><strong>Theorem 1.</strong> All supports of size at most <code>s</code> can be identified exactly if and only if <code>2s&lt;D</code>. When <code>s≥1</code> and identification is possible, every protocol needs <code>q</code> clamped phase slots in the worst case. This lower bound also holds for adaptive protocols with access to raw receipts.</p>
+<p><strong>Proof.</strong> Every nonzero member of <code>N</code> has weight at least <code>D</code>. The difference of two distinct supports of size at most <code>s</code> has weight at most <code>2s</code>. Hence below the threshold their cosets are distinct. If <code>2s≥D</code>, split a single fibre into two parts of size at most <code>s</code>. Their support vectors differ by the fibre indicator, so appropriate calibrations make their clamped receipts identical. This ambiguity can coexist with identical passive data. In the subclass <code>f(x,k)=x⊕b(k)</code>, choose the nominal local input <code>x=a_v⊕b(Lv)</code> so the natural receipt is zero at every phase. The two worlds then agree on every passive receipt and on every clamped receipt, even when the protocol can choose either binary clamp value.</p>
+<p>For the coverage lower bound, fix the no-action world in that same subclass. If some phase on its execution is never clamped, compare it with a singleton action at that phase using the same calibration and the canceling nominal input. Every natural receipt and every clamped receipt along the execution is the same in the two worlds. Identical histories force identical future choices, so an adaptive protocol cannot distinguish them. Clamping all phases attains the lower bound.</p>
+<p>This identifies the realized residual at the declared post-law cut. Allowing an ordinary endogenous circuit to insert the same autonomous XOR downstream of the cut creates identical observations under every input intervention, even with known calibration. Source attribution therefore requires the exclusion of this alternative, or an additional observation or intervention that distinguishes the paths. A silent entry carries no residual to identify.</p>
+<h2>3. Readout length and nuisance-neutral parity</h2>
+<p>Write <code>H</code> for a binary parity-reading matrix applied to the full clamped word. In the absence of readout errors, it identifies all admissible supports if and only if <code>H d</code> lies outside <code>H N</code> for every nonzero <code>d</code> with weight at most <code>2s</code>. Indeed, every such <code>d</code> is the difference of two admissible supports, and changing calibration changes the syndrome by an element of <code>H N</code>. This is the standard coset condition for sparse recovery with an additional nuisance space. If <code>H N</code> is nonzero, a change of output basis followed by discarding the nuisance coordinates gives a shorter noiseless parity map. This quotient observation concerns noiseless readout because a change of basis need not preserve Hamming errors. <a href="https://doi.org/10.1137/21M1465354">Sparse recovery and coding, <em>Simple Codes and Sparse Recovery with Fast Decoding</em></a></p>
+<p><strong>Theorem 2.</strong> When <code>2s&lt;D</code>, a fixed batch of at most <code>1+sm</code> parity bits suffices, with no calibration measurements. For <code>s=1</code> the exact bit cost is <code>m+1</code>, even among noiseless adaptive binary protocols identifying either no action or its singleton phase.</p>
+<p><strong>Proof.</strong> Identify phase coordinates with <code>GF(2^m)</code> through any fixed binary basis. Read the overall parity and the binary coordinates of the field sums <code>Σ_v r_v v^j</code> for odd <code>j=1,3,…,2s−1</code>, where <code>r</code> is the clamped word. Restricting <code>v</code> to a fibre gives an affine function of <code>d=m−ℓ</code> free binary variables. In characteristic two, <code>v^j</code> is a product of <code>popcount(j)</code> affine functions in these variables, since Frobenius powers are linear. Because <code>j≤2s−1&lt;2^d−1</code>, the degree is less than <code>d</code>. Summing a monomial of degree less than <code>d</code> over the binary cube gives zero, so each power-sum row annihilates every fibre indicator. Overall parity annihilates them as well because the fibres have even size. All returned bits therefore depend only on <code>a</code>.</p>
+<p>If a difference support <code>D'</code> of size <code>t≤2s</code> gave zero output, the overall parity and the odd power sums would vanish. The even power sums through <code>2s−1</code> vanish by squaring. Thus the vector of <code>t</code> ones lies in the kernel of the Vandermonde matrix with columns at the <code>t</code> distinct field elements of <code>D'</code> and powers <code>0,…,t−1</code>. Invertibility rules out any positive <code>t</code>. This uses the established power-sum parity checks underlying binary BCH codes. The construction here applies them to a trusted causal cut and proves that they remove all admissible context-dependent calibrations. <a href="https://doi.org/10.1016/S0019-9958(60)90287-4">Bose and Ray-Chaudhuri, <em>On a Class of Error Correcting Binary Group Codes</em></a></p>
+<p>For <code>s=1</code> the columns are <code>(1,v)</code> in binary coordinates, and zero action returns zero. Distinguishing these <code>q+1</code> cases requires <code>ceil(log₂(q+1))=m+1</code> bits because a binary decision tree of depth <code>m</code> has at most <code>2^m</code> leaves. If the task is only to detect presence with <code>s=1</code>, the overall parity alone suffices. For general <code>s</code> the full-support counting bound is <code>ceil(log₂ Σ_{i≤s} binom(q,i))</code> bits. Another parity construction reads each phase against a reference in its own fibre, using <code>q−2^ℓ</code> bits and recovering the coset. With constant calibration (<code>ℓ=0</code>) and <code>q/4≤s&lt;q/2</code>, this length <code>q−1</code> is optimal among parity maps. After quotienting out the nuisance, the kernel contains the all-ones word. Any additional kernel word or its complement has positive weight at most <code>q/2≤2s</code>, contradicting identification.</p>
+<p>The implementation uses field elimination to recover a shortest recurrence of the nonzero-phase power sums. Roots in the nonzero field locate those phases. The overall parity then gives the presence of phase zero. For the archived small examples, an independent exhaustive lookup verifies the decoder and tests collisions.</p>
+<h3>3.1. Arbitrary low-degree calibration over all phase coordinates</h3>
+<p>The same probe works if the nuisance is any Boolean polynomial of degree at most <code>h</code> on all <code>m</code> phase coordinates, where <code>0≤h≤m</code>. The evaluation words form the binary Reed–Muller space <code>RM(h,m)</code>. Any function of <code>h</code> linear context bits belongs to this space, but an arbitrary degree-<code>h</code> calibration can depend on every phase coordinate. The exact threshold is <code>2s&lt;2^(m−h)</code>. <a href="https://doi.org/10.1109/IREPGELC.1954.6499441">Muller, <em>Application of Boolean Algebra to Switching Circuit Design and to Error Detection</em></a></p>
+<p>The minimum nonzero calibration weight is <code>2^(m−h)</code>. For <code>h=0</code> a nonzero calibration is all ones, and for <code>h=m</code> the bound is one. For <code>0&lt;h&lt;m</code>, write the multilinear polynomial as <code>u+x_m w</code>. When <code>w=0</code>, each nonzero entry of <code>u</code> appears twice and induction applies. When <code>w≠0</code>, the pair of values <code>(u,u+w)</code> contributes at least one wherever <code>w=1</code>, whose weight is at least <code>2^(m−h)</code> by induction on its degree bound <code>h−1</code>. The product of <code>h</code> distinct variables attains the bound. The coset proof of Theorem 1 therefore applies, including the passive cancellation twin on a minimum-weight support. If <code>2s&lt;2^(m−h)</code>, the product of a calibration polynomial with a field coordinate of <code>v^j</code> has degree at most <code>h+popcount(j)&lt;m</code> for the odd powers used in Theorem 2. It sums to zero over the full phase cube. Thus those parity bits remain calibration-neutral, with exactly the same decoding and bit-count bounds.</p>
+<p>The inclusion of the Reed–Muller space in an extended BCH code is classical. Here the codewords correspond to contextual calibration functions, and the intervention forces the observable word to be a calibration plus the sparse residual. The separate phase-coverage lower bound uses the canceling ordinary input, which persists until the relevant input is clamped. <a href="https://doi.org/10.4153/CJM-1971-081-3">Leech and Sloane, <em>Sphere Packings and Error-Correcting Codes</em>, Theorem 1.5.2</a></p>
+<h2>4. Readout errors</h2>
+<p>For at most <code>e</code> adversarial flips of the returned parity bits, the exact condition is</p>
+<p><code>min_{0&lt;wt(d)≤2s, n∈N} wt(H(d+n)) &gt; 2e</code>.</p>
+<p>This compares words from different action hypotheses, allowing different calibrations, and requires their Hamming balls to be disjoint. It applies to corruption <strong>after</strong> parity formation. A corrupted per-frame receipt before the XOR network has a different error propagation. As a reference construction, emit <code>2e+1</code> copies of each nuisance-neutral bit and use majority before decoding. This keeps the same set of clamped phases. It is an upper bound on readout length, while any fixed-length binary scheme must satisfy the Hamming packing bound for at least one codeword per admissible action. <a href="https://doi.org/10.1002/j.1538-7305.1950.tb00463.x">Hamming, <em>Error Detecting and Error Correcting Codes</em></a></p>
+<h2>5. Raw receipt noise and adaptive clamp counts</h2>
+<p>The instrument can revisit a phase on later periods. Starting at phase zero, the clock presents phases in a fixed cyclic order, and the instrument can clamp or skip the currently presented phase. The action and calibration remain stable across revisits. A global budget allows at most <code>e</code> flipped binary samples and <code>d</code> flagged erasures before parity evaluation. A clamp that produces an erasure still counts as a sample. Only un-erased samples enter the binary vote. The phase and clamp controls are reliable. The instrument can adapt its schedule using its local raw samples, and only the final parity word is returned at the public readout.</p>
+<p><strong>Theorem 3.</strong> Suppose the calibration space permits the noiseless support recovery in Theorem 1 or Section 3.1 and <code>s≥1</code>. The worst-case number of clamp samples is exactly <code>q(2e+d+1)</code> for a fixed schedule and <code>q(e+1)+e+d</code> for an adaptive schedule. The worst-case elapsed-slot deadline is exactly <code>q(2e+d+1)</code> for either. This counts clock opportunities through the last informing sample, with decoder work accounted for separately.</p>
+<p><strong>Adaptive upper bound.</strong> At each successive occurrence of a phase, clamp it if neither bit has reached <code>e+1</code> votes at that phase. A wrong bit cannot reach that threshold. Each phase therefore contributes exactly <code>e+1</code> correct samples to completion. At most <code>e+d</code> other samples can be flips or erasures over the whole period sequence. Since no phase requires more than <code>2e+d+1</code> occurrences, the same protocol also attains the deadline. The correct clamped word can then be compressed by the noiseless protocol of Section 3. A fixed schedule can take <code>2e+d+1</code> samples per phase and use the corresponding majority.</p>
+<p><strong>Lower bounds.</strong> Consider the canceling subclass from the proof of Theorem 1, with zero calibration. An adaptive adversary may erase the first <code>d</code> clamp samples. Afterward follow the all-zero branch. Each phase must receive at least <code>e+1</code> un-erased samples on this branch, since otherwise a singleton at that phase is still feasible using at most <code>e</code> flips. For <code>e≥1</code>, replace the last answer needed to reach those per-phase counts by a one at phase <code>j</code>. The empty world has spent one flip and the singleton at <code>j</code> has spent <code>e</code>. Both remain feasible for another <code>e−1</code> queries at <code>j</code> answered by ones and for arbitrarily many indistinguishable queries elsewhere. At least <code>e</code> additional clamps are necessary on this branch. For <code>e=0</code>, the initial erasures and one correct sample per phase already give the bound.</p>
+<p>For a fixed schedule, the empty world and a singleton at any phase disagree only on that phase's samples. If there are at most <code>2e+d</code> such samples, erase at most <code>d</code> of them and divide the remaining substitutions between the worlds to obtain the same observed word. For the deadline, choose the singleton at the final phase of the period. Before its <code>(2e+d+1)</code>-st occurrence, an adversary can erase the first <code>d</code> informative samples and alternate conflicting binary replies thereafter. The two worlds remain feasible with at most <code>e</code> flips each even if the protocol adapts. Other phases and passive receipts carry the same information in both worlds. This proves the physical deadline.</p>
+<p>The clamp-count argument is related to the singleton-query Rényi–Ulam game. Fraknói and coauthors record a bound of <code>(e+1)n−1</code> when the unknown element is one of <code>n</code> and singleton questions are allowed. In the clocked problem the void action is an extra hypothesis without a dedicated phase query. The proof also treats unknown calibration, erasures, the constraint of one available phase per slot, and the separate parity readout. <a href="https://doi.org/10.1016/j.disopt.2023.100772">Fraknói et al., <em>On the Rényi–Ulam Game with Restricted Size Queries</em></a></p>
+<p>The <a href="test_ordered_clock.py">ordered-clock tests</a> check elapsed time separately from the unrestricted query-count games. For a single constant calibration bit, they enumerate seven small fixed-plan parameter sets and solve sixteen adaptive games with the phase advancing even on skips. Each checks both success at the claimed deadline and failure one slot earlier. Run <code>python -m unittest test_ordered_clock</code>.</p>
+<h2>6. Calibration that drifts independently across periods</h2>
+<p>The <a href="BOUNDED-SWITCH-PAPER.md">bounded-switch follow-up</a> studies a different temporal assumption. It gives exact fixed and one-switch adaptive costs when only one clamp per period is available.</p>
+<p>Retain the phase order, sparse periodic action and trusted neutral clamp. In period <code>p</code> the calibration is an arbitrary value <code>b_(p,g)</code> for each fibre <code>g</code>, independently across periods and fibres. A fixed schedule clamps a block <code>W_(p,g)</code> of distinct phases in that period and fibre. The raw sample at a clamped phase <code>v</code> is <code>a_v ⊕ b_(p,g)</code>. The instrument may use all clamped samples. The noise allowance remains up to <code>e</code> flips and <code>d</code> flagged erasures among the clamped samples, before comparison. Let <code>k=2e+d+1</code> and impose a sampling cap <code>B</code> per period and fibre. Count clamps including erasures, and whole clock periods through the last scheduled sample. Different fibres may be sampled within the same period. The cancellation subclass integrates the passive observations into the lower bounds: choose <code>f_p(x,g)=x ⊕ b_(p,g)</code> and nominal input <code>x=a_v ⊕ b_(p,g)</code>, so all passive receipts are zero.</p>
+<p><strong>Theorem 4 (fixed schedule).</strong> For <code>s≥1</code>, all actions of weight at most <code>s</code> are identifiable under the stated noise exactly when, for every phase set <code>U</code> with <code>0&lt;|U|≤2s</code>,</p>
+<p><code>Δ(U) = Σ_(p,g) min(|W_(p,g) ∩ U|, |W_(p,g) \ U|) ≥ k.</code></p>
+<p>It suffices to check such sets inside a single fibre. In particular, <code>2s&lt;D</code> and <code>B≥2</code> are necessary even in the absence of noise.</p>
+<p><strong>Proof.</strong> Every <code>U</code> in range is the symmetric difference of two admissible supports. Inside one block, the two raw words differ on <code>W ∩ U</code> when the two calibrations agree and on <code>W \ U</code> when they disagree. Calibration choices are independent across blocks, so the minimum Hamming distance of the two raw transcript sets is precisely the sum stated. If it is at most <code>2e+d</code>, erase up to <code>d</code> differences and split the rest into at most <code>e</code> flips per world. They then give the same observed receipts and erasure flags. If it is at least <code>2e+d+1</code>, at least <code>2e+1</code> differences remain after any common set of erasures, exceeding the combined flip budgets. For the single-fibre reduction, the sum is additive over fibres and every nonempty fibre intersection is itself in range. A full fibre has zero distance, and every block of size at most one has zero contribution for every <code>U</code>. With <code>B=1</code>, the ambiguity also holds for deterministic adaptive schedules. Follow the empty world's history, and in a singleton-action world change the calibration for every block whose only sample is the affected phase. The two histories then agree by induction over clock slots.</p>
+<p>The block contribution is the linear cardinality-based splitting cost from generalized hypergraph cuts. A bipartite incidence graph realizes it directly. Add a vertex for each block and put a unit edge to each sampled phase. For a fixed cut of the phase vertices, place each block vertex on the side containing more of its sampled phases. This attains exactly <code>Δ(U)</code>. When <code>2s≥floor(D/2)</code> and <code>2s&lt;D</code>, cut symmetry makes the restricted minimum in one fibre equal to the minimum cut that separates two phase vertices, computable by checking all phase pairs with ordinary minimum cuts. <a href="https://doi.org/10.1137/20M1321048">Veldt, Benson and Kleinberg, <em>Hypergraph Cuts with General Splitting Functions</em></a></p>
+<p>For blocks containing two phases, <code>Δ(U)</code> counts crossing edges of a multigraph with one edge per sampled pair. For larger blocks, any disjoint pairing of their phases gives at most <code>min(|W ∩ U|, |W \ U|)</code> crossing edges. Reading the XOR on each selected pair cancels calibration. Disjointness within each block ensures that one flipped raw sample can corrupt at most one pair comparison and one erased raw sample can erase at most one comparison.</p>
+<p><strong>Theorem 5 (jointly optimal noisy designs).</strong> Suppose <code>0&lt;2s&lt;D</code>, <code>k≥2</code>, and <code>2≤B≤D</code>. Among fixed schedules the exact minima are <code>qk</code> clamps and <code>T=ceil(Dk/B)</code> periods. One schedule attains both, and the action can be decoded from the raw samples in polynomial time.</p>
+<p><strong>Lower bounds.</strong> The singleton cuts in Theorem 4 require each phase to be sampled at least <code>k</code> times in a block of at least two phases. This gives <code>qk</code> clamps overall and <code>Dk</code> in any fibre. The cap gives the lower bound of <code>T</code> periods.</p>
+<p><strong>Cyclic intervals.</strong> If <code>B≥3</code> or <code>k</code> is even, order the <code>D</code> phases in each fibre cyclically and number them <code>0,…,D−1</code>. Sample phase <code>i</code> in the <code>k</code> consecutive periods starting at <code>floor(iT/D)</code>, with periods taken modulo <code>T</code>. Since <code>T≥k</code>, each phase is sampled once in each of its assigned periods. The starts that supply any period lie in an interval of <code>k</code> consecutive integers. Lifting that interval to the integer line and extending the formula periodically, the contributing indices lie in a half-open interval of length <code>kD/T</code>. Hence each period samples at most <code>ceil(kD/T)≤B</code> phases.</p>
+<p>Every nontrivial partition of the phases in a fibre has cut cost at least <code>k</code>. Consecutive starts, including the wrap to the next copy of phase zero, are separated by at most <code>ceil(T/D)≤floor(k/2)</code>. The last inequality follows from <code>k/B≤floor(k/2)</code> in this case. Each crossing adjacency of the cyclic phase order therefore shares at least <code>ceil(k/2)</code> periods between its two endpoints. A nontrivial partition has at least two crossing adjacencies. If two have disjoint endpoints, they give at least <code>2ceil(k/2)≥k</code> edge-disjoint paths of length two between opposite phases in the incidence graph. Paths may share a period vertex while using distinct sampled edges. If the selected adjacencies share a phase, the other two phases are both on the opposite side. Their intervals cover the common phase's interval because the two start gaps sum to at most <code>k</code>. In each of its <code>k</code> periods the common phase thus has a length-two path to an opposite phase. These paths also use distinct sampled edges. Any cut separating the given phases must cross each path, which proves the claim.</p>
+<p><strong>Two samples per block and odd <code>k</code>.</strong> Take <code>t=(k−1)/2≥1</code> copies of the phase cycle and add the matching joining opposite vertices. Every cut crosses each cycle at least twice. When the matching contributes no edge, membership is invariant under the half-turn and each cycle contributes at least four edges. So every cut has at least <code>min(2t+1,4t)=k</code> edges. Schedule every pair in its own period. This gives <code>Dk/2=T</code> periods and samples each phase <code>k</code> times. The pattern is the classical cycle-plus-opposites graph for degree three, with repeated cycles for higher budgets. With even <code>k</code> the <code>k/2</code> cycles alone also give the required pair graph. <a href="https://doi.org/10.1073/pnas.48.7.1142">Harary, <em>The Maximum Connectivity of a Graph</em></a></p>
+<p><strong>Decoding.</strong> Each incidence edge carries the XOR of its phase's action bit and its period-fibre calibration bit. Remove the erased edges. Every cut separating two phases in a fibre still has at least <code>k−d=2e+1</code> edges. A unit-capacity flow gives <code>2e+1</code> edge-disjoint paths from a reference phase to any other phase. The XOR along a path cancels all intermediate vertex bits. At most <code>e</code> paths can contain a flipped sample, so majority recovers the relative bit. Choose the orientation with fewer than half the phases equal to one, which is unique because <code>s&lt;D/2</code>. The native verifier runs this decoder on the noisy designs and checks its results against exhaustive raw calibration.</p>
+<p>The observer can also retain the erasure flags and all relative bits within each block. Choose the first surviving sample as an anchor and report its XOR with every other surviving sample. The decoder reconstructs a raw representative by setting the anchor's bit to zero. This adds one common bit to every surviving receipt in the block, which can be absorbed into its unknown calibration and leaves the raw flip pattern unchanged. In a block with <code>r≥1</code> surviving samples this uses <code>r−1</code> relative bits in addition to the erasure information.</p>
+<p><strong>Disjoint-pair readout.</strong> If one retains only comparisons of disjoint pairs within each block, the exact minimum period count is <code>ceil(Dk/(2floor(B/2)))</code>. The singleton lower bound now requires <code>Dk/2</code> comparisons in each fibre because a raw flip or erasure can independently corrupt any one comparison. The cycle graph construction above is the union of <code>k</code> perfect matchings, since each cycle splits into two alternating matchings. Add empty colours until there is one colour per claimed period. If two colour classes differ in size by two or more, their union has an alternating path with one more edge of the larger colour. Swap the colours along that path. This keeps the colouring proper and reduces the sum of squared class sizes. In the resulting balanced colouring each class has at most <code>floor(B/2)</code> edges. Each class fits in one period and the comparisons retain the original distance. This uses the established edge-colour equalization argument. For <code>D=4, B=3, k=3</code>, raw acquisition needs four periods, while disjoint pairs need six. <a href="https://www.numdam.org/item/M2AN_1971__5_3_3_0/">de Werra, <em>Equitable Colorations of Graphs</em></a></p>
+<p><strong>Theorem 6 (jointly optimal noiseless designs).</strong> Suppose <code>0&lt;2s&lt;D</code> and <code>2≤B≤D</code>, allowing caps that do not divide <code>D</code>. Write <code>h=2s+1</code>, <code>w=B−1</code>, <code>A=ceil((h−1)/w)</code>, and</p>
+<p><code>T(c)=max(cA,ceil((D−c)/w)),  1≤c≤floor(D/h).</code></p>
+<p>The exact minima are <code>min_c T(c)</code> periods and <code>(q/D) min_c (D+T(c)−c)</code> clamps. A single schedule attains both.</p>
+<p><strong>Proof.</strong> Join co-sampled phases by an edge, retaining unsampled phases as isolated vertices. Zero distance is equivalent to being a union of connected components. Thus each component must have size at least <code>h</code> and each block belongs to one component. In a component with <code>n</code> phases, order its nonempty blocks so that each after the first intersects the union of earlier ones. If it has <code>t</code> blocks, they cover at most <code>1+wt</code> phases and their sizes sum to at least <code>n+t−1</code>. For <code>c</code> components the nonempty block count is at least <code>cA</code> and at least <code>ceil((D−c)/w)</code>. The sample count is at least <code>D+T(c)−c</code>. A block uses one period in its fibre.</p>
+<p>Conversely, assign <code>T(c)</code> block budgets to the <code>c</code> components with each budget <code>t_i≥A</code>. Component capacities <code>1+wt_i</code> sum to at least <code>D</code> and each is at least <code>h</code>. Choose component sizes between <code>h</code> and these capacities summing to <code>D</code>. In each, take an anchor phase and partition the others into groups of at most <code>w</code> new phases, adding the same anchor to each group. This uses at most <code>T(c)</code> blocks and at most <code>D+T(c)−c</code> samples. The lower bounds force equality. Anchor comparisons reconstruct every relative bit within a component, which suffices for sparse identification.</p>
+<p>To see that the minima coincide at some <code>c</code>, the increasing branch <code>cA</code> and nonincreasing branch <code>ceil((D−c)/w)</code> switch at most once. Both objectives are nonincreasing before the switch and nondecreasing after it. If the period count improves by at least one at the left boundary index compared to the right, then its sample count is no larger, since the two indices differ by one. If the period count ties or improves on the right, its sample count improves there as well. When there is no switch, a common optimum is at the corresponding endpoint. Parallel copies over the fibres attain the stated global costs.</p>
+<p>The period effects are binary analogues of unknown block effects. In classical incomplete-block designs, concurrence connectivity controls estimability of all treatment contrasts. Sparsity here permits several disconnected components if each exceeds <code>2s</code>. Related work on robustness asks when estimability survives lost blocks or observations. Here the exact criterion measures adversarial substitutions and erasures of individual raw bits, and the fixed schedules simultaneously optimize clamp count and whole periods under the per-fibre cap. The graph construction and the general Hamming-distance argument are established tools. <a href="https://arxiv.org/abs/1111.3768">Bailey and Cameron, <em>Using Graphs to Find the Best Block Designs</em></a> · <a href="https://openresearch.surrey.ac.uk/esploro/outputs/journalArticle/The-robustness-of-resolvable-block-designs/99516883902346">J. D. Godolphin and E. J. Godolphin, <em>The Robustness of Resolvable Block Designs Against the Loss of Whole Blocks or Replicates</em></a></p>
+<p>Graph detachment results address terminal edge connectivity with prescribed degrees at the added vertices. Those results allow parallel edges, so their guarantee alone leaves open the clock constraint of a single sample per phase in each period. Cyclic shifts have also been used to generate incomplete-block designs for treatment concurrence. The cyclic intervals here give an explicit simple incidence graph, with the necessary degree on the phase side, the cap on the period side, and the terminal cut bound at the counting minimum for all caps. <a href="https://doi.org/10.1137/S0895480199363933">Jordán and Szigeti, <em>Detachments Preserving Local Edge-Connectivity of Graphs</em></a> · <a href="https://doi.org/10.2991/jsta.d.200423.001">Ahmed et al., <em>Construction of Some Circular Regular Graph Designs in Blocks of Size Four Using Cyclic Shifts</em></a></p>
+<h2>7. Native IC experiment and reproduction</h2>
+<p>The instrument assembles a literal clamp selector before the local contextual XOR and a parity network after the post-law XOR. The tape fixtures preload the natural input, action and calibration on separate phase tapes, so the cancellation does not feed the action wire back into the input. Native parity witnesses expose only the syndrome ports, while the raw controls separately witness the cancellation, missed phase, small fibre and endogenous mimic. A further fixture uses a four-bit native ripple counter to generate the phase-15 action without a preloaded action tape. It returns the same five bits as the matching tape probe. Its initial graph uses 2,043 cells, while the tape version uses 1,119. Both ledgers retain the natural input and calibration tapes, and the full-period observation cost is distinct from the number of evolving controller bits.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Phase bits</th>
+<th style="text-align:right">Context bits</th>
+<th style="text-align:right">Action cap</th>
+<th style="text-align:right">Readout bits</th>
+<th style="text-align:right">Clamped phases</th>
+<th>What is checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">8</td>
+<td>Every singleton and empty action, all four calibrations</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">16</td>
+<td>Native pairs, including cases with phase zero</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">8 raw</td>
+<td style="text-align:right">8</td>
+<td>Two singleton worlds in a size-two fibre are identical</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">8</td>
+<td>Three copies per bit, all single readout flips</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">Degree 2</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">16</td>
+<td>Recovery through a quadratic in all four phase bits</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">Degree 2</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">16 raw</td>
+<td style="text-align:right">16</td>
+<td>Two pair-actions cancel a minimum-weight quadratic calibration difference</td>
+</tr>
+</tbody>
+</table>
+<p>The raw-error sampler implements the stop gate using per-phase vote signals. A later clamp decision at the same phase depends on earlier corrupted receipts, and an erasure admits neither vote. For an eight-phase experiment, two runs with the same flip and erasure tapes give these resources. The initial graph allocates all possible abstract slots even when adaptive clamps switch off.</p>
+<table>
+<thead>
+<tr>
+<th>Raw budget <code>(e,d)</code></th>
+<th style="text-align:right">Adaptive clamps</th>
+<th style="text-align:right">Fixed clamps</th>
+<th style="text-align:right">Worst elapsed slots</th>
+<th style="text-align:right">Adaptive initial cells</th>
+<th style="text-align:right">Fixed initial cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>(1,0)</code></td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">3,422</td>
+<td style="text-align:right">3,088</td>
+</tr>
+<tr>
+<td><code>(2,0)</code></td>
+<td style="text-align:right">26</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">6,478</td>
+<td style="text-align:right">5,920</td>
+</tr>
+<tr>
+<td><code>(1,2)</code></td>
+<td style="text-align:right">19</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">6,094</td>
+<td style="text-align:right">5,536</td>
+</tr>
+</tbody>
+</table>
+<p>For <code>(2,0)</code>, distributing the same number of errors across two earlier phases gives an adaptive decision after 28 slots. The adversarial placement at the last phase attains 40. Across these runs the final public readout still uses four parity bits. Private audit ports expose live clamp decisions, erasures and raw samples for replay. Their allocations are included in the reported graph counts. <a href="raw-probe-results/readings.json">Adaptive-sampler ledger</a></p>
+<p>The drifting-calibration experiment uses fixed clamp tapes and separate nominal input, calibration, action, flip and erasure tapes. The comparison fixtures compare same-period raw receipts with native XOR cells and combine their erasure flags with OR cells. The interval fixtures expose their raw samples and erasure flags to the incidence decoder. The table reports initial cells for the unrolled graph, including audit ports at every opportunity and any additional comparison outputs. The clock resource is counted in whole periods.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Phases</th>
+<th style="text-align:right">Per-fibre cap</th>
+<th>Raw budget <code>(e,d)</code></th>
+<th style="text-align:right">Clamps</th>
+<th style="text-align:right">Periods</th>
+<th style="text-align:right">Initial cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">2</td>
+<td><code>(1,0)</code></td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">3,576</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">4</td>
+<td><code>(1,0)</code></td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1,956</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">4</td>
+<td><code>(1,1)</code></td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">2,608</td>
+</tr>
+<tr>
+<td style="text-align:right">16</td>
+<td style="text-align:right">3</td>
+<td><code>(0,0)</code></td>
+<td style="text-align:right">18</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3,564</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">3</td>
+<td><code>(0,1)</code></td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1,620</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">3</td>
+<td><code>(1,0)</code></td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">2,160</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td style="text-align:right">3, disjoint pairs</td>
+<td><code>(1,0)</code></td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">3,576</td>
+</tr>
+<tr>
+<td style="text-align:right">16</td>
+<td style="text-align:right">6</td>
+<td><code>(1,0)</code></td>
+<td style="text-align:right">48</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">4,304</td>
+</tr>
+<tr>
+<td style="text-align:right">16</td>
+<td style="text-align:right">5</td>
+<td><code>(1,1)</code></td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">7,532</td>
+</tr>
+</tbody>
+</table>
+<p>The cap-five example recovers three active phases in one fibre despite one raw flip and one erasure. Two pairs of worlds give identical full observed raw histories. With cap one, every phase is clamped once and a calibration change hides a singleton action. With cap two, removing one pair from the six-period design leaves phase zero with only two informative samples. One raw flip per world makes the empty action and singleton action at phase zero indistinguishable. The verifier replays 13 native traces, checks 24 small noiseless optima by shortest paths over partitions, evaluates 9,100 cuts in the matched designs and 11,936 cuts in the interval designs, and directly enumerates raw transcript distances for 55 action pairs. <a href="drift-probe-results/readings.json">Drifting-calibration readings</a> · <a href="drift-probe-results/verification.json">Verification record</a></p>
+<p>Run with Python 3.10 or later and the standard library.</p>
+<pre><code class="language-sh">python -m run_phase_probe
+python -m run_phase_probe --verify
+python -m run_raw_probe
+python -m run_raw_probe --verify
+python -m run_drift_probe
+python -m run_drift_probe --verify
+</code></pre>
+<p>The fixed-cut verification replays 62 native traces and checks 54 active readings against exhaustive sparse lookup. It also checks 1,464 action patterns, 1,157 context projections, 69 calibration monomials and all 12 single errors on the protected native word. The raw-error verifier independently replays 10 sampler nets and exhausts 34 small minimax games, including unknown constant calibration and mixed errors. The passive and endogenous counterexamples establish the scope of the positive result. The original passive-state study prices a different interface, with state and initial cells rather than active phase coverage and syndrome bits as its primary resources. <a href="phase-probe-results/readings.json">Active readings</a> · <a href="phase-probe-results/verification.json">Fixed-cut audit</a> · <a href="raw-probe-results/verification.json">Raw-error audit</a> · <a href="AFFINE-REALIZATION-PAPER.md">Passive-state study</a></p>
+</main></body></html>

@@ -1,0 +1,14 @@
+{
+  "format": "observe-outsider-scale-separation-v1",
+  "interface": "passive",
+  "counter_bits": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "world_archive": "worlds.jsonl.gz",
+  "prefixes": "prefixes.json",
+  "summary": "summary.json"
+}

@@ -1,0 +1,6881 @@
+[
+  {
+    "m": 2,
+    "q": 4,
+    "frames": 3,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m2/t3/external-counter",
+        "sizes": {
+          "world_initial_cells": 250,
+          "world_cells_by_use": {
+            "clock": 19,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 75,
+            "merge_logic": 0,
+            "external_entity": 57,
+            "external_entry": 30,
+            "fanout_and_discard": 21,
+            "readout": 48
+          },
+          "state_bits": 2
+        }
+      },
+      "external-tape": {
+        "id": "m2/t3/external-tape",
+        "sizes": {
+          "world_initial_cells": 194,
+          "world_cells_by_use": {
+            "clock": 19,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 75,
+            "merge_logic": 0,
+            "external_entity": 9,
+            "external_entry": 30,
+            "fanout_and_discard": 13,
+            "readout": 48
+          },
+          "state_bits": 3
+        }
+      },
+      "local-counter": {
+        "id": "m2/t3/local-counter",
+        "sizes": {
+          "world_initial_cells": 214,
+          "world_cells_by_use": {
+            "clock": 19,
+            "initial_state": 6,
+            "updates": 36,
+            "receipt_logic": 75,
+            "merge_logic": 15,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 15,
+            "readout": 48
+          },
+          "state_bits": 2
+        }
+      },
+      "frozen-ring": {
+        "id": "m2/t3/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 324,
+          "world_cells_by_use": {
+            "clock": 19,
+            "initial_state": 27,
+            "updates": 144,
+            "receipt_logic": 72,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 14,
+            "readout": 48
+          },
+          "state_bits": 9
+        }
+      },
+      "direct-ring": {
+        "id": "m2/t3/direct-ring",
+        "sizes": {
+          "world_initial_cells": 168,
+          "world_cells_by_use": {
+            "clock": 19,
+            "initial_state": 27,
+            "updates": 0,
+            "receipt_logic": 72,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 2,
+            "readout": 48
+          },
+          "state_bits": 9
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -56,
+          "denominator": 194
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -36,
+          "denominator": 214
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 156,
+          "denominator": 324
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 0,
+      "hankel_state_bits_lower": 0,
+      "state_bits_lower": 0,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 150,
+      "external_cells": 250,
+      "saving_fraction": {
+        "numerator": -100,
+        "denominator": 150
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 168,
+      "external_common_cells_lower": 139,
+      "saving_ceiling": {
+        "numerator": 29,
+        "denominator": 168
+      }
+    }
+  },
+  {
+    "m": 2,
+    "q": 4,
+    "frames": 4,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m2/t4/external-counter",
+        "sizes": {
+          "world_initial_cells": 340,
+          "world_cells_by_use": {
+            "clock": 27,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 99,
+            "merge_logic": 0,
+            "external_entity": 80,
+            "external_entry": 40,
+            "fanout_and_discard": 30,
+            "readout": 64
+          },
+          "state_bits": 2
+        }
+      },
+      "external-tape": {
+        "id": "m2/t4/external-tape",
+        "sizes": {
+          "world_initial_cells": 260,
+          "world_cells_by_use": {
+            "clock": 27,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 99,
+            "merge_logic": 0,
+            "external_entity": 12,
+            "external_entry": 40,
+            "fanout_and_discard": 18,
+            "readout": 64
+          },
+          "state_bits": 4
+        }
+      },
+      "local-counter": {
+        "id": "m2/t4/local-counter",
+        "sizes": {
+          "world_initial_cells": 292,
+          "world_cells_by_use": {
+            "clock": 27,
+            "initial_state": 6,
+            "updates": 54,
+            "receipt_logic": 99,
+            "merge_logic": 20,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 22,
+            "readout": 64
+          },
+          "state_bits": 2
+        }
+      },
+      "frozen-ring": {
+        "id": "m2/t4/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 532,
+          "world_cells_by_use": {
+            "clock": 27,
+            "initial_state": 36,
+            "updates": 288,
+            "receipt_logic": 96,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 21,
+            "readout": 64
+          },
+          "state_bits": 12
+        }
+      },
+      "direct-ring": {
+        "id": "m2/t4/direct-ring",
+        "sizes": {
+          "world_initial_cells": 226,
+          "world_cells_by_use": {
+            "clock": 27,
+            "initial_state": 36,
+            "updates": 0,
+            "receipt_logic": 96,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 3,
+            "readout": 64
+          },
+          "state_bits": 12
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -80,
+          "denominator": 260
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -48,
+          "denominator": 292
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 306,
+          "denominator": 532
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 2,
+      "hankel_state_bits_lower": 1,
+      "state_bits_lower": 2,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            1
+          ],
+          "first_one_at": 2,
+          "hankel_rank": 1
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 254,
+      "external_cells": 340,
+      "saving_fraction": {
+        "numerator": -86,
+        "denominator": 254
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 226,
+      "external_common_cells_lower": 187,
+      "saving_ceiling": {
+        "numerator": 39,
+        "denominator": 226
+      }
+    }
+  },
+  {
+    "m": 2,
+    "q": 4,
+    "frames": 8,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m2/t8/external-counter",
+        "sizes": {
+          "world_initial_cells": 700,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 195,
+            "merge_logic": 0,
+            "external_entity": 172,
+            "external_entry": 80,
+            "fanout_and_discard": 66,
+            "readout": 128
+          },
+          "state_bits": 2
+        }
+      },
+      "external-tape": {
+        "id": "m2/t8/external-tape",
+        "sizes": {
+          "world_initial_cells": 524,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 195,
+            "merge_logic": 0,
+            "external_entity": 24,
+            "external_entry": 80,
+            "fanout_and_discard": 38,
+            "readout": 128
+          },
+          "state_bits": 8
+        }
+      },
+      "local-counter": {
+        "id": "m2/t8/local-counter",
+        "sizes": {
+          "world_initial_cells": 604,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 6,
+            "updates": 126,
+            "receipt_logic": 195,
+            "merge_logic": 40,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 50,
+            "readout": 128
+          },
+          "state_bits": 2
+        }
+      },
+      "frozen-ring": {
+        "id": "m2/t8/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 1844,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 72,
+            "updates": 1344,
+            "receipt_logic": 192,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 49,
+            "readout": 128
+          },
+          "state_bits": 24
+        }
+      },
+      "direct-ring": {
+        "id": "m2/t8/direct-ring",
+        "sizes": {
+          "world_initial_cells": 458,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 72,
+            "updates": 0,
+            "receipt_logic": 192,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 7,
+            "readout": 128
+          },
+          "state_bits": 24
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -176,
+          "denominator": 524
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -96,
+          "denominator": 604
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 1386,
+          "denominator": 1844
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 2,
+      "hankel_state_bits_lower": 2,
+      "state_bits_lower": 2,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "first_one_at": 2,
+          "hankel_rank": 2
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 526,
+      "external_cells": 700,
+      "saving_fraction": {
+        "numerator": -174,
+        "denominator": 526
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 458,
+      "external_common_cells_lower": 379,
+      "saving_ceiling": {
+        "numerator": 79,
+        "denominator": 458
+      }
+    }
+  },
+  {
+    "m": 3,
+    "q": 8,
+    "frames": 7,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m3/t7/external-counter",
+        "sizes": {
+          "world_initial_cells": 726,
+          "world_cells_by_use": {
+            "clock": 51,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 171,
+            "merge_logic": 0,
+            "external_entity": 247,
+            "external_entry": 70,
+            "fanout_and_discard": 75,
+            "readout": 112
+          },
+          "state_bits": 3
+        }
+      },
+      "external-tape": {
+        "id": "m3/t7/external-tape",
+        "sizes": {
+          "world_initial_cells": 458,
+          "world_cells_by_use": {
+            "clock": 51,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 171,
+            "merge_logic": 0,
+            "external_entity": 21,
+            "external_entry": 70,
+            "fanout_and_discard": 33,
+            "readout": 112
+          },
+          "state_bits": 7
+        }
+      },
+      "local-counter": {
+        "id": "m3/t7/local-counter",
+        "sizes": {
+          "world_initial_cells": 642,
+          "world_cells_by_use": {
+            "clock": 51,
+            "initial_state": 9,
+            "updates": 168,
+            "receipt_logic": 171,
+            "merge_logic": 70,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 61,
+            "readout": 112
+          },
+          "state_bits": 3
+        }
+      },
+      "frozen-ring": {
+        "id": "m3/t7/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 1444,
+          "world_cells_by_use": {
+            "clock": 51,
+            "initial_state": 63,
+            "updates": 1008,
+            "receipt_logic": 168,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 42,
+            "readout": 112
+          },
+          "state_bits": 21
+        }
+      },
+      "direct-ring": {
+        "id": "m3/t7/direct-ring",
+        "sizes": {
+          "world_initial_cells": 400,
+          "world_cells_by_use": {
+            "clock": 51,
+            "initial_state": 63,
+            "updates": 0,
+            "receipt_logic": 168,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 6,
+            "readout": 112
+          },
+          "state_bits": 21
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -268,
+          "denominator": 458
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -84,
+          "denominator": 642
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 1044,
+          "denominator": 1444
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 0,
+      "hankel_state_bits_lower": 0,
+      "state_bits_lower": 0,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 358,
+      "external_cells": 726,
+      "saving_fraction": {
+        "numerator": -368,
+        "denominator": 358
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 400,
+      "external_common_cells_lower": 331,
+      "saving_ceiling": {
+        "numerator": 69,
+        "denominator": 400
+      }
+    }
+  },
+  {
+    "m": 3,
+    "q": 8,
+    "frames": 8,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m3/t8/external-counter",
+        "sizes": {
+          "world_initial_cells": 834,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 195,
+            "merge_logic": 0,
+            "external_entity": 285,
+            "external_entry": 80,
+            "fanout_and_discard": 87,
+            "readout": 128
+          },
+          "state_bits": 3
+        }
+      },
+      "external-tape": {
+        "id": "m3/t8/external-tape",
+        "sizes": {
+          "world_initial_cells": 524,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 195,
+            "merge_logic": 0,
+            "external_entity": 24,
+            "external_entry": 80,
+            "fanout_and_discard": 38,
+            "readout": 128
+          },
+          "state_bits": 8
+        }
+      },
+      "local-counter": {
+        "id": "m3/t8/local-counter",
+        "sizes": {
+          "world_initial_cells": 738,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 9,
+            "updates": 196,
+            "receipt_logic": 195,
+            "merge_logic": 80,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 71,
+            "readout": 128
+          },
+          "state_bits": 3
+        }
+      },
+      "frozen-ring": {
+        "id": "m3/t8/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 1844,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 72,
+            "updates": 1344,
+            "receipt_logic": 192,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 49,
+            "readout": 128
+          },
+          "state_bits": 24
+        }
+      },
+      "direct-ring": {
+        "id": "m3/t8/direct-ring",
+        "sizes": {
+          "world_initial_cells": 458,
+          "world_cells_by_use": {
+            "clock": 59,
+            "initial_state": 72,
+            "updates": 0,
+            "receipt_logic": 192,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 7,
+            "readout": 128
+          },
+          "state_bits": 24
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -310,
+          "denominator": 524
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -96,
+          "denominator": 738
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 1386,
+          "denominator": 1844
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 6,
+      "hankel_state_bits_lower": 1,
+      "state_bits_lower": 6,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 6,
+          "hankel_rank": 1
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 764,
+      "external_cells": 834,
+      "saving_fraction": {
+        "numerator": -70,
+        "denominator": 764
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 458,
+      "external_common_cells_lower": 379,
+      "saving_ceiling": {
+        "numerator": 79,
+        "denominator": 458
+      }
+    }
+  },
+  {
+    "m": 3,
+    "q": 8,
+    "frames": 16,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m3/t16/external-counter",
+        "sizes": {
+          "world_initial_cells": 1698,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 387,
+            "merge_logic": 0,
+            "external_entity": 589,
+            "external_entry": 160,
+            "fanout_and_discard": 183,
+            "readout": 256
+          },
+          "state_bits": 3
+        }
+      },
+      "external-tape": {
+        "id": "m3/t16/external-tape",
+        "sizes": {
+          "world_initial_cells": 1052,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 387,
+            "merge_logic": 0,
+            "external_entity": 48,
+            "external_entry": 160,
+            "fanout_and_discard": 78,
+            "readout": 256
+          },
+          "state_bits": 16
+        }
+      },
+      "local-counter": {
+        "id": "m3/t16/local-counter",
+        "sizes": {
+          "world_initial_cells": 1506,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 9,
+            "updates": 420,
+            "receipt_logic": 387,
+            "merge_logic": 160,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 151,
+            "readout": 256
+          },
+          "state_bits": 3
+        }
+      },
+      "frozen-ring": {
+        "id": "m3/t16/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 6772,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 144,
+            "updates": 5760,
+            "receipt_logic": 384,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 105,
+            "readout": 256
+          },
+          "state_bits": 48
+        }
+      },
+      "direct-ring": {
+        "id": "m3/t16/direct-ring",
+        "sizes": {
+          "world_initial_cells": 922,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 144,
+            "updates": 0,
+            "receipt_logic": 384,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 15,
+            "readout": 256
+          },
+          "state_bits": 48
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -646,
+          "denominator": 1052
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -192,
+          "denominator": 1506
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 5850,
+          "denominator": 6772
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 6,
+      "hankel_state_bits_lower": 6,
+      "state_bits_lower": 6,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 6,
+          "hankel_rank": 6
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 1564,
+      "external_cells": 1698,
+      "saving_fraction": {
+        "numerator": -134,
+        "denominator": 1564
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 922,
+      "external_common_cells_lower": 763,
+      "saving_ceiling": {
+        "numerator": 159,
+        "denominator": 922
+      }
+    }
+  },
+  {
+    "m": 4,
+    "q": 16,
+    "frames": 15,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m4/t15/external-counter",
+        "sizes": {
+          "world_initial_cells": 1850,
+          "world_cells_by_use": {
+            "clock": 115,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 363,
+            "merge_logic": 0,
+            "external_entity": 769,
+            "external_entry": 150,
+            "fanout_and_discard": 213,
+            "readout": 240
+          },
+          "state_bits": 4
+        }
+      },
+      "external-tape": {
+        "id": "m4/t15/external-tape",
+        "sizes": {
+          "world_initial_cells": 986,
+          "world_cells_by_use": {
+            "clock": 115,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 363,
+            "merge_logic": 0,
+            "external_entity": 45,
+            "external_entry": 150,
+            "fanout_and_discard": 73,
+            "readout": 240
+          },
+          "state_bits": 15
+        }
+      },
+      "local-counter": {
+        "id": "m4/t15/local-counter",
+        "sizes": {
+          "world_initial_cells": 1670,
+          "world_cells_by_use": {
+            "clock": 115,
+            "initial_state": 12,
+            "updates": 532,
+            "receipt_logic": 363,
+            "merge_logic": 225,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 183,
+            "readout": 240
+          },
+          "state_bits": 4
+        }
+      },
+      "frozen-ring": {
+        "id": "m4/t15/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 5988,
+          "world_cells_by_use": {
+            "clock": 115,
+            "initial_state": 135,
+            "updates": 5040,
+            "receipt_logic": 360,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 98,
+            "readout": 240
+          },
+          "state_bits": 45
+        }
+      },
+      "direct-ring": {
+        "id": "m4/t15/direct-ring",
+        "sizes": {
+          "world_initial_cells": 864,
+          "world_cells_by_use": {
+            "clock": 115,
+            "initial_state": 135,
+            "updates": 0,
+            "receipt_logic": 360,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 14,
+            "readout": 240
+          },
+          "state_bits": 45
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -864,
+          "denominator": 986
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -180,
+          "denominator": 1670
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 5124,
+          "denominator": 5988
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 0,
+      "hankel_state_bits_lower": 0,
+      "state_bits_lower": 0,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 774,
+      "external_cells": 1850,
+      "saving_fraction": {
+        "numerator": -1076,
+        "denominator": 774
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 864,
+      "external_common_cells_lower": 715,
+      "saving_ceiling": {
+        "numerator": 149,
+        "denominator": 864
+      }
+    }
+  },
+  {
+    "m": 4,
+    "q": 16,
+    "frames": 16,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m4/t16/external-counter",
+        "sizes": {
+          "world_initial_cells": 1976,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 387,
+            "merge_logic": 0,
+            "external_entity": 822,
+            "external_entry": 160,
+            "fanout_and_discard": 228,
+            "readout": 256
+          },
+          "state_bits": 4
+        }
+      },
+      "external-tape": {
+        "id": "m4/t16/external-tape",
+        "sizes": {
+          "world_initial_cells": 1052,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 387,
+            "merge_logic": 0,
+            "external_entity": 48,
+            "external_entry": 160,
+            "fanout_and_discard": 78,
+            "readout": 256
+          },
+          "state_bits": 16
+        }
+      },
+      "local-counter": {
+        "id": "m4/t16/local-counter",
+        "sizes": {
+          "world_initial_cells": 1784,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 12,
+            "updates": 570,
+            "receipt_logic": 387,
+            "merge_logic": 240,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 196,
+            "readout": 256
+          },
+          "state_bits": 4
+        }
+      },
+      "frozen-ring": {
+        "id": "m4/t16/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 6772,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 144,
+            "updates": 5760,
+            "receipt_logic": 384,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 105,
+            "readout": 256
+          },
+          "state_bits": 48
+        }
+      },
+      "direct-ring": {
+        "id": "m4/t16/direct-ring",
+        "sizes": {
+          "world_initial_cells": 922,
+          "world_cells_by_use": {
+            "clock": 123,
+            "initial_state": 144,
+            "updates": 0,
+            "receipt_logic": 384,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 15,
+            "readout": 256
+          },
+          "state_bits": 48
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -924,
+          "denominator": 1052
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -192,
+          "denominator": 1784
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 5850,
+          "denominator": 6772
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 14,
+      "hankel_state_bits_lower": 1,
+      "state_bits_lower": 14,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 14,
+          "hankel_rank": 1
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 2556,
+      "external_cells": 1976,
+      "saving_fraction": {
+        "numerator": 580,
+        "denominator": 2556
+      },
+      "meets_20_percent": true
+    },
+    "direct": {
+      "ordinary_cells_upper": 922,
+      "external_common_cells_lower": 763,
+      "saving_ceiling": {
+        "numerator": 159,
+        "denominator": 922
+      }
+    }
+  },
+  {
+    "m": 4,
+    "q": 16,
+    "frames": 32,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m4/t32/external-counter",
+        "sizes": {
+          "world_initial_cells": 3992,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 771,
+            "merge_logic": 0,
+            "external_entity": 1670,
+            "external_entry": 320,
+            "fanout_and_discard": 468,
+            "readout": 512
+          },
+          "state_bits": 4
+        }
+      },
+      "external-tape": {
+        "id": "m4/t32/external-tape",
+        "sizes": {
+          "world_initial_cells": 2108,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 771,
+            "merge_logic": 0,
+            "external_entity": 96,
+            "external_entry": 320,
+            "fanout_and_discard": 158,
+            "readout": 512
+          },
+          "state_bits": 32
+        }
+      },
+      "local-counter": {
+        "id": "m4/t32/local-counter",
+        "sizes": {
+          "world_initial_cells": 3608,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 12,
+            "updates": 1178,
+            "receipt_logic": 771,
+            "merge_logic": 480,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 404,
+            "readout": 512
+          },
+          "state_bits": 4
+        }
+      },
+      "frozen-ring": {
+        "id": "m4/t32/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 25844,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 288,
+            "updates": 23808,
+            "receipt_logic": 768,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 217,
+            "readout": 512
+          },
+          "state_bits": 96
+        }
+      },
+      "direct-ring": {
+        "id": "m4/t32/direct-ring",
+        "sizes": {
+          "world_initial_cells": 1850,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 288,
+            "updates": 0,
+            "receipt_logic": 768,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 31,
+            "readout": 512
+          },
+          "state_bits": 96
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -1884,
+          "denominator": 2108
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -384,
+          "denominator": 3608
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 23994,
+          "denominator": 25844
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 14,
+      "hankel_state_bits_lower": 14,
+      "state_bits_lower": 14,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 14,
+          "hankel_rank": 14
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 5180,
+      "external_cells": 3992,
+      "saving_fraction": {
+        "numerator": 1188,
+        "denominator": 5180
+      },
+      "meets_20_percent": true
+    },
+    "direct": {
+      "ordinary_cells_upper": 1850,
+      "external_common_cells_lower": 1531,
+      "saving_ceiling": {
+        "numerator": 319,
+        "denominator": 1850
+      }
+    }
+  },
+  {
+    "m": 5,
+    "q": 32,
+    "frames": 31,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m5/t31/external-counter",
+        "sizes": {
+          "world_initial_cells": 4414,
+          "world_cells_by_use": {
+            "clock": 243,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 747,
+            "merge_logic": 0,
+            "external_entity": 2075,
+            "external_entry": 310,
+            "fanout_and_discard": 543,
+            "readout": 496
+          },
+          "state_bits": 5
+        }
+      },
+      "external-tape": {
+        "id": "m5/t31/external-tape",
+        "sizes": {
+          "world_initial_cells": 2042,
+          "world_cells_by_use": {
+            "clock": 243,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 747,
+            "merge_logic": 0,
+            "external_entity": 93,
+            "external_entry": 310,
+            "fanout_and_discard": 153,
+            "readout": 496
+          },
+          "state_bits": 31
+        }
+      },
+      "local-counter": {
+        "id": "m5/t31/local-counter",
+        "sizes": {
+          "world_initial_cells": 4042,
+          "world_cells_by_use": {
+            "clock": 243,
+            "initial_state": 15,
+            "updates": 1440,
+            "receipt_logic": 747,
+            "merge_logic": 620,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 481,
+            "readout": 496
+          },
+          "state_bits": 5
+        }
+      },
+      "frozen-ring": {
+        "id": "m5/t31/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 24292,
+          "world_cells_by_use": {
+            "clock": 243,
+            "initial_state": 279,
+            "updates": 22320,
+            "receipt_logic": 744,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 210,
+            "readout": 496
+          },
+          "state_bits": 93
+        }
+      },
+      "direct-ring": {
+        "id": "m5/t31/direct-ring",
+        "sizes": {
+          "world_initial_cells": 1792,
+          "world_cells_by_use": {
+            "clock": 243,
+            "initial_state": 279,
+            "updates": 0,
+            "receipt_logic": 744,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 30,
+            "readout": 496
+          },
+          "state_bits": 93
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -2372,
+          "denominator": 2042
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -372,
+          "denominator": 4042
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 22500,
+          "denominator": 24292
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 0,
+      "hankel_state_bits_lower": 0,
+      "state_bits_lower": 0,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 1606,
+      "external_cells": 4414,
+      "saving_fraction": {
+        "numerator": -2808,
+        "denominator": 1606
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 1792,
+      "external_common_cells_lower": 1483,
+      "saving_ceiling": {
+        "numerator": 309,
+        "denominator": 1792
+      }
+    }
+  },
+  {
+    "m": 5,
+    "q": 32,
+    "frames": 32,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m5/t32/external-counter",
+        "sizes": {
+          "world_initial_cells": 4558,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 771,
+            "merge_logic": 0,
+            "external_entity": 2143,
+            "external_entry": 320,
+            "fanout_and_discard": 561,
+            "readout": 512
+          },
+          "state_bits": 5
+        }
+      },
+      "external-tape": {
+        "id": "m5/t32/external-tape",
+        "sizes": {
+          "world_initial_cells": 2108,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 771,
+            "merge_logic": 0,
+            "external_entity": 96,
+            "external_entry": 320,
+            "fanout_and_discard": 158,
+            "readout": 512
+          },
+          "state_bits": 32
+        }
+      },
+      "local-counter": {
+        "id": "m5/t32/local-counter",
+        "sizes": {
+          "world_initial_cells": 4174,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 15,
+            "updates": 1488,
+            "receipt_logic": 771,
+            "merge_logic": 640,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 497,
+            "readout": 512
+          },
+          "state_bits": 5
+        }
+      },
+      "frozen-ring": {
+        "id": "m5/t32/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 25844,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 288,
+            "updates": 23808,
+            "receipt_logic": 768,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 217,
+            "readout": 512
+          },
+          "state_bits": 96
+        }
+      },
+      "direct-ring": {
+        "id": "m5/t32/direct-ring",
+        "sizes": {
+          "world_initial_cells": 1850,
+          "world_cells_by_use": {
+            "clock": 251,
+            "initial_state": 288,
+            "updates": 0,
+            "receipt_logic": 768,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 31,
+            "readout": 512
+          },
+          "state_bits": 96
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -2450,
+          "denominator": 2108
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -384,
+          "denominator": 4174
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 23994,
+          "denominator": 25844
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 30,
+      "hankel_state_bits_lower": 1,
+      "state_bits_lower": 30,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 30,
+          "hankel_rank": 1
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 9212,
+      "external_cells": 4558,
+      "saving_fraction": {
+        "numerator": 4654,
+        "denominator": 9212
+      },
+      "meets_20_percent": true
+    },
+    "direct": {
+      "ordinary_cells_upper": 1850,
+      "external_common_cells_lower": 1531,
+      "saving_ceiling": {
+        "numerator": 319,
+        "denominator": 1850
+      }
+    }
+  },
+  {
+    "m": 5,
+    "q": 32,
+    "frames": 64,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m5/t64/external-counter",
+        "sizes": {
+          "world_initial_cells": 9166,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 1539,
+            "merge_logic": 0,
+            "external_entity": 4319,
+            "external_entry": 640,
+            "fanout_and_discard": 1137,
+            "readout": 1024
+          },
+          "state_bits": 5
+        }
+      },
+      "external-tape": {
+        "id": "m5/t64/external-tape",
+        "sizes": {
+          "world_initial_cells": 4220,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 1539,
+            "merge_logic": 0,
+            "external_entity": 192,
+            "external_entry": 640,
+            "fanout_and_discard": 318,
+            "readout": 1024
+          },
+          "state_bits": 64
+        }
+      },
+      "local-counter": {
+        "id": "m5/t64/local-counter",
+        "sizes": {
+          "world_initial_cells": 8398,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 15,
+            "updates": 3024,
+            "receipt_logic": 1539,
+            "merge_logic": 1280,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 1009,
+            "readout": 1024
+          },
+          "state_bits": 5
+        }
+      },
+      "frozen-ring": {
+        "id": "m5/t64/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 100852,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 576,
+            "updates": 96768,
+            "receipt_logic": 1536,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 441,
+            "readout": 1024
+          },
+          "state_bits": 192
+        }
+      },
+      "direct-ring": {
+        "id": "m5/t64/direct-ring",
+        "sizes": {
+          "world_initial_cells": 3706,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 576,
+            "updates": 0,
+            "receipt_logic": 1536,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 63,
+            "readout": 1024
+          },
+          "state_bits": 192
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -4946,
+          "denominator": 4220
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -768,
+          "denominator": 8398
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 97146,
+          "denominator": 100852
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 30,
+      "hankel_state_bits_lower": 30,
+      "state_bits_lower": 30,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 30,
+          "hankel_rank": 30
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 18556,
+      "external_cells": 9166,
+      "saving_fraction": {
+        "numerator": 9390,
+        "denominator": 18556
+      },
+      "meets_20_percent": true
+    },
+    "direct": {
+      "ordinary_cells_upper": 3706,
+      "external_common_cells_lower": 3067,
+      "saving_ceiling": {
+        "numerator": 639,
+        "denominator": 3706
+      }
+    }
+  },
+  {
+    "m": 6,
+    "q": 64,
+    "frames": 63,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m6/t63/external-counter",
+        "sizes": {
+          "world_initial_cells": 10146,
+          "world_cells_by_use": {
+            "clock": 499,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 1515,
+            "merge_logic": 0,
+            "external_entity": 5189,
+            "external_entry": 630,
+            "fanout_and_discard": 1305,
+            "readout": 1008
+          },
+          "state_bits": 6
+        }
+      },
+      "external-tape": {
+        "id": "m6/t63/external-tape",
+        "sizes": {
+          "world_initial_cells": 4154,
+          "world_cells_by_use": {
+            "clock": 499,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 1515,
+            "merge_logic": 0,
+            "external_entity": 189,
+            "external_entry": 630,
+            "fanout_and_discard": 313,
+            "readout": 1008
+          },
+          "state_bits": 63
+        }
+      },
+      "local-counter": {
+        "id": "m6/t63/local-counter",
+        "sizes": {
+          "world_initial_cells": 9390,
+          "world_cells_by_use": {
+            "clock": 499,
+            "initial_state": 18,
+            "updates": 3596,
+            "receipt_logic": 1515,
+            "merge_logic": 1575,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 1179,
+            "readout": 1008
+          },
+          "state_bits": 6
+        }
+      },
+      "frozen-ring": {
+        "id": "m6/t63/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 97764,
+          "world_cells_by_use": {
+            "clock": 499,
+            "initial_state": 567,
+            "updates": 93744,
+            "receipt_logic": 1512,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 434,
+            "readout": 1008
+          },
+          "state_bits": 189
+        }
+      },
+      "direct-ring": {
+        "id": "m6/t63/direct-ring",
+        "sizes": {
+          "world_initial_cells": 3648,
+          "world_cells_by_use": {
+            "clock": 499,
+            "initial_state": 567,
+            "updates": 0,
+            "receipt_logic": 1512,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 62,
+            "readout": 1008
+          },
+          "state_bits": 189
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -5992,
+          "denominator": 4154
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -756,
+          "denominator": 9390
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 94116,
+          "denominator": 97764
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 0,
+      "hankel_state_bits_lower": 0,
+      "state_bits_lower": 0,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 3270,
+      "external_cells": 10146,
+      "saving_fraction": {
+        "numerator": -6876,
+        "denominator": 3270
+      },
+      "meets_20_percent": false
+    },
+    "direct": {
+      "ordinary_cells_upper": 3648,
+      "external_common_cells_lower": 3019,
+      "saving_ceiling": {
+        "numerator": 629,
+        "denominator": 3648
+      }
+    }
+  },
+  {
+    "m": 6,
+    "q": 64,
+    "frames": 64,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m6/t64/external-counter",
+        "sizes": {
+          "world_initial_cells": 10308,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 1539,
+            "merge_logic": 0,
+            "external_entity": 5272,
+            "external_entry": 640,
+            "fanout_and_discard": 1326,
+            "readout": 1024
+          },
+          "state_bits": 6
+        }
+      },
+      "external-tape": {
+        "id": "m6/t64/external-tape",
+        "sizes": {
+          "world_initial_cells": 4220,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 1539,
+            "merge_logic": 0,
+            "external_entity": 192,
+            "external_entry": 640,
+            "fanout_and_discard": 318,
+            "readout": 1024
+          },
+          "state_bits": 64
+        }
+      },
+      "local-counter": {
+        "id": "m6/t64/local-counter",
+        "sizes": {
+          "world_initial_cells": 9540,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 18,
+            "updates": 3654,
+            "receipt_logic": 1539,
+            "merge_logic": 1600,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 1198,
+            "readout": 1024
+          },
+          "state_bits": 6
+        }
+      },
+      "frozen-ring": {
+        "id": "m6/t64/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 100852,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 576,
+            "updates": 96768,
+            "receipt_logic": 1536,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 441,
+            "readout": 1024
+          },
+          "state_bits": 192
+        }
+      },
+      "direct-ring": {
+        "id": "m6/t64/direct-ring",
+        "sizes": {
+          "world_initial_cells": 3706,
+          "world_cells_by_use": {
+            "clock": 507,
+            "initial_state": 576,
+            "updates": 0,
+            "receipt_logic": 1536,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 63,
+            "readout": 1024
+          },
+          "state_bits": 192
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -6088,
+          "denominator": 4220
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -768,
+          "denominator": 9540
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 97146,
+          "denominator": 100852
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 62,
+      "hankel_state_bits_lower": 1,
+      "state_bits_lower": 62,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 62,
+          "hankel_rank": 1
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 34812,
+      "external_cells": 10308,
+      "saving_fraction": {
+        "numerator": 24504,
+        "denominator": 34812
+      },
+      "meets_20_percent": true
+    },
+    "direct": {
+      "ordinary_cells_upper": 3706,
+      "external_common_cells_lower": 3067,
+      "saving_ceiling": {
+        "numerator": 639,
+        "denominator": 3706
+      }
+    }
+  },
+  {
+    "m": 6,
+    "q": 64,
+    "frames": 128,
+    "history": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worlds": {
+      "external-counter": {
+        "id": "m6/t128/external-counter",
+        "sizes": {
+          "world_initial_cells": 20676,
+          "world_cells_by_use": {
+            "clock": 1019,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 3075,
+            "merge_logic": 0,
+            "external_entity": 10584,
+            "external_entry": 1280,
+            "fanout_and_discard": 2670,
+            "readout": 2048
+          },
+          "state_bits": 6
+        }
+      },
+      "external-tape": {
+        "id": "m6/t128/external-tape",
+        "sizes": {
+          "world_initial_cells": 8444,
+          "world_cells_by_use": {
+            "clock": 1019,
+            "initial_state": 0,
+            "updates": 0,
+            "receipt_logic": 3075,
+            "merge_logic": 0,
+            "external_entity": 384,
+            "external_entry": 1280,
+            "fanout_and_discard": 638,
+            "readout": 2048
+          },
+          "state_bits": 128
+        }
+      },
+      "local-counter": {
+        "id": "m6/t128/local-counter",
+        "sizes": {
+          "world_initial_cells": 19140,
+          "world_cells_by_use": {
+            "clock": 1019,
+            "initial_state": 18,
+            "updates": 7366,
+            "receipt_logic": 3075,
+            "merge_logic": 3200,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 2414,
+            "readout": 2048
+          },
+          "state_bits": 6
+        }
+      },
+      "frozen-ring": {
+        "id": "m6/t128/frozen-ring",
+        "sizes": {
+          "world_initial_cells": 398324,
+          "world_cells_by_use": {
+            "clock": 1019,
+            "initial_state": 1152,
+            "updates": 390144,
+            "receipt_logic": 3072,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 889,
+            "readout": 2048
+          },
+          "state_bits": 384
+        }
+      },
+      "direct-ring": {
+        "id": "m6/t128/direct-ring",
+        "sizes": {
+          "world_initial_cells": 7418,
+          "world_cells_by_use": {
+            "clock": 1019,
+            "initial_state": 1152,
+            "updates": 0,
+            "receipt_logic": 3072,
+            "merge_logic": 0,
+            "external_entity": 0,
+            "external_entry": 0,
+            "fanout_and_discard": 127,
+            "readout": 2048
+          },
+          "state_bits": 384
+        }
+      }
+    },
+    "pairings": {
+      "timing": {
+        "reference": "external-tape",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -12232,
+          "denominator": 8444
+        }
+      },
+      "entry": {
+        "reference": "local-counter",
+        "candidate": "external-counter",
+        "saving_fraction": {
+          "numerator": -1536,
+          "denominator": 19140
+        }
+      },
+      "updates": {
+        "reference": "frozen-ring",
+        "candidate": "direct-ring",
+        "saving_fraction": {
+          "numerator": 390906,
+          "denominator": 398324
+        }
+      }
+    },
+    "affine": {
+      "delay_state_bits_lower": 62,
+      "hankel_state_bits_lower": 62,
+      "state_bits_lower": 62,
+      "lanes": [
+        {
+          "port": 0,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "first_one_at": 62,
+          "hankel_rank": 62
+        },
+        {
+          "port": 1,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        },
+        {
+          "port": 2,
+          "two_step_difference": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_one_at": null,
+          "hankel_rank": 0
+        }
+      ]
+    },
+    "frozen": {
+      "ordinary_cells_lower": 69884,
+      "external_cells": 20676,
+      "saving_fraction": {
+        "numerator": 49208,
+        "denominator": 69884
+      },
+      "meets_20_percent": true
+    },
+    "direct": {
+      "ordinary_cells_upper": 7418,
+      "external_common_cells_lower": 6139,
+      "saving_ceiling": {
+        "numerator": 1279,
+        "denominator": 7418
+      }
+    }
+  }
+]

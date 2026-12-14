@@ -1,0 +1,818 @@
+[
+  {
+    "case": "main/n1/seed-20261296/external",
+    "frames": 4,
+    "observation": "b41367099af8df15b12d9639b88b37800a1b53161cea595fac50f66945c912dd",
+    "local_input": 0,
+    "first": {
+      "frame": 2,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n1/seed-20261296/external",
+    "frames": 8,
+    "observation": "fa2907f7811abb8753cd4a1d97dd259312df8cc163f985be24a7c5f8a0109b01",
+    "local_input": 0,
+    "first": {
+      "frame": 2,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n1/seed-20261296/external",
+    "frames": 12,
+    "observation": "e0aadeaa3c5511909c8f19efb548b59c1189e34513ed6e11fb422edeaf3e1515",
+    "local_input": 0,
+    "first": {
+      "frame": 2,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n1/seed-20261333/external",
+    "frames": 4,
+    "observation": "caa8516be6b5c158b6d0e11d96e77b1ec4f2f414617019f070313f60046dd9e5",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 2,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n1/seed-20261333/external",
+    "frames": 8,
+    "observation": "33ffaaaf76155c98bcf5e49f94a2cee763ab9ea9e601ec543a6f4315200ea578",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 2,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n1/seed-20261333/external",
+    "frames": 12,
+    "observation": "f7cb5b78a76cca86a1d8cda8b190faeef8da893e321fd4dcc6514c811842f350",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 2,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n2/seed-20261381/external",
+    "frames": 4,
+    "observation": "a33022ae4cfac13c8e6b846ee32eade585625d466af8dc627d36ffbc043e0bdf",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n2/seed-20261381/external",
+    "frames": 8,
+    "observation": "add8e27af426d9ddf7d0796395c6c70d3a8ec5238eebe0aefdd92f71abbaa324",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n2/seed-20261381/external",
+    "frames": 12,
+    "observation": "66ff14bd1af7a7d3867035c712b4c90070f19085ba8b5aab1761f06d4221aac2",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n2/seed-20261418/external",
+    "frames": 4,
+    "observation": "d503c80ff011d847a4ac369cf011191977ee9ceb25a60f90b8db0400cb822f62",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n2/seed-20261418/external",
+    "frames": 8,
+    "observation": "0d9552d693c7e94c52f8d7d5b883b167b58f03fedf6b551b54e528422639f36f",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n2/seed-20261418/external",
+    "frames": 12,
+    "observation": "39abc5b46fc999a795363b12d9fded6463f9e20d36f5913ed3308c7f9a51e6b7",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n3/seed-20261466/external",
+    "frames": 4,
+    "observation": "01e8b19297a57d5ee4f43b3fca7adcb6efd00b272258a43529049459f8d72e11",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n3/seed-20261466/external",
+    "frames": 8,
+    "observation": "5ad2a0d01906dd9633b11ea2bee3f7622d6fa5e3a0c8fe91add9c95dbb77aa7b",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n3/seed-20261466/external",
+    "frames": 12,
+    "observation": "63987f30cad23bb9cef3e8c652640bf9e3ecd9f2b16db1564af7e2eaaaf319e5",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n3/seed-20261503/external",
+    "frames": 4,
+    "observation": "fd649e209de29f0c02673feeb453e683fdda2c2f2052e2c4e4c482140de7226a",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 0,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n3/seed-20261503/external",
+    "frames": 8,
+    "observation": "9d8c7793ed8c3fcc238e29ed546e2a5e39f2a58d76f0227ea4357c69ea9bbf26",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 0,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n3/seed-20261503/external",
+    "frames": 12,
+    "observation": "307c3838afabc0e45ba6d598544c131bd277e31abdfb359959f1d309d7c5524c",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 0,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n4/seed-20261551/external",
+    "frames": 4,
+    "observation": "e4c54f4d9e3ba60b70eb63c4862e5f7ed5907b987663235f4ab43b066bb02e5b",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n4/seed-20261551/external",
+    "frames": 8,
+    "observation": "e0b99d56cf9de08ccc68f45e951669caa32f0a7c6935f0d190368cefb7d79c4d",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n4/seed-20261551/external",
+    "frames": 12,
+    "observation": "1c03e26a39945b5bd28da46d29c5b49396cf91ad7b30a9437ba18b12884cc85d",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n4/seed-20261588/external",
+    "frames": 4,
+    "observation": "5e1e9de014b60885a5f50df6a771c7fb1067cc27f4f2fb710e0c371d184d86ca",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n4/seed-20261588/external",
+    "frames": 8,
+    "observation": "420c0e67f8a7e18b4692f0dd179f5dbd8c74667698c65767679b655ae029a6d3",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n4/seed-20261588/external",
+    "frames": 12,
+    "observation": "7256a21eb802c06a765afc665028c65d69818d3456bc1b0bc85c58d65d60e7e7",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n5/seed-20261636/external",
+    "frames": 4,
+    "observation": "1593ba45585f7df2b790d85aca649b81e66e2ef45e5536ea771a4abf3d8e1518",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 2,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n5/seed-20261636/external",
+    "frames": 8,
+    "observation": "b2146fda6720a1aa94064157d3dd1e7762416425ad3927ea1d77985be6ef0591",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 2,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n5/seed-20261636/external",
+    "frames": 12,
+    "observation": "2aef607b216d6525a3fa4265a6854bdb5e753ca8441893a8883bb34df5b4e723",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 2,
+      "port": 2,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n5/seed-20261673/external",
+    "frames": 4,
+    "observation": "04af38bb5b5c1ef572fb94e2fead145c8d710e2cc323ed7e60c008e294086120",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n5/seed-20261673/external",
+    "frames": 8,
+    "observation": "36bdcf358629704109d5a79791fbf04df0107b7a74ab4923826d3ac1b9b8202f",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n5/seed-20261673/external",
+    "frames": 12,
+    "observation": "128cbc8fe68b64180695a92930e34617cf4a56483dfc8d5c8440fc0370ca91d8",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n8/seed-20261891/external",
+    "frames": 4,
+    "observation": "b9762012d516b49bf42c0117b64c0f0aa371c11f14a1e99e4989f9f1e364f3c0",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n8/seed-20261891/external",
+    "frames": 8,
+    "observation": "e00332a2695298e7a41d7ebc51fa86ed27d41335245d53a95265b7b409b887df",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n8/seed-20261891/external",
+    "frames": 12,
+    "observation": "169c900f20852e8a6a9a61d40c72f930d0e04c657e3bdf2abc5173bac308c097",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 2,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n8/seed-20261928/external",
+    "frames": 4,
+    "observation": "03ec5c22c9ddb52041c2dd90561a58d77df53bf0f09a035cbdb739cae6b7c401",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n8/seed-20261928/external",
+    "frames": 8,
+    "observation": "e7a4c853d03282aaa541299b6635d598368654b1bef499843f77a2d1011ac388",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "main/n8/seed-20261928/external",
+    "frames": 12,
+    "observation": "9771e0ab619a2c439cdbce7008350ae8885fee72998cd601635b73594e694b46",
+    "local_input": 1,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/equivalent-external/fifo",
+    "frames": 4,
+    "observation": "f957405eaa95de0c1515974653378a736637e5c0aef61ad73d902b89dbb43ba5",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/equivalent-external/fifo",
+    "frames": 8,
+    "observation": "a3e06a43ff7528f7c5d0d6c359cbb4cfd3a979a3903a70f2ea8b4efc46a2819e",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/equivalent-external/fifo",
+    "frames": 12,
+    "observation": "a6cea2f515243905495ac49755f8a76c9d9a4c774d2c7ca6bb1ecaea74af011c",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/prefix-a/fifo",
+    "frames": 4,
+    "observation": "f957405eaa95de0c1515974653378a736637e5c0aef61ad73d902b89dbb43ba5",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/prefix-a/fifo",
+    "frames": 8,
+    "observation": "d3592c4f2f0baf536b4ae57a9dccfae0672964dc16d1871085ee5bc8dc6a1e9b",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/prefix-a/fifo",
+    "frames": 12,
+    "observation": "2ad805ddca8493424d21f1cfa37694a4d8ac92b53bab51a39c428be1aaeab023",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/prefix-b/fifo",
+    "frames": 4,
+    "observation": "f957405eaa95de0c1515974653378a736637e5c0aef61ad73d902b89dbb43ba5",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/prefix-b/fifo",
+    "frames": 8,
+    "observation": "a3e06a43ff7528f7c5d0d6c359cbb4cfd3a979a3903a70f2ea8b4efc46a2819e",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "acceptance/prefix-b/fifo",
+    "frames": 12,
+    "observation": "a6cea2f515243905495ac49755f8a76c9d9a4c774d2c7ca6bb1ecaea74af011c",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 1
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 0
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "boundary/finite-control/fifo",
+    "frames": 4,
+    "observation": "fce0015185433f1b4cc6e00733997b58522b8fd4d4b69324c27d14fadbc777ff",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "boundary/finite-control/fifo",
+    "frames": 8,
+    "observation": "f642a29c8100f956dcbc51f874dff9a6abd1625f8dfb19e192c10bdc743e1877",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  },
+  {
+    "case": "boundary/finite-control/fifo",
+    "frames": 12,
+    "observation": "cb3fb11d3988ea9e2a70f49102936f06c9867ec16a99de3ae0f5bc8a9650c5c2",
+    "local_input": 0,
+    "first": {
+      "frame": 1,
+      "port": 0,
+      "receipt": 0
+    },
+    "second": {
+      "frame": 1,
+      "port": 1,
+      "receipt": 1
+    },
+    "assumption": "Each observed receipt equals the same deterministic f of its observed local input."
+  }
+]

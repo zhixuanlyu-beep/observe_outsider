@@ -1,0 +1,1611 @@
+{
+  "format": "observe-outsider-environment-identifiability-v1",
+  "native_runs": 1032,
+  "causal_profiles": 120,
+  "prefixes": {
+    "1": {
+      "bound-receipts": {
+        "histories": 8,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 8,
+          "candidates": 120
+        },
+        "cause_history_ambiguity": {
+          "histories": 8,
+          "candidates": 120
+        },
+        "physical_connection_ambiguity": {
+          "histories": 8,
+          "candidates": 120
+        }
+      },
+      "target-input": {
+        "histories": 24,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 9,
+          "candidates": 29
+        },
+        "cause_history_ambiguity": {
+          "histories": 9,
+          "candidates": 29
+        },
+        "physical_connection_ambiguity": {
+          "histories": 21,
+          "candidates": 113
+        }
+      }
+    },
+    "2": {
+      "bound-receipts": {
+        "histories": 28,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 8,
+          "candidates": 46
+        },
+        "cause_history_ambiguity": {
+          "histories": 14,
+          "candidates": 72
+        },
+        "physical_connection_ambiguity": {
+          "histories": 28,
+          "candidates": 120
+        }
+      },
+      "target-input": {
+        "histories": 68,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "cause_history_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "physical_connection_ambiguity": {
+          "histories": 27,
+          "candidates": 69
+        }
+      }
+    },
+    "4": {
+      "bound-receipts": {
+        "histories": 28,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 8,
+          "candidates": 46
+        },
+        "cause_history_ambiguity": {
+          "histories": 14,
+          "candidates": 72
+        },
+        "physical_connection_ambiguity": {
+          "histories": 28,
+          "candidates": 120
+        }
+      },
+      "target-input": {
+        "histories": 68,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "cause_history_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "physical_connection_ambiguity": {
+          "histories": 27,
+          "candidates": 69
+        }
+      }
+    },
+    "8": {
+      "bound-receipts": {
+        "histories": 28,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 8,
+          "candidates": 46
+        },
+        "cause_history_ambiguity": {
+          "histories": 14,
+          "candidates": 72
+        },
+        "physical_connection_ambiguity": {
+          "histories": 28,
+          "candidates": 120
+        }
+      },
+      "target-input": {
+        "histories": 68,
+        "candidates": 120,
+        "current_cause_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "cause_history_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "physical_connection_ambiguity": {
+          "histories": 27,
+          "candidates": 69
+        }
+      }
+    },
+    "12": {
+      "bound-receipts": {
+        "histories": 32,
+        "candidates": 112,
+        "current_cause_ambiguity": {
+          "histories": 8,
+          "candidates": 34
+        },
+        "cause_history_ambiguity": {
+          "histories": 18,
+          "candidates": 64
+        },
+        "physical_connection_ambiguity": {
+          "histories": 30,
+          "candidates": 96
+        }
+      },
+      "target-input": {
+        "histories": 78,
+        "candidates": 112,
+        "current_cause_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "cause_history_ambiguity": {
+          "histories": 0,
+          "candidates": 0
+        },
+        "physical_connection_ambiguity": {
+          "histories": 31,
+          "candidates": 65
+        }
+      }
+    }
+  },
+  "truth_frame_counts": {
+    "external-only": 1416,
+    "neither": 5136,
+    "both": 552,
+    "environment-only": 1152
+  },
+  "cancelled_both_frames": 552,
+  "witnesses": {
+    "external_vs_environment_persistent": {
+      "frames": 12,
+      "first_receipt_difference": null,
+      "first_augmented_difference": 2,
+      "left": {
+        "case": "law-10-k1-p2-persistent-external/12/fifo",
+        "interference": "detached",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 1,
+          "target": 2,
+          "anomaly": "persistent",
+          "mechanism": "external"
+        },
+        "history": [
+          2,
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only"
+        ]
+      },
+      "right": {
+        "case": "law-10-k1-p2-persistent-topology/12/fifo",
+        "interference": "coupled",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 1,
+          "target": 2,
+          "anomaly": "persistent",
+          "mechanism": "topology"
+        },
+        "history": [
+          2,
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "causes": [
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only"
+        ]
+      }
+    },
+    "external_vs_environment_rewired": {
+      "frames": 8,
+      "first_receipt_difference": null,
+      "first_augmented_difference": 2,
+      "left": {
+        "case": "law-10-k1-p0-transient-external/12/fifo",
+        "interference": "detached",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 1,
+          "target": 0,
+          "anomaly": "transient",
+          "mechanism": "external"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only"
+        ]
+      },
+      "right": {
+        "case": "law-10-k1-p0-transient-rewired/8/fifo",
+        "interference": "coupled",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 1,
+          "target": 0,
+          "anomaly": "transient",
+          "mechanism": "rewired"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "causes": [
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only"
+        ]
+      }
+    },
+    "external_vs_environment_transient": {
+      "frames": 12,
+      "first_receipt_difference": null,
+      "first_augmented_difference": 2,
+      "left": {
+        "case": "law-10-k1-p0-transient-external/12/fifo",
+        "interference": "detached",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 1,
+          "target": 0,
+          "anomaly": "transient",
+          "mechanism": "external"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "neither",
+          "neither",
+          "neither"
+        ]
+      },
+      "right": {
+        "case": "law-10-k1-p0-transient-topology/12/fifo",
+        "interference": "coupled",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 1,
+          "target": 0,
+          "anomaly": "transient",
+          "mechanism": "topology"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "environment-only",
+          "neither",
+          "neither",
+          "neither",
+          "neither"
+        ]
+      }
+    },
+    "first_frame_unknown_law": {
+      "frames": 1,
+      "first_receipt_difference": null,
+      "first_augmented_difference": null,
+      "left": {
+        "case": "law-10-k0-p0-persistent-topology/12/fifo",
+        "interference": "detached",
+        "world": {
+          "law": [
+            1,
+            0
+          ],
+          "trigger": 0,
+          "target": 0,
+          "anomaly": "persistent",
+          "mechanism": "topology"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            1
+          ]
+        ],
+        "causes": [
+          "environment-only"
+        ]
+      },
+      "right": {
+        "case": "law-11-k0-p0-persistent-external/12/fifo",
+        "interference": "coupled",
+        "world": {
+          "law": [
+            1,
+            1
+          ],
+          "trigger": 0,
+          "target": 0,
+          "anomaly": "persistent",
+          "mechanism": "external"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            1
+          ]
+        ],
+        "causes": [
+          "external-only"
+        ]
+      }
+    },
+    "silent_connection": {
+      "frames": 12,
+      "first_receipt_difference": null,
+      "first_augmented_difference": null,
+      "left": {
+        "case": "law-00-k0-p0-persistent-external/12/fifo",
+        "interference": "detached",
+        "world": {
+          "law": [
+            0,
+            0
+          ],
+          "trigger": 0,
+          "target": 0,
+          "anomaly": "persistent",
+          "mechanism": "external"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither"
+        ]
+      },
+      "right": {
+        "case": "law-00-k0-p0-persistent-external/12/fifo",
+        "interference": "coupled",
+        "world": {
+          "law": [
+            0,
+            0
+          ],
+          "trigger": 0,
+          "target": 0,
+          "anomaly": "persistent",
+          "mechanism": "external"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither",
+          "external-only",
+          "neither"
+        ]
+      }
+    },
+    "both_cancel": {
+      "case": "law-01-k0-p0-persistent-external/8/fifo",
+      "interference": "coupled",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "trigger": 0,
+        "target": 0,
+        "anomaly": "persistent",
+        "mechanism": "external"
+      },
+      "history": [
+        0,
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "causes": [
+        "both",
+        "neither",
+        "both",
+        "neither",
+        "both",
+        "neither",
+        "both",
+        "neither"
+      ],
+      "native_verdict": {
+        "status": "no-anomaly-witness",
+        "port": null,
+        "first_confirmation_frame": null
+      },
+      "without_coupling": {
+        "frames": 8,
+        "first_receipt_difference": 1,
+        "first_augmented_difference": 1,
+        "left": {
+          "case": "law-01-k0-p0-persistent-external/12/fifo",
+          "interference": "detached",
+          "world": {
+            "law": [
+              0,
+              1
+            ],
+            "trigger": 0,
+            "target": 0,
+            "anomaly": "persistent",
+            "mechanism": "external"
+          },
+          "history": [
+            0,
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          ],
+          "causes": [
+            "external-only",
+            "neither",
+            "external-only",
+            "neither",
+            "external-only",
+            "neither",
+            "external-only",
+            "neither"
+          ]
+        },
+        "right": {
+          "case": "law-01-k0-p0-persistent-external/8/fifo",
+          "interference": "coupled",
+          "world": {
+            "law": [
+              0,
+              1
+            ],
+            "trigger": 0,
+            "target": 0,
+            "anomaly": "persistent",
+            "mechanism": "external"
+          },
+          "history": [
+            0,
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "causes": [
+            "both",
+            "neither",
+            "both",
+            "neither",
+            "both",
+            "neither",
+            "both",
+            "neither"
+          ]
+        }
+      }
+    },
+    "both_vs_neither": {
+      "frames": 8,
+      "first_receipt_difference": null,
+      "first_augmented_difference": 1,
+      "left": {
+        "case": "law-01-k0-p0-persistent-external/8/fifo",
+        "interference": "coupled",
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "trigger": 0,
+          "target": 0,
+          "anomaly": "persistent",
+          "mechanism": "external"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "causes": [
+          "both",
+          "neither",
+          "both",
+          "neither",
+          "both",
+          "neither",
+          "both",
+          "neither"
+        ]
+      },
+      "right": {
+        "case": "law-01-k0-p0-transient-rewired/8/fifo",
+        "interference": "detached",
+        "world": {
+          "law": [
+            0,
+            1
+          ],
+          "trigger": 0,
+          "target": 0,
+          "anomaly": "transient",
+          "mechanism": "rewired"
+        },
+        "history": [
+          0,
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "causes": [
+          "neither",
+          "neither",
+          "neither",
+          "neither",
+          "neither",
+          "neither",
+          "neither",
+          "neither"
+        ]
+      }
+    }
+  }
+}

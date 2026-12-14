@@ -1,0 +1,1820 @@
+{
+  "format": "observe-outsider-scale-matrix-v1",
+  "seed": 20261211,
+  "laws": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "clock_phases": [
+    0,
+    1
+  ],
+  "component_counts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "budgets": [
+    4,
+    8,
+    12
+  ],
+  "interfaces": [
+    "passive",
+    "x"
+  ],
+  "schedules": [
+    "fifo",
+    "lifo",
+    "seeded17"
+  ],
+  "source_domain": {
+    "ordinary": [
+      "k",
+      "component state at previous frame"
+    ],
+    "stress_only": [
+      "merge xor/and/or"
+    ]
+  },
+  "candidate_limits": {
+    "ordinary_components": 4,
+    "external_components": 2
+  },
+  "external_syntax": {
+    "gate": [
+      "open",
+      "k",
+      "not_k"
+    ],
+    "window": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "window_zero": "open for every frame",
+    "positive_window": "active for the first window frames"
+  },
+  "acceptance_pairs": [
+    {
+      "id": "equivalent-prefix",
+      "a": "acceptance/equivalent-ordinary/fifo",
+      "b": "acceptance/equivalent-external/fifo",
+      "expectation": "same-prefix"
+    },
+    {
+      "id": "prefix-independence",
+      "a": "acceptance/prefix-a/fifo",
+      "b": "acceptance/prefix-b/fifo",
+      "prefix": 4,
+      "expectation": "suffix-independent"
+    }
+  ],
+  "suffix_pairs": [
+    {
+      "id": "different-suffix",
+      "a": "acceptance/prefix-a/fifo",
+      "b": "acceptance/prefix-b/fifo",
+      "common_prefix": 4
+    }
+  ],
+  "stress_cases": [
+    "stress/clock-feedback-3/fifo",
+    "stress/clock-feedback-4/fifo",
+    "stress/period-7-shared/fifo",
+    "stress/period-15-shared/fifo"
+  ],
+  "pairs": [
+    {
+      "id": "main/n1/seed-20261296",
+      "ordinary": "main/n1/seed-20261296/ordinary",
+      "external": "main/n1/seed-20261296/external",
+      "background_equal": true,
+      "component_count": 1
+    },
+    {
+      "id": "main/n1/seed-20261333",
+      "ordinary": "main/n1/seed-20261333/ordinary",
+      "external": "main/n1/seed-20261333/external",
+      "background_equal": true,
+      "component_count": 1
+    },
+    {
+      "id": "main/n2/seed-20261381",
+      "ordinary": "main/n2/seed-20261381/ordinary",
+      "external": "main/n2/seed-20261381/external",
+      "background_equal": true,
+      "component_count": 2
+    },
+    {
+      "id": "main/n2/seed-20261418",
+      "ordinary": "main/n2/seed-20261418/ordinary",
+      "external": "main/n2/seed-20261418/external",
+      "background_equal": true,
+      "component_count": 2
+    },
+    {
+      "id": "main/n3/seed-20261466",
+      "ordinary": "main/n3/seed-20261466/ordinary",
+      "external": "main/n3/seed-20261466/external",
+      "background_equal": true,
+      "component_count": 3
+    },
+    {
+      "id": "main/n3/seed-20261503",
+      "ordinary": "main/n3/seed-20261503/ordinary",
+      "external": "main/n3/seed-20261503/external",
+      "background_equal": true,
+      "component_count": 3
+    },
+    {
+      "id": "main/n4/seed-20261551",
+      "ordinary": "main/n4/seed-20261551/ordinary",
+      "external": "main/n4/seed-20261551/external",
+      "background_equal": true,
+      "component_count": 4
+    },
+    {
+      "id": "main/n4/seed-20261588",
+      "ordinary": "main/n4/seed-20261588/ordinary",
+      "external": "main/n4/seed-20261588/external",
+      "background_equal": true,
+      "component_count": 4
+    },
+    {
+      "id": "main/n5/seed-20261636",
+      "ordinary": "main/n5/seed-20261636/ordinary",
+      "external": "main/n5/seed-20261636/external",
+      "background_equal": true,
+      "component_count": 5
+    },
+    {
+      "id": "main/n5/seed-20261673",
+      "ordinary": "main/n5/seed-20261673/ordinary",
+      "external": "main/n5/seed-20261673/external",
+      "background_equal": true,
+      "component_count": 5
+    },
+    {
+      "id": "main/n8/seed-20261891",
+      "ordinary": "main/n8/seed-20261891/ordinary",
+      "external": "main/n8/seed-20261891/external",
+      "background_equal": true,
+      "component_count": 8
+    },
+    {
+      "id": "main/n8/seed-20261928",
+      "ordinary": "main/n8/seed-20261928/ordinary",
+      "external": "main/n8/seed-20261928/external",
+      "background_equal": true,
+      "component_count": 8
+    }
+  ],
+  "cases": [
+    {
+      "id": "main/n1/seed-20261296/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          0,
+          0,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "lifo",
+      "description": "autonomous ordinary background with 1 components",
+      "expected": {
+        "pair": "main/n1/seed-20261296/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 1
+      }
+    },
+    {
+      "id": "main/n1/seed-20261296/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          0,
+          0,
+          0
+        ],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        }
+      },
+      "budget": 12,
+      "schedule": "lifo",
+      "description": "same background with a local control entity and 1 components",
+      "expected": {
+        "pair": "main/n1/seed-20261296/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 0
+        },
+        "component_count": 1
+      }
+    },
+    {
+      "id": "main/n1/seed-20261333/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "autonomous ordinary background with 1 components",
+      "expected": {
+        "pair": "main/n1/seed-20261333/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 1
+      }
+    },
+    {
+      "id": "main/n1/seed-20261333/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "same background with a local control entity and 1 components",
+      "expected": {
+        "pair": "main/n1/seed-20261333/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        },
+        "component_count": 1
+      }
+    },
+    {
+      "id": "main/n2/seed-20261381/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          1,
+          1,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "autonomous ordinary background with 2 components",
+      "expected": {
+        "pair": "main/n2/seed-20261381/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 2
+      }
+    },
+    {
+      "id": "main/n2/seed-20261381/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          1,
+          1,
+          0
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "same background with a local control entity and 2 components",
+      "expected": {
+        "pair": "main/n2/seed-20261381/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        },
+        "component_count": 2
+      }
+    },
+    {
+      "id": "main/n2/seed-20261418/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          0,
+          1,
+          1
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "autonomous ordinary background with 2 components",
+      "expected": {
+        "pair": "main/n2/seed-20261418/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 2
+      }
+    },
+    {
+      "id": "main/n2/seed-20261418/external",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          0,
+          1,
+          1
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "same background with a local control entity and 2 components",
+      "expected": {
+        "pair": "main/n2/seed-20261418/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        },
+        "component_count": 2
+      }
+    },
+    {
+      "id": "main/n3/seed-20261466/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": 1,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          2,
+          2,
+          2
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "autonomous ordinary background with 3 components",
+      "expected": {
+        "pair": "main/n3/seed-20261466/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 3
+      }
+    },
+    {
+      "id": "main/n3/seed-20261466/external",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": 1,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          2,
+          2,
+          2
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "same background with a local control entity and 3 components",
+      "expected": {
+        "pair": "main/n3/seed-20261466/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 2
+        },
+        "component_count": 3
+      }
+    },
+    {
+      "id": "main/n3/seed-20261503/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": 2,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          0,
+          2,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "lifo",
+      "description": "autonomous ordinary background with 3 components",
+      "expected": {
+        "pair": "main/n3/seed-20261503/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 3
+      }
+    },
+    {
+      "id": "main/n3/seed-20261503/external",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": 2,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          0,
+          2,
+          0
+        ],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 8
+        }
+      },
+      "budget": 12,
+      "schedule": "lifo",
+      "description": "same background with a local control entity and 3 components",
+      "expected": {
+        "pair": "main/n3/seed-20261503/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 8
+        },
+        "component_count": 3
+      }
+    },
+    {
+      "id": "main/n4/seed-20261551/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          3,
+          3,
+          1
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "lifo",
+      "description": "autonomous ordinary background with 4 components",
+      "expected": {
+        "pair": "main/n4/seed-20261551/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 4
+      }
+    },
+    {
+      "id": "main/n4/seed-20261551/external",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          3,
+          3,
+          1
+        ],
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 8
+        }
+      },
+      "budget": 12,
+      "schedule": "lifo",
+      "description": "same background with a local control entity and 4 components",
+      "expected": {
+        "pair": "main/n4/seed-20261551/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 1,
+          "gate": "k",
+          "window": 8
+        },
+        "component_count": 4
+      }
+    },
+    {
+      "id": "main/n4/seed-20261588/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 2,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 2,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          3,
+          3
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "autonomous ordinary background with 4 components",
+      "expected": {
+        "pair": "main/n4/seed-20261588/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 4
+      }
+    },
+    {
+      "id": "main/n4/seed-20261588/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 2,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 2,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          3,
+          3
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "same background with a local control entity and 4 components",
+      "expected": {
+        "pair": "main/n4/seed-20261588/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        },
+        "component_count": 4
+      }
+    },
+    {
+      "id": "main/n5/seed-20261636/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": 4,
+            "initial": 0
+          },
+          {
+            "source": 3,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 0
+          }
+        ],
+        "ports": [
+          1,
+          4,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "autonomous ordinary background with 5 components",
+      "expected": {
+        "pair": "main/n5/seed-20261636/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 5
+      }
+    },
+    {
+      "id": "main/n5/seed-20261636/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": 4,
+            "initial": 0
+          },
+          {
+            "source": 3,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 0
+          }
+        ],
+        "ports": [
+          1,
+          4,
+          0
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        }
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "same background with a local control entity and 5 components",
+      "expected": {
+        "pair": "main/n5/seed-20261636/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 4
+        },
+        "component_count": 5
+      }
+    },
+    {
+      "id": "main/n5/seed-20261673/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 3,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          4,
+          1
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "autonomous ordinary background with 5 components",
+      "expected": {
+        "pair": "main/n5/seed-20261673/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 5
+      }
+    },
+    {
+      "id": "main/n5/seed-20261673/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": "k",
+            "initial": 1
+          },
+          {
+            "source": 3,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          4,
+          1
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "same background with a local control entity and 5 components",
+      "expected": {
+        "pair": "main/n5/seed-20261673/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        },
+        "component_count": 5
+      }
+    },
+    {
+      "id": "main/n8/seed-20261891/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 3,
+            "initial": 0
+          },
+          {
+            "source": 5,
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 1
+          },
+          {
+            "source": 5,
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 1
+          },
+          {
+            "source": 4,
+            "initial": 0
+          },
+          {
+            "source": 3,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          6,
+          7,
+          7
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "autonomous ordinary background with 8 components",
+      "expected": {
+        "pair": "main/n8/seed-20261891/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 8
+      }
+    },
+    {
+      "id": "main/n8/seed-20261891/external",
+      "group": "main",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 3,
+            "initial": 0
+          },
+          {
+            "source": 5,
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 1
+          },
+          {
+            "source": 5,
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 1
+          },
+          {
+            "source": 4,
+            "initial": 0
+          },
+          {
+            "source": 3,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          6,
+          7,
+          7
+        ],
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 2
+        }
+      },
+      "budget": 12,
+      "schedule": "seeded17",
+      "description": "same background with a local control entity and 8 components",
+      "expected": {
+        "pair": "main/n8/seed-20261891/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 2,
+          "gate": "not_k",
+          "window": 2
+        },
+        "component_count": 8
+      }
+    },
+    {
+      "id": "main/n8/seed-20261928/ordinary",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": 7,
+            "initial": 1
+          },
+          {
+            "source": 5,
+            "initial": 1
+          },
+          {
+            "source": 6,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 1
+          },
+          {
+            "source": 7,
+            "initial": 0
+          },
+          {
+            "source": 2,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          7,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "autonomous ordinary background with 8 components",
+      "expected": {
+        "pair": "main/n8/seed-20261928/external",
+        "background": "ordinary",
+        "external": null,
+        "component_count": 8
+      }
+    },
+    {
+      "id": "main/n8/seed-20261928/external",
+      "group": "main",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": 7,
+            "initial": 1
+          },
+          {
+            "source": 5,
+            "initial": 1
+          },
+          {
+            "source": 6,
+            "initial": 0
+          },
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 0
+          },
+          {
+            "source": 6,
+            "initial": 1
+          },
+          {
+            "source": 7,
+            "initial": 0
+          },
+          {
+            "source": 2,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          7,
+          0
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "same background with a local control entity and 8 components",
+      "expected": {
+        "pair": "main/n8/seed-20261928/ordinary",
+        "background": "ordinary",
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        },
+        "component_count": 8
+      }
+    },
+    {
+      "id": "acceptance/equivalent-ordinary/fifo",
+      "group": "acceptance",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          0,
+          "k",
+          "k"
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "identity feedback witness on the passive prefix",
+      "expected": {
+        "pair": "acceptance/equivalent-external/fifo",
+        "same_prefix": true
+      }
+    },
+    {
+      "id": "acceptance/equivalent-external/fifo",
+      "group": "acceptance",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [],
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "local gate witness with the same passive prefix",
+      "expected": {
+        "pair": "acceptance/equivalent-ordinary/fifo",
+        "same_prefix": true
+      }
+    },
+    {
+      "id": "acceptance/prefix-a/fifo",
+      "group": "acceptance",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [],
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 4
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "common four-frame prefix, suffix A",
+      "expected": {
+        "suffix_pair": "acceptance/prefix-b/fifo",
+        "prefix_length": 4,
+        "same_prefix": true
+      }
+    },
+    {
+      "id": "acceptance/prefix-b/fifo",
+      "group": "acceptance",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [],
+        "ports": [
+          "k",
+          "k",
+          "k"
+        ],
+        "external": {
+          "port": 0,
+          "gate": "open",
+          "window": 0
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "common four-frame prefix, suffix B",
+      "expected": {
+        "suffix_pair": "acceptance/prefix-a/fifo",
+        "prefix_length": 4,
+        "same_prefix": true
+      }
+    },
+    {
+      "id": "boundary/constant-zero/fifo",
+      "group": "boundary",
+      "world": {
+        "law": [
+          0,
+          0
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 0
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "constant-zero law control",
+      "expected": {
+        "law_class": "constant",
+        "ordinary_candidate": true
+      }
+    },
+    {
+      "id": "boundary/constant-one/fifo",
+      "group": "boundary",
+      "world": {
+        "law": [
+          1,
+          1
+        ],
+        "clock_phase": 1,
+        "components": [
+          {
+            "source": "k",
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "constant-one law control",
+      "expected": {
+        "law_class": "constant",
+        "ordinary_candidate": true
+      }
+    },
+    {
+      "id": "boundary/finite-control/fifo",
+      "group": "boundary",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": 0,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          0
+        ],
+        "external": {
+          "port": 1,
+          "gate": "open",
+          "window": 2
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "control entity that ends after two frames",
+      "expected": {
+        "external_active": true,
+        "affected_port": 1
+      }
+    },
+    {
+      "id": "boundary/beyond-enumeration/fifo",
+      "group": "boundary",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": "k",
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 2,
+            "initial": 1
+          },
+          {
+            "source": 3,
+            "initial": 0
+          },
+          {
+            "source": 4,
+            "initial": 0
+          },
+          {
+            "source": 5,
+            "initial": 1
+          },
+          {
+            "source": 6,
+            "initial": 1
+          }
+        ],
+        "ports": [
+          "k",
+          7,
+          3
+        ],
+        "external": null
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "eight-component ordinary world beyond the four-node search",
+      "expected": {
+        "outside_search_limit": true,
+        "component_count": 8
+      }
+    },
+    {
+      "id": "stress/clock-feedback-3/fifo",
+      "group": "stress",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": {
+              "merge": "xor",
+              "left": "k",
+              "right": 0
+            },
+            "initial": 1
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          2
+        ],
+        "external": null,
+        "stress": {
+          "name": "clock-feedback-3",
+          "outside_candidate_syntax": true,
+          "merge": {
+            "kind": "xor",
+            "left": "k",
+            "right": 0
+          }
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "ordinary feedback pressure case with a two-input merge",
+      "expected": {
+        "candidate_syntax_covered": false,
+        "ordinary_explanation_within_grammar": null,
+        "boundary": "outside grammar"
+      }
+    },
+    {
+      "id": "stress/clock-feedback-4/fifo",
+      "group": "stress",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": {
+              "merge": "xor",
+              "left": "k",
+              "right": 0
+            },
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 0
+          },
+          {
+            "source": 2,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          3
+        ],
+        "external": null,
+        "stress": {
+          "name": "clock-feedback-4",
+          "outside_candidate_syntax": true,
+          "merge": {
+            "kind": "xor",
+            "left": "k",
+            "right": 0
+          }
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "ordinary feedback pressure case with a two-input merge",
+      "expected": {
+        "candidate_syntax_covered": false,
+        "ordinary_explanation_within_grammar": null,
+        "boundary": "outside grammar"
+      }
+    },
+    {
+      "id": "stress/period-7-shared/fifo",
+      "group": "stress",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": {
+              "merge": "xor",
+              "left": 1,
+              "right": 2
+            },
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 1
+          },
+          {
+            "source": 1,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          2
+        ],
+        "external": null,
+        "stress": {
+          "name": "period-7-shared",
+          "outside_candidate_syntax": true,
+          "merge": {
+            "kind": "xor",
+            "left": 1,
+            "right": 2
+          }
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "ordinary feedback pressure case with a two-input merge",
+      "expected": {
+        "candidate_syntax_covered": false,
+        "ordinary_explanation_within_grammar": null,
+        "boundary": "outside grammar"
+      }
+    },
+    {
+      "id": "stress/period-15-shared/fifo",
+      "group": "stress",
+      "world": {
+        "law": [
+          0,
+          1
+        ],
+        "clock_phase": 0,
+        "components": [
+          {
+            "source": {
+              "merge": "xor",
+              "left": 2,
+              "right": 3
+            },
+            "initial": 0
+          },
+          {
+            "source": 0,
+            "initial": 0
+          },
+          {
+            "source": 1,
+            "initial": 1
+          },
+          {
+            "source": 2,
+            "initial": 0
+          }
+        ],
+        "ports": [
+          "k",
+          0,
+          3
+        ],
+        "external": null,
+        "stress": {
+          "name": "period-15-shared",
+          "outside_candidate_syntax": true,
+          "merge": {
+            "kind": "xor",
+            "left": 2,
+            "right": 3
+          }
+        }
+      },
+      "budget": 12,
+      "schedule": "fifo",
+      "description": "ordinary feedback pressure case with a two-input merge",
+      "expected": {
+        "candidate_syntax_covered": false,
+        "ordinary_explanation_within_grammar": null,
+        "boundary": "outside grammar"
+      }
+    }
+  ]
+}

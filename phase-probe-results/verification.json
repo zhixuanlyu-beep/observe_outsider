@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "worlds_replayed": 62,
+  "active_worlds_decoded": 54,
+  "counterexample_pairs": [
+    [
+      "passive/absent",
+      "passive/action"
+    ],
+    [
+      "miss-phase/absent",
+      "miss-phase/action"
+    ],
+    [
+      "small-fibre/left",
+      "small-fibre/right"
+    ],
+    [
+      "double/0/5",
+      "endogenous-mimic"
+    ],
+    [
+      "quadratic-limit/left",
+      "quadratic-limit/right"
+    ]
+  ],
+  "native_word_single_errors_checked": 12,
+  "counter_probe_cells": 2043,
+  "tape_probe_cells": 1119,
+  "sparse_patterns_decoded": 1464,
+  "context_projection_checks": 1157,
+  "calibration_monomials_checked": 69,
+  "readings_sha256": "1416ac8b97da9281b617d44e2b7311aeed3bd6b8f6d630de66ed524b9f040698"
+}

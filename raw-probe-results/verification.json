@@ -1,0 +1,307 @@
+{
+  "status": "passed",
+  "worlds_replayed": 10,
+  "games": [
+    {
+      "phases": 1,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 1
+    },
+    {
+      "phases": 1,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 3
+    },
+    {
+      "phases": 1,
+      "error_cap": 2,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 5
+    },
+    {
+      "phases": 2,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 2
+    },
+    {
+      "phases": 2,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 5
+    },
+    {
+      "phases": 2,
+      "error_cap": 2,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 8
+    },
+    {
+      "phases": 3,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 3
+    },
+    {
+      "phases": 3,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 7
+    },
+    {
+      "phases": 3,
+      "error_cap": 2,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 11
+    },
+    {
+      "phases": 4,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 4
+    },
+    {
+      "phases": 4,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 9
+    },
+    {
+      "phases": 4,
+      "error_cap": 2,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 14
+    },
+    {
+      "phases": 5,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 5
+    },
+    {
+      "phases": 5,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 11
+    },
+    {
+      "phases": 5,
+      "error_cap": 2,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 17
+    },
+    {
+      "phases": 6,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 6
+    },
+    {
+      "phases": 6,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 13
+    },
+    {
+      "phases": 6,
+      "error_cap": 2,
+      "erasure_cap": 0,
+      "unknown_constant": false,
+      "queries": 20
+    },
+    {
+      "phases": 3,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": true,
+      "queries": 3
+    },
+    {
+      "phases": 3,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": true,
+      "queries": 7
+    },
+    {
+      "phases": 4,
+      "error_cap": 0,
+      "erasure_cap": 0,
+      "unknown_constant": true,
+      "queries": 4
+    },
+    {
+      "phases": 4,
+      "error_cap": 1,
+      "erasure_cap": 0,
+      "unknown_constant": true,
+      "queries": 9
+    },
+    {
+      "phases": 1,
+      "error_cap": 0,
+      "erasure_cap": 1,
+      "unknown_constant": false,
+      "queries": 2
+    },
+    {
+      "phases": 1,
+      "error_cap": 0,
+      "erasure_cap": 2,
+      "unknown_constant": false,
+      "queries": 3
+    },
+    {
+      "phases": 1,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "unknown_constant": false,
+      "queries": 4
+    },
+    {
+      "phases": 1,
+      "error_cap": 1,
+      "erasure_cap": 2,
+      "unknown_constant": false,
+      "queries": 5
+    },
+    {
+      "phases": 2,
+      "error_cap": 0,
+      "erasure_cap": 1,
+      "unknown_constant": false,
+      "queries": 3
+    },
+    {
+      "phases": 2,
+      "error_cap": 0,
+      "erasure_cap": 2,
+      "unknown_constant": false,
+      "queries": 4
+    },
+    {
+      "phases": 2,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "unknown_constant": false,
+      "queries": 6
+    },
+    {
+      "phases": 2,
+      "error_cap": 1,
+      "erasure_cap": 2,
+      "unknown_constant": false,
+      "queries": 7
+    },
+    {
+      "phases": 4,
+      "error_cap": 0,
+      "erasure_cap": 1,
+      "unknown_constant": false,
+      "queries": 5
+    },
+    {
+      "phases": 4,
+      "error_cap": 0,
+      "erasure_cap": 2,
+      "unknown_constant": false,
+      "queries": 6
+    },
+    {
+      "phases": 4,
+      "error_cap": 1,
+      "erasure_cap": 1,
+      "unknown_constant": false,
+      "queries": 10
+    },
+    {
+      "phases": 4,
+      "error_cap": 1,
+      "erasure_cap": 2,
+      "unknown_constant": false,
+      "queries": 11
+    }
+  ],
+  "native_resources": {
+    "zero-error": {
+      "clamp_samples": 8,
+      "elapsed_slots": 8,
+      "observed_errors": 0,
+      "observed_erasures": 0
+    },
+    "one-error/adaptive": {
+      "clamp_samples": 17,
+      "elapsed_slots": 24,
+      "observed_errors": 1,
+      "observed_erasures": 0
+    },
+    "one-error/fixed": {
+      "clamp_samples": 24,
+      "elapsed_slots": 24,
+      "observed_errors": 1,
+      "observed_erasures": 0
+    },
+    "two-errors/adaptive": {
+      "clamp_samples": 26,
+      "elapsed_slots": 40,
+      "observed_errors": 2,
+      "observed_erasures": 0
+    },
+    "two-errors/fixed": {
+      "clamp_samples": 40,
+      "elapsed_slots": 40,
+      "observed_errors": 2,
+      "observed_erasures": 0
+    },
+    "two-errors/early": {
+      "clamp_samples": 26,
+      "elapsed_slots": 28,
+      "observed_errors": 2,
+      "observed_erasures": 0
+    },
+    "two-errors/unused-budget": {
+      "clamp_samples": 25,
+      "elapsed_slots": 26,
+      "observed_errors": 1,
+      "observed_erasures": 0
+    },
+    "mixed-errors/adaptive": {
+      "clamp_samples": 19,
+      "elapsed_slots": 40,
+      "observed_errors": 1,
+      "observed_erasures": 2
+    },
+    "mixed-errors/fixed": {
+      "clamp_samples": 40,
+      "elapsed_slots": 40,
+      "observed_errors": 1,
+      "observed_erasures": 2
+    },
+    "erasures-only": {
+      "clamp_samples": 10,
+      "elapsed_slots": 24,
+      "observed_errors": 0,
+      "observed_erasures": 2
+    }
+  },
+  "readings_sha256": "9812cae8eb4d6b7a6e797fbbb1a7fa1da9371acec277fc1ee4e0644d016514f7"
+}

@@ -1,0 +1,5183 @@
+{
+  "format": "observe-outsider-environment-matrix-v1",
+  "expansion_matrix_sha256": "0190c7bfa9d76fb71b23bd0238d7ac585062f248ea265a1def7fd81b90075e4c",
+  "budgets": [
+    4,
+    8,
+    12
+  ],
+  "schedules": [
+    "fifo",
+    "lifo",
+    "seeded17"
+  ],
+  "seed": 17,
+  "interference": {
+    "initial_clock_phase": 1,
+    "ordinary_components": 2,
+    "clock_period": 2,
+    "coupled_slots": "One public phase, equal to the trigger value in this matrix. Transient cases use frames 1-8."
+  },
+  "cases": [
+    {
+      "id": "law-00-k0-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-00-k0-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-00-k0-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-00-k0-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-00-k0-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-00-k0-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-00-k0-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-00-k0-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-00-k0-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-00-k0-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-00-k0-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-00-k0-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-00-k0-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-00-k0-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-00-k0-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-00-k0-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-00-k0-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-00-k0-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-00-k0-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-00-k0-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-00-k0-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-00-k0-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-00-k0-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-00-k0-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-00-k0-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-00-k0-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-00-k0-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-00-k0-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-00-k0-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-00-k0-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-00-k0-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-00-k0-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-00-k0-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-00-k0-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-00-k0-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-00-k0-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k0-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-00-k0-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-00-k1-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-00-k1-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-00-k1-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-00-k1-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-00-k1-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-00-k1-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-00-k1-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-00-k1-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-00-k1-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-00-k1-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-00-k1-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-00-k1-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-00-k1-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-00-k1-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-00-k1-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-00-k1-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-00-k1-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-00-k1-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-00-k1-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-00-k1-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-00-k1-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-00-k1-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-00-k1-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-00-k1-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-00-k1-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-00-k1-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-00-k1-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-00-k1-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-00-k1-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-00-k1-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-00-k1-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-00-k1-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-00-k1-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-00-k1-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-00-k1-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-00-k1-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-00-k1-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-01-k0-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-01-k0-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-01-k0-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-01-k0-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-01-k0-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-01-k0-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-01-k0-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-01-k0-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-01-k0-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-01-k0-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-01-k0-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-01-k0-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-01-k0-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-01-k0-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-01-k0-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-01-k0-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-01-k0-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-01-k0-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-01-k0-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-01-k0-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-01-k0-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-01-k0-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-01-k0-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-01-k0-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-01-k0-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-01-k0-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-01-k0-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-01-k0-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-01-k0-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-01-k0-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-01-k0-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-01-k0-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-01-k0-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-01-k0-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-01-k0-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-01-k0-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-01-k1-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-01-k1-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-01-k1-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-01-k1-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-01-k1-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-01-k1-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-01-k1-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-01-k1-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-01-k1-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-01-k1-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-01-k1-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-01-k1-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-01-k1-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-01-k1-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-01-k1-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-01-k1-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-01-k1-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-01-k1-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-01-k1-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-01-k1-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-01-k1-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-01-k1-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-01-k1-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-01-k1-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-01-k1-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-01-k1-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-01-k1-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-01-k1-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-01-k1-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-01-k1-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-01-k1-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-01-k1-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-01-k1-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-01-k1-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-01-k1-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-01-k1-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-10-k0-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-10-k0-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-10-k0-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-10-k0-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-10-k0-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-10-k0-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-10-k0-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-10-k0-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-10-k0-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-10-k0-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-10-k0-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-10-k0-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-10-k0-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-10-k0-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-10-k0-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-10-k0-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-10-k0-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-10-k0-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-10-k0-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-10-k0-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-10-k0-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-10-k0-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-10-k0-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-10-k0-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-10-k0-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-10-k0-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-10-k0-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-10-k0-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-10-k0-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-10-k0-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-10-k0-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-10-k0-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-10-k0-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-10-k0-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-10-k0-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-10-k0-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-10-k1-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-10-k1-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-10-k1-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-10-k1-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-10-k1-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-10-k1-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-10-k1-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-10-k1-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-10-k1-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-10-k1-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-10-k1-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-10-k1-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-10-k1-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-10-k1-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-10-k1-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-10-k1-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-10-k1-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-10-k1-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-10-k1-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-10-k1-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-10-k1-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-10-k1-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-10-k1-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-10-k1-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-10-k1-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-10-k1-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-10-k1-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-10-k1-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-10-k1-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-10-k1-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-10-k1-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-10-k1-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-10-k1-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-10-k1-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-10-k1-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-10-k1-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-11-k0-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-11-k0-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-11-k0-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-11-k0-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-11-k0-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-11-k0-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-11-k0-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-11-k0-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-11-k0-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-11-k0-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-11-k0-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-11-k0-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-11-k0-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-11-k0-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-11-k0-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-11-k0-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-11-k0-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-11-k0-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-11-k0-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-11-k0-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-11-k0-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-11-k0-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-11-k0-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-11-k0-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-11-k0-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-11-k0-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-11-k0-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-11-k0-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-11-k0-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-11-k0-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-11-k0-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-11-k0-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-11-k0-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-11-k0-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-11-k0-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k0-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-11-k0-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/4/fifo/detached",
+      "base_case": "law-11-k1-p0-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/4/fifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/4/fifo/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/4/fifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/4/lifo/detached",
+      "base_case": "law-11-k1-p0-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/4/lifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/4/lifo/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/4/lifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/4/seeded17/detached",
+      "base_case": "law-11-k1-p0-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/4/seeded17/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/4/seeded17/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/8/fifo/detached",
+      "base_case": "law-11-k1-p0-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/8/fifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/8/fifo/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/8/fifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/8/lifo/detached",
+      "base_case": "law-11-k1-p0-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/8/lifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/8/lifo/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/8/lifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/8/seeded17/detached",
+      "base_case": "law-11-k1-p0-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/8/seeded17/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/8/seeded17/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/12/fifo/detached",
+      "base_case": "law-11-k1-p0-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/12/fifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/12/fifo/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/12/fifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/12/lifo/detached",
+      "base_case": "law-11-k1-p0-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/12/lifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/12/lifo/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/12/lifo/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/12/seeded17/detached",
+      "base_case": "law-11-k1-p0-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-external/12/seeded17/coupled",
+      "base_case": "law-11-k1-p0-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/12/seeded17/detached",
+      "base_case": "law-11-k1-p0-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p0-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-11-k1-p0-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/4/fifo/detached",
+      "base_case": "law-11-k1-p1-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/4/fifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/4/fifo/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/4/fifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/4/lifo/detached",
+      "base_case": "law-11-k1-p1-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/4/lifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/4/lifo/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/4/lifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/4/seeded17/detached",
+      "base_case": "law-11-k1-p1-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/4/seeded17/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/4/seeded17/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/8/fifo/detached",
+      "base_case": "law-11-k1-p1-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/8/fifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/8/fifo/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/8/fifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/8/lifo/detached",
+      "base_case": "law-11-k1-p1-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/8/lifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/8/lifo/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/8/lifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/8/seeded17/detached",
+      "base_case": "law-11-k1-p1-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/8/seeded17/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/8/seeded17/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/12/fifo/detached",
+      "base_case": "law-11-k1-p1-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/12/fifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/12/fifo/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/12/fifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/12/lifo/detached",
+      "base_case": "law-11-k1-p1-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/12/lifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/12/lifo/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/12/lifo/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/12/seeded17/detached",
+      "base_case": "law-11-k1-p1-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-external/12/seeded17/coupled",
+      "base_case": "law-11-k1-p1-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/12/seeded17/detached",
+      "base_case": "law-11-k1-p1-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p1-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-11-k1-p1-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/4/fifo/detached",
+      "base_case": "law-11-k1-p2-persistent-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/4/fifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/4/fifo/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/4/fifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/4/lifo/detached",
+      "base_case": "law-11-k1-p2-persistent-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/4/lifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/4/lifo/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/4/lifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/4/seeded17/detached",
+      "base_case": "law-11-k1-p2-persistent-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/4/seeded17/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/4/seeded17/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/4/seeded17/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/8/fifo/detached",
+      "base_case": "law-11-k1-p2-persistent-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/8/fifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/8/fifo/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/8/fifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/8/lifo/detached",
+      "base_case": "law-11-k1-p2-persistent-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/8/lifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/8/lifo/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/8/lifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/8/seeded17/detached",
+      "base_case": "law-11-k1-p2-persistent-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/8/seeded17/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/8/seeded17/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/8/seeded17/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/12/fifo/detached",
+      "base_case": "law-11-k1-p2-persistent-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/12/fifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/12/fifo/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/12/fifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/12/lifo/detached",
+      "base_case": "law-11-k1-p2-persistent-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/12/lifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/12/lifo/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/12/lifo/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/12/seeded17/detached",
+      "base_case": "law-11-k1-p2-persistent-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-external/12/seeded17/coupled",
+      "base_case": "law-11-k1-p2-persistent-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/12/seeded17/detached",
+      "base_case": "law-11-k1-p2-persistent-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-11-k1-p2-persistent-topology/12/seeded17/coupled",
+      "base_case": "law-11-k1-p2-persistent-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/4/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/4/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/4/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/4/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/4/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/4/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/4/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/4/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/4/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/4/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/4/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/4/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/8/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/8/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/8/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/8/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-rewired/8/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-rewired/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-rewired/8/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-rewired/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/8/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/8/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/8/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/8/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-rewired/8/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-rewired/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-rewired/8/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-rewired/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/8/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/8/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/8/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/8/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-rewired/8/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-rewired/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-rewired/8/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-rewired/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/12/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/12/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/12/fifo/detached",
+      "base_case": "law-01-k0-p0-transient-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/12/fifo/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/12/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/12/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/12/lifo/detached",
+      "base_case": "law-01-k0-p0-transient-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/12/lifo/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/12/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-external/12/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/12/seeded17/detached",
+      "base_case": "law-01-k0-p0-transient-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k0-p0-transient-topology/12/seeded17/coupled",
+      "base_case": "law-01-k0-p0-transient-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/4/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/4/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/4/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/4/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/4/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/4/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/4/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/4/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/4/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/4/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/4/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/4/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/8/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/8/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/8/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/8/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-rewired/8/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-rewired/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-rewired/8/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-rewired/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/8/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/8/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/8/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/8/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-rewired/8/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-rewired/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-rewired/8/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-rewired/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/8/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/8/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/8/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/8/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-rewired/8/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-rewired/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-rewired/8/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-rewired/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/12/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/12/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/12/fifo/detached",
+      "base_case": "law-01-k1-p0-transient-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/12/fifo/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/12/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/12/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/12/lifo/detached",
+      "base_case": "law-01-k1-p0-transient-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/12/lifo/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/12/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-external/12/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/12/seeded17/detached",
+      "base_case": "law-01-k1-p0-transient-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-01-k1-p0-transient-topology/12/seeded17/coupled",
+      "base_case": "law-01-k1-p0-transient-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/4/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/4/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/4/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/4/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/4/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/4/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/4/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/4/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/4/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/4/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/4/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/4/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/8/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/8/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/8/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/8/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-rewired/8/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-rewired/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-rewired/8/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-rewired/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/8/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/8/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/8/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/8/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-rewired/8/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-rewired/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-rewired/8/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-rewired/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/8/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/8/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/8/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/8/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-rewired/8/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-rewired/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-rewired/8/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-rewired/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/12/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/12/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/12/fifo/detached",
+      "base_case": "law-10-k0-p0-transient-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/12/fifo/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/12/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/12/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/12/lifo/detached",
+      "base_case": "law-10-k0-p0-transient-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/12/lifo/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/12/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-external/12/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/12/seeded17/detached",
+      "base_case": "law-10-k0-p0-transient-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k0-p0-transient-topology/12/seeded17/coupled",
+      "base_case": "law-10-k0-p0-transient-topology/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/4/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-external/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/4/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-external/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/4/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-topology/4/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/4/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/4/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/4/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-external/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/4/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-external/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/4/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-topology/4/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/4/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/4/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/4/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-external/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/4/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-external/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/4/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-topology/4/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/4/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/4/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/8/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-external/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/8/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-external/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/8/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-topology/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/8/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-rewired/8/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-rewired/8/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-rewired/8/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-rewired/8/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/8/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-external/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/8/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-external/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/8/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-topology/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/8/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-rewired/8/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-rewired/8/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-rewired/8/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-rewired/8/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/8/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-external/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/8/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-external/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/8/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-topology/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/8/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-rewired/8/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-rewired/8/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-rewired/8/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-rewired/8/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/12/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-external/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/12/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-external/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/12/fifo/detached",
+      "base_case": "law-10-k1-p0-transient-topology/12/fifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/12/fifo/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/12/fifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/12/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-external/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/12/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-external/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/12/lifo/detached",
+      "base_case": "law-10-k1-p0-transient-topology/12/lifo",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/12/lifo/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/12/lifo",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/12/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-external/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-external/12/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-external/12/seeded17",
+      "interference": "coupled"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/12/seeded17/detached",
+      "base_case": "law-10-k1-p0-transient-topology/12/seeded17",
+      "interference": "detached"
+    },
+    {
+      "id": "law-10-k1-p0-transient-topology/12/seeded17/coupled",
+      "base_case": "law-10-k1-p0-transient-topology/12/seeded17",
+      "interference": "coupled"
+    }
+  ]
+}

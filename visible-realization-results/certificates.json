@@ -1,0 +1,220 @@
+[
+  {
+    "id": "near-tap",
+    "period": 16,
+    "frames": 31,
+    "visible_phases": [
+      2
+    ],
+    "receipt_phases": [
+      3
+    ],
+    "witness": {
+      "state_bits": 1,
+      "rank_increments": [
+        1,
+        0
+      ],
+      "relations": [
+        {
+          "depth": 0,
+          "mask": 8
+        },
+        {
+          "depth": 0,
+          "mask": 16
+        },
+        {
+          "depth": 1,
+          "mask": 129
+        }
+      ]
+    },
+    "sizes": {
+      "world_initial_cells": 2038,
+      "world_cells_by_use": {
+        "clock": 243,
+        "initial_state": 3,
+        "updates": 240,
+        "receipt_logic": 747,
+        "merge_logic": 0,
+        "external_entity": 0,
+        "external_entry": 0,
+        "fanout_and_discard": 123,
+        "readout": 496,
+        "visible_input": 186
+      },
+      "state_bits": 1
+    }
+  },
+  {
+    "id": "far-tap",
+    "period": 16,
+    "frames": 31,
+    "visible_phases": [
+      4
+    ],
+    "receipt_phases": [
+      3
+    ],
+    "witness": {
+      "state_bits": 14,
+      "rank_increments": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "relations": [
+        {
+          "depth": 0,
+          "mask": 8
+        },
+        {
+          "depth": 0,
+          "mask": 16
+        },
+        {
+          "depth": 14,
+          "mask": 4874700885542859575431
+        }
+      ]
+    },
+    "sizes": {
+      "world_initial_cells": 10550,
+      "world_cells_by_use": {
+        "clock": 243,
+        "initial_state": 42,
+        "updates": 3360,
+        "receipt_logic": 747,
+        "merge_logic": 4500,
+        "external_entity": 0,
+        "external_entry": 0,
+        "fanout_and_discard": 976,
+        "readout": 496,
+        "visible_input": 186
+      },
+      "state_bits": 14
+    }
+  },
+  {
+    "id": "largest-gap-tap",
+    "period": 16,
+    "frames": 31,
+    "visible_phases": [
+      13
+    ],
+    "receipt_phases": [
+      1,
+      5,
+      13
+    ],
+    "witness": {
+      "state_bits": 8,
+      "rank_increments": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "relations": [
+        {
+          "depth": 0,
+          "mask": 17
+        },
+        {
+          "depth": 4,
+          "mask": 4194305
+        },
+        {
+          "depth": 4,
+          "mask": 8388612
+        }
+      ]
+    },
+    "sizes": {
+      "world_initial_cells": 3744,
+      "world_cells_by_use": {
+        "clock": 243,
+        "initial_state": 24,
+        "updates": 1920,
+        "receipt_logic": 747,
+        "merge_logic": 0,
+        "external_entity": 0,
+        "external_entry": 0,
+        "fanout_and_discard": 128,
+        "readout": 496,
+        "visible_input": 186
+      },
+      "state_bits": 8
+    }
+  },
+  {
+    "id": "shorter-gap-tap",
+    "period": 16,
+    "frames": 31,
+    "visible_phases": [
+      1
+    ],
+    "receipt_phases": [
+      1,
+      5,
+      13
+    ],
+    "witness": {
+      "state_bits": 11,
+      "rank_increments": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "relations": [
+        {
+          "depth": 0,
+          "mask": 5
+        },
+        {
+          "depth": 4,
+          "mask": 8388609
+        },
+        {
+          "depth": 7,
+          "mask": 567490176827
+        }
+      ]
+    },
+    "sizes": {
+      "world_initial_cells": 9816,
+      "world_cells_by_use": {
+        "clock": 243,
+        "initial_state": 33,
+        "updates": 2640,
+        "receipt_logic": 747,
+        "merge_logic": 4500,
+        "external_entity": 0,
+        "external_entry": 0,
+        "fanout_and_discard": 971,
+        "readout": 496,
+        "visible_input": 186
+      },
+      "state_bits": 11
+    }
+  }
+]

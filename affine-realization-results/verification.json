@@ -1,0 +1,728 @@
+{
+  "status": "passed",
+  "native_worlds_replayed": 10,
+  "certificates_checked": 15,
+  "two_channel_words_checked": 4096,
+  "exhaustive": {
+    "scalar_words_checked": 256,
+    "frames_per_word": 8,
+    "realizable_with_at_most_two_states": 44,
+    "noise_distances": [
+      {
+        "state_bits": 0,
+        "frames": 1,
+        "distance": 0
+      },
+      {
+        "state_bits": 0,
+        "frames": 2,
+        "distance": 0
+      },
+      {
+        "state_bits": 0,
+        "frames": 3,
+        "distance": 0
+      },
+      {
+        "state_bits": 0,
+        "frames": 4,
+        "distance": 1
+      },
+      {
+        "state_bits": 0,
+        "frames": 5,
+        "distance": 1
+      },
+      {
+        "state_bits": 0,
+        "frames": 6,
+        "distance": 1
+      },
+      {
+        "state_bits": 0,
+        "frames": 7,
+        "distance": 1
+      },
+      {
+        "state_bits": 0,
+        "frames": 8,
+        "distance": 2
+      },
+      {
+        "state_bits": 0,
+        "frames": 9,
+        "distance": 2
+      },
+      {
+        "state_bits": 0,
+        "frames": 10,
+        "distance": 2
+      },
+      {
+        "state_bits": 0,
+        "frames": 11,
+        "distance": 2
+      },
+      {
+        "state_bits": 0,
+        "frames": 12,
+        "distance": 3
+      },
+      {
+        "state_bits": 0,
+        "frames": 13,
+        "distance": 3
+      },
+      {
+        "state_bits": 0,
+        "frames": 14,
+        "distance": 3
+      },
+      {
+        "state_bits": 0,
+        "frames": 15,
+        "distance": 3
+      },
+      {
+        "state_bits": 0,
+        "frames": 16,
+        "distance": 4
+      },
+      {
+        "state_bits": 1,
+        "frames": 1,
+        "distance": 0
+      },
+      {
+        "state_bits": 1,
+        "frames": 2,
+        "distance": 0
+      },
+      {
+        "state_bits": 1,
+        "frames": 3,
+        "distance": 0
+      },
+      {
+        "state_bits": 1,
+        "frames": 4,
+        "distance": 1
+      },
+      {
+        "state_bits": 1,
+        "frames": 5,
+        "distance": 1
+      },
+      {
+        "state_bits": 1,
+        "frames": 6,
+        "distance": 1
+      },
+      {
+        "state_bits": 1,
+        "frames": 7,
+        "distance": 1
+      },
+      {
+        "state_bits": 1,
+        "frames": 8,
+        "distance": 2
+      },
+      {
+        "state_bits": 1,
+        "frames": 9,
+        "distance": 2
+      },
+      {
+        "state_bits": 1,
+        "frames": 10,
+        "distance": 2
+      },
+      {
+        "state_bits": 1,
+        "frames": 11,
+        "distance": 2
+      },
+      {
+        "state_bits": 1,
+        "frames": 12,
+        "distance": 3
+      },
+      {
+        "state_bits": 1,
+        "frames": 13,
+        "distance": 3
+      },
+      {
+        "state_bits": 1,
+        "frames": 14,
+        "distance": 3
+      },
+      {
+        "state_bits": 1,
+        "frames": 15,
+        "distance": 3
+      },
+      {
+        "state_bits": 1,
+        "frames": 16,
+        "distance": 4
+      }
+    ]
+  },
+  "cyclic_clock_histories_checked": 148,
+  "period_profiles": [
+    {
+      "period": 3,
+      "orders_from_frame_one": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "period": 4,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "period": 5,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "period": 6,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "period": 7,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "period": 8,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "period": 9,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "period": 10,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "period": 11,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "period": 12,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "period": 13,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "period": 14,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "period": 15,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "period": 16,
+      "orders_from_frame_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ]
+    }
+  ],
+  "joint_counterexample": {
+    "receipts": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "scalar_orders": [
+      1,
+      1
+    ],
+    "joint_certificate": {
+      "state_bits": 2,
+      "recurrence": 2,
+      "lower_obstruction": [
+        0,
+        1
+      ],
+      "output_masks": [
+        3,
+        1
+      ],
+      "constant_output": [
+        0,
+        0
+      ],
+      "clock_output": [
+        0,
+        0
+      ]
+    }
+  },
+  "projected_clock_counterexample": {
+    "visible": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "receipts": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "full_clock_state_bits": 0,
+    "projected_clock_state_bits": 1
+  },
+  "certificates_sha256": "d9611401c8f4dd928de11dc5db665855eca7c8ad004c4ddcc0f00d0b8b7fff6c"
+}
