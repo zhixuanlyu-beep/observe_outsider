@@ -31,3 +31,5 @@
 [主线实验与复现命令](experiments/README.md) · [复现指南](docs/README.md) · [延伸研究归档：实现成本、噪声与校准漂移](experiments/archive/README.md)
 
 [新试验：去掉入口数量、共享规律和端口身份假设后，还能排除什么？](assumption_audit/README.md)
+
+[继续去掉统一时钟：只凭各端口的本地记录，还能看出什么？](assumption_audit/LOCAL.md)

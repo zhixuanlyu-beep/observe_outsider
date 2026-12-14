@@ -1,0 +1,88 @@
+{
+  "observations_sha256": "6809e49edd59b5bc4eb046d5853dd120dc8510c98144b3644817f0edad9aafb8",
+  "scores_sha256": "1a3c826a012955b8febfd6d5a337dba0ff2e2ef0ab07c46d05699aae4fe0c669",
+  "port_events": 2592,
+  "columns": [
+    "paired",
+    "unpaired",
+    "hidden-k",
+    "pooled",
+    "legacy_frame_anonymous"
+  ],
+  "all": {
+    "windows": 108,
+    "incompatible": [
+      20,
+      11,
+      0,
+      0,
+      18
+    ],
+    "sum_minimum_net_exceptions": [
+      37,
+      19,
+      0,
+      0,
+      30
+    ]
+  },
+  "distinct_local_views": {
+    "paired": 102,
+    "unpaired": 97,
+    "hidden-k": 92,
+    "pooled": 98
+  },
+  "by_original_window": {
+    "4": {
+      "windows": 36,
+      "incompatible": [
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "sum_minimum_net_exceptions": [
+        3,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "8": {
+      "windows": 36,
+      "incompatible": [
+        8,
+        4,
+        0,
+        0,
+        7
+      ],
+      "sum_minimum_net_exceptions": [
+        15,
+        7,
+        0,
+        0,
+        12
+      ]
+    },
+    "12": {
+      "windows": 36,
+      "incompatible": [
+        10,
+        7,
+        0,
+        0,
+        9
+      ],
+      "sum_minimum_net_exceptions": [
+        19,
+        12,
+        0,
+        0,
+        16
+      ]
+    }
+  }
+}
