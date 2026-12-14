@@ -1,5 +1,5 @@
 {
-  "title": "主动干预与校准漂移",
+  "title": "主动干预",
   "studies": {
     "phase-probe": {
       "title": "可信切点下的相位干预",
@@ -9,24 +9,6 @@
       "run": ["run_phase_probe"],
       "verify": "run_phase_probe --verify",
       "result": "phase-probe-results/readings.json"
-    },
-    "raw-probe": {
-      "title": "原始读数上的翻转与擦除",
-      "report": "PHASE-INTERVENTION-PAPER.md",
-      "inputs": [],
-      "sources": ["phase_probe", "test_ordered_clock"],
-      "run": ["run_raw_probe"],
-      "verify": "run_raw_probe --verify",
-      "result": "raw-probe-results/readings.json"
-    },
-    "drift-probe": {
-      "title": "逐周期漂移的校准",
-      "report": "PHASE-INTERVENTION-PAPER.md",
-      "inputs": [],
-      "sources": ["drift_probe"],
-      "run": ["run_drift_probe"],
-      "verify": "run_drift_probe --verify",
-      "result": "drift-probe-results/readings.json"
     }
   }
 }

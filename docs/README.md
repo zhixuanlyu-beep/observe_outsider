@@ -1,50 +1,33 @@
-# 目录结构与复现指南
+# 怎样复现一项实验
 
-[首页](../README.md) · [按问题浏览实验](../experiments/README.md) · [独立复现包](../REPRODUCE-AFFINE.md)
+[原始问题](../README.md) · [主线实验](../experiments/README.md) · [延伸研究归档](../experiments/archive/README.md)
 
-## 先选问题，再找文件
-
-在仓库根目录使用 Python 3.10 或以上版本。实验和目录查询都只需要标准库。
+在仓库根目录使用 Python 3.10 或以上版本。实验和索引只需要标准库。
 
 ```sh
-python -m experiments
-python -m experiments scale-followup
+python -m experiments                 # 查看主线
+python -m experiments --archived      # 查看归档
+python -m experiments phase-probe     # 查看一项研究的文件和复现命令
 ```
 
-第一条按主题列出编号；第二条打印该实验的报告、主要源码、输入、归档和复现命令，不启动计算。每项的模块列表是阅读入口，不是全部导入依赖。
+查询不运行实验。复制最后一条命令打印的步骤，依次生成和复核。新结果写入 `.runs/<编号>/`，重复运行会覆盖该编号的本地结果。不指定 `--output` 时，生成器和部分复核器会写回发布目录。
 
-- **想读结论或核查证据**：从[实验目录](../experiments/README.md)点开报告、结果与复核记录。先读 JSON，完整轨迹才需要解压 `.jsonl.gz`。原始、扩展和环境实验分卷，分卷名以各自的 `manifest.json` 为准。
-- **想重跑实验**：复制查询输出的命令，依序生成再复核。新文件在 `.runs/<编号>/`，不会加入 Git；再次运行会覆盖该编号的本地结果。不指定 `--output` 时，生成器和部分复核器会写回发布目录。
-- **想读底层机制**：[IC 规约内核](../ic_kernel.py) · [观察者](../observer.py) · [轨迹写入](../archive.py) · [独立逐端口重放](../literal_replay.py) · [原始实验复核](../verify.py)。
-
-三个容易混淆的路径：
-
-1. `environment` 同时读取[扩展矩阵](../expanded-experiment-matrix.json)和[环境矩阵](../environment-experiment-matrix.json)，无需先重新生成扩展轨迹。
-2. `scale-followup` 默认使用已发布的 [scale-results/](../scale-results/) 作为基线。若要比较自己的基线，先跑 `scale`，再给复查的生成和复核命令**都**附加 `--baseline .runs/scale`。
-3. `switch-probe` 和 `multi-switch` 共用 [switch-probe-results/](../switch-probe-results/)。后者的 `--output` 是文件名，不能写成目录。示例：
+只想核对主动干预反例，可直接读取已发布的 62 条轨迹，不必重新生成：
 
 ```sh
-python -m run_multi_switch --output .runs/multi-switch/walk-audit.json
-python -m run_multi_switch --verify --output .runs/multi-switch/walk-audit.json
+python -m run_phase_probe --verify
 ```
 
-## 文件放在哪里
+## 读代码与数据
 
-| 位置 | 用途 |
-| --- | --- |
-| [experiments/](../experiments/) | 按主题维护 JSON 清单，生成可点击目录；不复制模型、报告或数据。 |
-| 仓库根目录 | 已发布的 `python -m` 模块、论文、报告、冻结矩阵和独立复现 ZIP。源码以相邻路径定位输入，打包脚本按顶层模块名收集依赖，因此保留这些公开路径。 |
-| [results/](../results/) 和各 `*-results/` | 已发布的轨迹、判定、证书和复核结果；不是临时工作目录。 |
-| [tests/](../tests/) | 目录一致性与跨实验测试。原论文和 ZIP 引用的测试仍可通过顶层模块名运行。 |
-| [tools/](../tools/) | 不参与实验的独立辅助脚本。`search.py` 读取工作目录中自备的 `g.html`，依赖 `beautifulsoup4` 与 `lxml`。 |
+观察者在网内构造和核验预测，沿用 [M21 的原生观察方法](https://github.com/zhixuanlyu-beep/local-native-computing/blob/692d62541b53cffffb7a9bf4b3d6b0b2967a8abc/docs/M21_INTERNAL_OBSERVER.md)与[从实际回执形成模型](https://github.com/zhixuanlyu-beep/Local-Self-Modeling/blob/14b7cd3ef1c36f464f0f18bea7911bb33e30dbd9/docs/FRAMEWORK_NATIVE_FORMATION.md)的思路。离线分析则沿用 [LSM 的被动辨识](https://github.com/zhixuanlyu-beep/Local-Self-Modeling/blob/14b7cd3ef1c36f464f0f18bea7911bb33e30dbd9/docs/TASK_PASSIVE.md)，筛选相同历史下仍然成立的解释。
 
-## 维护与检查
+- [规约内核](../ic_kernel.py) → [观察者](../observer.py) → [轨迹写入](../archive.py) → [独立逐端口重放](../literal_replay.py)。原始、扩展和环境实验分卷，文件名见结果目录的 `manifest.json`。
+- `environment` 同时读取[扩展矩阵](../expanded-experiment-matrix.json)和[环境矩阵](../environment-experiment-matrix.json)，不必先重跑扩展实验。
+- `scale-followup` 默认读取已发布的 [scale-results/](../scale-results/)。若要用自己重跑的基线，给生成和复核命令都附加 `--baseline .runs/scale`。
+- `switch-probe` 和 `multi-switch` 共用 [switch-probe-results/](../switch-probe-results/)；后者的 `--output` 是文件名，不是目录。
+- [独立复现包](../REPRODUCE-AFFINE.md)只覆盖其中列出的研究。[构建脚本](../build_affine_reproduction.py)会覆盖仓库内同名 ZIP。独立辅助工具 [tools/search.py](../tools/search.py) 不参与实验，另需 `beautifulsoup4`、`lxml` 和自备的 `g.html`。
 
-在对应主题的 JSON 清单中新增或调整实验后，运行：
+## 维护索引
 
-```sh
-python -m experiments --write-index
-python -m unittest discover
-```
-
-第一条只重新生成 [experiments/README.md](../experiments/README.md)。第二条检查目录、文件引用及算法单元测试，不替代完整的轨迹重放。独立 ZIP 只覆盖[复现说明](../REPRODUCE-AFFINE.md)列出的研究，不包含整个仓库；[构建脚本](../build_affine_reproduction.py)会覆盖仓库内同名 ZIP。
+按研究目的在 [experiments/](../experiments/) 或 [experiments/archive/](../experiments/archive/) 编辑 JSON 清单，再运行 `python -m experiments --write-index` 重建两份目录。运行 `python -m unittest discover` 检查索引和单元测试；这不代替完整轨迹重放。归档只移动清单，保留原论文链接、命令和证据路径。

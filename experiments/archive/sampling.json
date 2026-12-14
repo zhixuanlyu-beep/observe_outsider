@@ -1,0 +1,23 @@
+{
+  "title": "采样误差与校准漂移",
+  "studies": {
+    "raw-probe": {
+      "title": "原始读数上的翻转与擦除",
+      "report": "PHASE-INTERVENTION-PAPER.md",
+      "inputs": [],
+      "sources": ["phase_probe", "test_ordered_clock"],
+      "run": ["run_raw_probe"],
+      "verify": "run_raw_probe --verify",
+      "result": "raw-probe-results/readings.json"
+    },
+    "drift-probe": {
+      "title": "逐周期漂移的校准",
+      "report": "PHASE-INTERVENTION-PAPER.md",
+      "inputs": [],
+      "sources": ["drift_probe"],
+      "run": ["run_drift_probe"],
+      "verify": "run_drift_probe --verify",
+      "result": "drift-probe-results/readings.json"
+    }
+  }
+}
