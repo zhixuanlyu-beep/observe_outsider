@@ -1,0 +1,32 @@
+{
+  "title": "规模界限与对照",
+  "studies": {
+    "scale": {
+      "title": "等价类规模基线",
+      "report": "SCALE-REPORT.md",
+      "inputs": ["scale-experiment-matrix.json"],
+      "sources": ["scale_matrix", "scale_world", "scale_grammar", "scale_observer", "scale_constraints", "scale_bounds", "scale_verification_model", "test_scale_constraints"],
+      "run": ["run_scale"],
+      "verify": "verify_scale",
+      "result": "scale-results/prefixes.json"
+    },
+    "scale-followup": {
+      "title": "预算受限的规模差距复查",
+      "report": "SCALE-FOLLOWUP-REPORT.md",
+      "inputs": ["scale-experiment-matrix.json", "scale-results/"],
+      "sources": ["scale_followup", "scale_followup_observer", "scale_followup_controls"],
+      "run": ["run_scale_followup"],
+      "verify": "verify_scale_followup",
+      "result": "scale-followup-results/prefixes.json"
+    },
+    "scale-separation": {
+      "title": "延迟脉冲的规模优势",
+      "report": "SCALE-SEPARATION-REPORT.md",
+      "inputs": [],
+      "sources": ["scale_separation_world", "scale_separation_bounds"],
+      "run": ["run_scale_separation"],
+      "verify": "verify_scale_separation",
+      "result": "scale-separation-results/prefixes.json"
+    }
+  }
+}

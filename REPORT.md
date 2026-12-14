@@ -8,7 +8,7 @@
 
 同步乘积只保留能在两个世界产生相同记录的边。分析先移除无法延续到公平轨迹的调度状态。对答案不同的候选世界，若同步乘积有能无限覆盖所有公平要求的可达强连通分量，循环重放即可保持歧义。若只存在不公平的环，每条公平运行最终可辨，但可在进入公平延续前重复该环任意多次。若图无环，最长歧义前缀再加一帧就是统一期限。有限候选集保证永久歧义必由至少一对始终同轨的世界见证。[分析数据](results/identifiability.json)
 
-有限世界筛选与公平同步乘积沿用被动辨识的方法，本实验把辨识目标投影为检测、定位和外控归因。[被动辨识](../local_self_modeling/Local-Self-Modeling/docs/TASK_PASSIVE.md)
+有限世界筛选与公平同步乘积沿用被动辨识的方法，本实验把辨识目标投影为检测、定位和外控归因。[被动辨识](https://github.com/zhixuanlyu-beep/Local-Self-Modeling/blob/14b7cd3ef1c36f464f0f18bea7911bb33e30dbd9/docs/TASK_PASSIVE.md)
 
 | 观察条件 | 发现行为异常 | 定位 | 外因归属 |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@
 
 冻结矩阵包含四种规律、两个触发条件、三个入口位置和两种接口，以及八个机制对照。每组分别执行 4、8、12 帧窗口，用 FIFO、LIFO 和随机种子 17 三种归约次序。归约以整张接线图上的六种基本规则进行。独立验证器重放每个主端口相接的胞元对，并从端口结构读回帧与预测，再按照独立的时序模型核对判断、初始观察图与单入口接线。峰值活跃胞元数按每次原子归约后仍在网内的胞元总数计量，包含初始时刻。[冻结矩阵](experiment-matrix.json) · [独立验证器](verify.py)
 
-原生实现采用 M21 的主端口语义和逐对重放审计。表的形成与后续核验在连接的网内完成，沿用原生模型形成中从实际到达的回执构造可用预测的做法。[M21 原生观察者](../local_native_computing/ic-research-docs/docs/M21_INTERNAL_OBSERVER.md) · [原生模型形成](../local_self_modeling/Local-Self-Modeling/docs/FRAMEWORK_NATIVE_FORMATION.md)
+原生实现采用 M21 的主端口语义和逐对重放审计。表的形成与后续核验在连接的网内完成，沿用原生模型形成中从实际到达的回执构造可用预测的做法。[M21 原生观察者](https://github.com/zhixuanlyu-beep/local-native-computing/blob/692d62541b53cffffb7a9bf4b3d6b0b2967a8abc/docs/M21_INTERNAL_OBSERVER.md) · [原生模型形成](https://github.com/zhixuanlyu-beep/Local-Self-Modeling/blob/14b7cd3ef1c36f464f0f18bea7911bb33e30dbd9/docs/FRAMEWORK_NATIVE_FORMATION.md)
 
 ## 运行结果
 

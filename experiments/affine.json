@@ -1,0 +1,41 @@
+{
+  "title": "仿射状态与相位接入",
+  "studies": {
+    "affine-realization": {
+      "title": "已知交替时钟下的最小状态",
+      "report": "AFFINE-REALIZATION-PAPER.md",
+      "inputs": [],
+      "sources": ["affine_realization"],
+      "run": ["run_affine_realization"],
+      "verify": "run_affine_realization --verify",
+      "result": "affine-realization-results/certificates.json"
+    },
+    "visible-realization": {
+      "title": "部分时钟相位可见",
+      "report": "AFFINE-REALIZATION-PAPER.md",
+      "inputs": [],
+      "sources": ["visible_realization"],
+      "run": ["run_visible_realization"],
+      "verify": "run_visible_realization --verify",
+      "result": "visible-realization-results/certificates.json"
+    },
+    "phase-noise": {
+      "title": "相位噪声与联合距离",
+      "report": "AFFINE-REALIZATION-PAPER.md",
+      "inputs": [],
+      "sources": ["phase_noise"],
+      "run": ["run_phase_noise"],
+      "verify": "run_phase_noise --verify",
+      "result": "phase-noise-results/certificates.json"
+    },
+    "tap-design": {
+      "title": "带价格的相位接入",
+      "report": "AFFINE-REALIZATION-PAPER.md",
+      "inputs": [],
+      "sources": ["phase_tap_design"],
+      "run": ["run_tap_design"],
+      "verify": "run_tap_design --verify",
+      "result": "tap-design-results/certificates.json"
+    }
+  }
+}

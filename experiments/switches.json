@@ -1,0 +1,24 @@
+{
+  "title": "有界切换与在线判定",
+  "studies": {
+    "switch-probe": {
+      "title": "每周期一次采样的有界切换",
+      "report": "BOUNDED-SWITCH-PAPER.md",
+      "inputs": [],
+      "sources": ["switch_probe", "switch_circuit", "switch_oracle", "switch_session", "test_switch_probe"],
+      "run": ["run_switch_probe"],
+      "verify": "run_switch_probe --verify",
+      "result": "switch-probe-results/readings.json"
+    },
+    "multi-switch": {
+      "title": "多次切换与最早可判定前缀",
+      "report": "MULTI-SWITCH-PAPER.md",
+      "inputs": [],
+      "sources": ["multi_switch", "multi_switch_oracle", "walk_trees", "prefix_supports", "switch_session", "test_multi_switch", "test_prefix_supports"],
+      "run": ["run_multi_switch"],
+      "verify": "run_multi_switch --verify",
+      "result": "switch-probe-results/walk-audit.json",
+      "file_output": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "被动观察与干扰",
+  "studies": {
+    "passive": {
+      "title": "原始世界的可识别性",
+      "report": "REPORT.md",
+      "inputs": ["experiment-matrix.json"],
+      "sources": ["matrix", "world", "observer", "experiment", "analysis", "verification_model", "verify"],
+      "run": ["observe_outsider analyze", "observe_outsider run"],
+      "verify": "observe_outsider verify",
+      "result": "results/identifiability.json"
+    },
+    "expanded": {
+      "title": "小世界与扩展世界的配对",
+      "report": "EXPANDED-REPORT.md",
+      "inputs": ["expanded-experiment-matrix.json"],
+      "sources": ["expanded_matrix", "expanded_world", "expanded_graph_audit", "expanded_verification_model"],
+      "run": ["run_expanded"],
+      "verify": "verify_expanded",
+      "result": "expanded-results/manifest.json"
+    },
+    "environment": {
+      "title": "环境组件干扰",
+      "report": "ENVIRONMENT-REPORT.md",
+      "inputs": ["expanded-experiment-matrix.json", "environment-experiment-matrix.json"],
+      "sources": ["environment_matrix", "environment_world", "environment_graph_audit", "environment_identifiability"],
+      "run": ["run_environment"],
+      "verify": "verify_environment",
+      "result": "environment-results/identifiability.json"
+    }
+  }
+}
