@@ -1,8 +1,8 @@
 # 延伸研究归档
 
-[原始问题](../../README.md) · [主线实验](../README.md) · [复现指南](../../docs/README.md)
+[原始问题](../../README.md) · [主线实验](../README.md) · [复现指南](../../docs/README.md) · [归档边界与证据复用](SCOPE.md)
 
-这里保留两条支线。它们不直接判定外部入口的身份，原命令、论文和证据路径不变。
+这里保留两条支线。它们不直接判定外部入口的身份。运行命令与证据路径不变；部分报告移入归档，原网址仍可导航。
 
 1. **同一段回执，哪种解释代价更低？** 从比较胞元数，到扩展候选电路，再到计算所需的最少状态。代价取决于允许的电路和计价方法，不能单凭更省资源认定来源。
 2. **假定干预位置可信，采样有多难？** 从读数出错和校准漂移，到每周期只能采一次且校准切换次数有限。这些实验解决采样与恢复问题，不消除内部复制的反例。
@@ -17,8 +17,8 @@
 
 编号与报告 | 入口与主要模块 | 冻结输入 | 结果与复核
 --- | --- | --- | ---
-[等价类规模基线](../../SCALE-REPORT.md)<br>`scale` | [`run_scale`](../../run_scale.py) · [`verify_scale`](../../verify_scale.py) · [`scale_matrix`](../../scale_matrix.py) · [`scale_world`](../../scale_world.py) · [`scale_grammar`](../../scale_grammar.py) · [`scale_observer`](../../scale_observer.py) · [`scale_constraints`](../../scale_constraints.py) · [`scale_bounds`](../../scale_bounds.py) · [`scale_verification_model`](../../scale_verification_model.py) · [`test_scale_constraints`](../../test_scale_constraints.py) | [scale-experiment-matrix.json](../../scale-experiment-matrix.json) | [prefixes.json](../../scale-results/prefixes.json) · [复核](../../scale-results/verification.json) · [目录](../../scale-results/)
-[预算受限的规模差距复查](../../SCALE-FOLLOWUP-REPORT.md)<br>`scale-followup` | [`run_scale_followup`](../../run_scale_followup.py) · [`verify_scale_followup`](../../verify_scale_followup.py) · [`scale_followup`](../../scale_followup.py) · [`scale_followup_observer`](../../scale_followup_observer.py) · [`scale_followup_controls`](../../scale_followup_controls.py) | [scale-experiment-matrix.json](../../scale-experiment-matrix.json) · [scale-results/](../../scale-results/) | [prefixes.json](../../scale-followup-results/prefixes.json) · [复核](../../scale-followup-results/verification.json) · [目录](../../scale-followup-results/)
+[等价类规模基线](reports/SCALE-REPORT.md)<br>`scale` | [`run_scale`](../../run_scale.py) · [`verify_scale`](../../verify_scale.py) · [`scale_matrix`](../../scale_matrix.py) · [`scale_world`](../../scale_world.py) · [`scale_grammar`](../../scale_grammar.py) · [`scale_observer`](../../scale_observer.py) · [`scale_constraints`](../../scale_constraints.py) · [`scale_bounds`](../../scale_bounds.py) · [`scale_verification_model`](../../scale_verification_model.py) · [`test_scale_constraints`](../../test_scale_constraints.py) | [scale-experiment-matrix.json](../../scale-experiment-matrix.json) | [prefixes.json](../../scale-results/prefixes.json) · [复核](../../scale-results/verification.json) · [目录](../../scale-results/)
+[预算受限的规模差距复查](reports/SCALE-FOLLOWUP-REPORT.md)<br>`scale-followup` | [`run_scale_followup`](../../run_scale_followup.py) · [`verify_scale_followup`](../../verify_scale_followup.py) · [`scale_followup`](../../scale_followup.py) · [`scale_followup_observer`](../../scale_followup_observer.py) · [`scale_followup_controls`](../../scale_followup_controls.py) | [scale-experiment-matrix.json](../../scale-experiment-matrix.json) · [scale-results/](../../scale-results/) | [prefixes.json](../../scale-followup-results/prefixes.json) · [复核](../../scale-followup-results/verification.json) · [目录](../../scale-followup-results/)
 [延迟脉冲的规模优势](../../SCALE-SEPARATION-REPORT.md)<br>`scale-separation` | [`run_scale_separation`](../../run_scale_separation.py) · [`verify_scale_separation`](../../verify_scale_separation.py) · [`scale_separation_world`](../../scale_separation_world.py) · [`scale_separation_bounds`](../../scale_separation_bounds.py) | 见源码 | [prefixes.json](../../scale-separation-results/prefixes.json) · [复核](../../scale-separation-results/verification.json) · [目录](../../scale-separation-results/)
 
 ## 仿射状态与相位接入

@@ -15,7 +15,10 @@ class CatalogTests(unittest.TestCase):
         archive = HERE / "archive/README.md"
         self.assertEqual(index.read_text(encoding="utf-8"), markdown())
         self.assertEqual(archive.read_text(encoding="utf-8"), markdown(archived=True))
-        for page in (ROOT / "README.md", index, archive, ROOT / "docs/README.md"):
+        for page in (ROOT / "README.md", index, archive, ROOT / "docs/README.md",
+                     ROOT / "docs/RESEARCH_JOURNEY.md", HERE / "archive/SCOPE.md",
+                     ROOT / "SCALE-REPORT.md", ROOT / "SCALE-FOLLOWUP-REPORT.md",
+                     *sorted((HERE / "archive/reports").glob("*.md"))):
             for href in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
                 if "://" not in href:
                     with self.subTest(page=page.name, href=href):

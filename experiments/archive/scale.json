@@ -3,7 +3,7 @@
   "studies": {
     "scale": {
       "title": "等价类规模基线",
-      "report": "SCALE-REPORT.md",
+      "report": "experiments/archive/reports/SCALE-REPORT.md",
       "inputs": ["scale-experiment-matrix.json"],
       "sources": ["scale_matrix", "scale_world", "scale_grammar", "scale_observer", "scale_constraints", "scale_bounds", "scale_verification_model", "test_scale_constraints"],
       "run": ["run_scale"],
@@ -12,7 +12,7 @@
     },
     "scale-followup": {
       "title": "预算受限的规模差距复查",
-      "report": "SCALE-FOLLOWUP-REPORT.md",
+      "report": "experiments/archive/reports/SCALE-FOLLOWUP-REPORT.md",
       "inputs": ["scale-experiment-matrix.json", "scale-results/"],
       "sources": ["scale_followup", "scale_followup_observer", "scale_followup_controls"],
       "run": ["run_scale_followup"],
