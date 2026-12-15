@@ -20,3 +20,9 @@
 3. [撤掉前提](docs/RESEARCH_JOURNEY.md#assumptions)：不保证有入口、不要求端口共用规律、不把各端口的日志对齐。若再允许一位记忆，还有哪些记录解释不了？
 
 [研究历程与可运行反例](docs/RESEARCH_JOURNEY.md) · [主线实验](experiments/README.md) · [复现指南](docs/README.md) · [支线归档](experiments/archive/README.md)
+
+## 研究质量与持续验证
+
+本仓库现有结果包含同步模拟、冻结观测窗口和独立重放。它们是可复核的计算证据，不等同于独立实验室复现或对真实开放系统的因果识别。后续贡献应遵守[研究质量门槛](docs/RESEARCH-QUALITY-GATES.md)。
+
+每次推送都会在 Python 3.10 和 3.12 上运行单元测试，并复核已发布的假设审计、局部记忆和相位干预证据。完整的大规模 IC 重新生成仍是单独的、成本更高的复现实验。
